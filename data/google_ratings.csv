@@ -2,6 +2,7 @@ pid,google_name,google_rating,google_reviews,google_class,amenities,similarity,q
 ta:g1010234-d3353901,The Guest House,4.9,89,,Breakfast ($)|Free Wi-Fi|Free parking|Golf|Child-friendly|Smoke-free property,0.9,The Guest House & Ski Lodge Chamonix-Mont-Blanc,ok,2026-11-25T20:03:37+00:00
 ta:g1010803-d23160688,Karls Hotel,4.9,731,4,Breakfast ($)|Free Wi-Fi|Free parking|Air conditioning|Pet-friendly|Fitness centre|Bar|Restaurant,1.0,Karls Hotel Sigmaringen,ok,2026-11-25T20:03:37+00:00
 ta:g1016057-d10531655,Casale Sterpeti,4.9,237,4,,1.0,Casale Sterpeti Magliano in Toscana,ok,2026-11-27T20:09:43+00:00
+ta:g1020227-d565391,Family Hotel Gran Baita,4.8,782,4,,1.0,Family Hotel Gran Baita Pozza di Fassa,ok,2026-11-28T18:21:48+00:00
 ta:g1021491-d316270,MAISON HORNBERG,4.9,567,4,Free breakfast|Free Wi-Fi|Free parking|Indoor pool|Pet-friendly|Spa|Bar|Restaurant,1.0,MAISON HORNBERG Gstaad,ok,2026-11-24T20:51:09+00:00
 ta:g1024764-d4564528,,,,,,0.0,Dolomitengolf Suites Lavant,not found,2026-11-23T14:37:32+00:00
 ta:g1025600-d290126,,,,,,0.0,Wellness & Spa Pirmin Zurbriggen Saas-Fee,not found,2026-11-23T17:07:41+00:00
@@ -27,16 +28,29 @@ ta:g1077046-d12909736,B&B Sul Ponte,4.9,358,4,,1.0,B&B Sul Ponte Gravina in Pugl
 ta:g1077176-d10637353,Hotel & restaurant Peteani,4.8,811,4,,0.9,Hotel Peteani Labin,ok,2026-11-25T20:03:37+00:00
 ta:g1077264-d1148778,Wellness Hotel Katalin,4.9,1400,4,,1.0,Wellness Hotel Katalin Gyenesdias,ok,2026-11-25T20:03:37+00:00
 ta:g1078038-d4260094,Bed and Breakfast Il Giardino di Villa Anna,4.9,257,4,,1.0,Bed and Breakfast Il Giardino di Villa Anna Boscotrecase,ok,2026-11-27T20:09:43+00:00
+ta:g1081114-d1091478,Ferien- & Wellnesshotel Windschar,4.6,911,4,,0.902,Ferien- & Wellness Hotel Windschar Gais,ok,2026-11-28T18:21:48+00:00
+ta:g1081261-d1876757,Hotel Kronblick,4.8,1300,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Pet-friendly|Fitness centre,1.0,Hotel Kronblick Chienes,ok,2026-11-28T18:21:48+00:00
+ta:g1081261-d2027180,Leitgam Adults Only Hotel,4.8,583,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Fitness centre|Spa,0.9,(with) Hotel Kronblick Chienes,ok,2026-11-28T18:21:48+00:00
+ta:g1095218-d1146392,Hotel Amarcord Pinarella,4.7,935,3,,0.9,Hotel Amarcord Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g1095218-d12203648,Club Family Hotel Tintoretto Cervia,4.7,677,,,0.9,Club Family Hotel Tintoretto Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g1095218-d1535020,,,,,,0.0,Baby Family Hotel Pinetina Mare Cervia,not found,2026-11-28T18:21:48+00:00
+ta:g1095218-d259991,Hotel San Domenico pinarella,4.4,124,3,Breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Bar|Restaurant,0.743,Hotel Garden Pinarella Cervia,ok,2026-11-28T18:21:48+00:00
 ta:g1095749-d613184,Castello Delle Serre,4.8,204,4,,1.0,Castello delle Serre Serre di Rapolano,ok,2026-11-26T19:45:49+00:00
+ta:g1095838-d1863488,,,,,,0.0,COMO Alpina Dolomites Siusi,not found,2026-11-28T18:21:48+00:00
+ta:g1095838-d6636689,Hotel Chalet Dolomites,4.8,172,3,,1.0,Hotel Chalet Dolomites Siusi,ok,2026-11-28T18:21:48+00:00
+ta:g1095838-d6708917,ADLER Alpe,4.8,522,5,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Fitness centre|Spa|Bar,1.0,ADLER Alpe Ortisei,ok,2026-11-28T18:21:48+00:00
+ta:g1096058-d1880842,Hotel Sassleng,4.8,237,2,,1.0,Hotel Sassleng Canazei,ok,2026-11-28T18:21:48+00:00
 ta:g1096327-d1115666,,,,,,0.0,Hotel Slalom Fiesch,not found,2026-11-23T17:07:41+00:00
 ta:g1096327-d1234412,,,,,,0.625,Hotel Waldhaus Fiesch,not found,2026-11-23T17:07:41+00:00
 ta:g1096327-d597330,,,,,,0.516,Hotel Bettmerhof Fiesch,not found,2026-11-24T20:51:09+00:00
+ta:g1097289-d1717416,Hotel Anewandter,4.8,692,3,,0.9,(with) Ferien- & Wellness Hotel Windschar Gais,ok,2026-11-28T18:21:48+00:00
 ta:g1101280-d1730915,Hotel Stadler am Attersee,4.7,920,4,Breakfast ($)|Free Wi-Fi|Free parking|Bar|Restaurant|Airport shuttle|Golf|Accessible,0.9,Hotel Stadler Steinbach am Attersee,ok,2026-11-23T14:37:32+00:00
 ta:g1115025-d288749,Hotel Singer – Relais und Châteaux,4.8,391,4,Breakfast|Free Wi-Fi|Free parking|Pools|Pet-friendly|Fitness centre|Spa|Bar,0.93,Hotel Singer - Relais & Chateaux Berwang,ok,2026-11-23T15:46:35+00:00
 ta:g1118194-d4875759,Aiguille Grive Chalets Hôtel - Arc 1800,4.7,333,,,0.833,L'Aiguille Grive Chalets Hotel Bourg-Saint-Maurice,ok,2026-11-25T20:03:37+00:00
 ta:g1118350-d1523088,Kinderhotel Felben,4.8,463,4,,1.0,Kinderhotel Felben Mittersill,ok,2026-11-24T20:51:09+00:00
 ta:g1130522-d2641903,,,,,,0.44,Chalet-gafri Bnb - Frühstückspension Wilderswil,not found,2026-11-23T17:07:41+00:00
 ta:g1133410-d1134896,,,,,,0.0,Auberge de la Gare Cully,not found,2026-11-23T17:07:41+00:00
+ta:g1147559-d563683,,,,,,0.0,Cyprianerhof Dolomit Resort Tires,not found,2026-11-28T18:21:48+00:00
 ta:g1150303-d4721136,L'Alpen Roc,4.9,132,,,1.0,L'alpen Roc Saint-Vallier-de-Thiey,ok,2026-11-25T20:03:37+00:00
 ta:g1156007-d1195050,,,,,,0.412,Hotel Salzburger Hof Zauchensee Untertauern,not found,2026-11-23T14:37:32+00:00
 ta:g1156007-d1930694,,,,,,0.0,Hotel Alpenhof Untertauern,not found,2026-11-23T14:37:32+00:00
@@ -46,12 +60,18 @@ ta:g1163191-d1566452,Bed and Breakfast San Francesco,4.9,161,3,Breakfast ($)|Fre
 ta:g1164730-d938946,,,,,,0.0,Family & Sport Resort Brennseehof Feld am See,not found,2026-11-23T14:37:32+00:00
 ta:g1165103-d575820,,,,,,0.292,Gaestehaus Bramboeck Bad Haering,not found,2026-11-24T20:51:09+00:00
 ta:g1165314-d289073,,,,,,0.37,Interalpen-Hotel Tyrol Pettnau,not found,2026-11-23T15:46:35+00:00
+ta:g1169453-d483103,Kolfuschgerhof Mountain Resort&Spa in Dolomites Colfosco - Corvara - Alta Badia,4.7,818,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Pet-friendly|Fitness centre|Spa,0.9,(with) Mountain Hotel Mezdì Corvara in Badia,ok,2026-11-28T18:21:48+00:00
+ta:g1169453-d776546,Mountain Hotel Mezdi,4.7,529,4,Breakfast|Free Wi-Fi|Free parking|Pool|Hot tub|Pet-friendly|Fitness centre|Spa,1.0,Mountain Hotel Mezdì Corvara in Badia,ok,2026-11-28T18:21:48+00:00
 ta:g1171382-d6868672,Das Kaltenbach - Apart Hotel,4.8,313,4,Breakfast ($)|Free Wi-Fi|Free parking|Pools|Fitness centre|Spa|Bar|Restaurant,0.811,Das Kaltenbach - Nature Hotel Stumm,ok,2026-11-24T20:51:09+00:00
 ta:g1171460-d1730625,Romantik & Spa Alpen-Herz,4.9,677,4,,1.0,Romantik & Spa Alpen-herz Ladis,ok,2026-11-23T15:46:35+00:00
 ta:g1171460-d1810072,,,,,,0.0,Alpine Resort Goies Superior Ladis,not found,2026-11-23T15:46:35+00:00
 ta:g1171611-d1182300,,,,,,0.143,Hotel Sonnenpark Lutzmannsburg,not found,2026-11-23T15:46:35+00:00
 ta:g1172212-d3807287,,,,,,0.0,Das Naturhotel Chesa Valisa Mittelberg,not found,2026-11-23T17:07:41+00:00
+ta:g1174003-d4101662,,,,,,0.667,Hotel Internazionale San Mauro a Mare,not found,2026-11-28T18:21:48+00:00
 ta:g1179370-d10328532,,,,,,0.0,Tenne Lodges Racines,not found,2026-11-26T19:45:49+00:00
+ta:g1182890-d1576602,Hotel Marica,4.8,212,4,Free breakfast|Free Wi-Fi|Free parking|Pool|Hot tub|Fitness centre|Spa|Bar,1.0,Hotel Marica Nova Levante,ok,2026-11-28T18:21:48+00:00
+ta:g1182946-d314585,Hotel Bad Ratzes,4.6,454,4,,1.0,Bad Ratzes Siusi,ok,2026-11-28T18:21:48+00:00
+ta:g1183488-d1189483,Berghotel Miramonti,4.8,592,4,,1.0,Berghotel Miramonti Tesero,ok,2026-11-28T18:21:48+00:00
 ta:g1183708-d1188651,Aktiv Panoramahotel Daniel & Restaurant,4.8,585,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Pet-friendly|Fitness centre|Spa,0.9,(with) Hotel Ritzlerhof Sautens,ok,2026-11-23T15:46:35+00:00
 ta:g1183708-d1189951,Hotel Ritzlerhof,4.8,523,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Pet-friendly|Fitness centre|Spa|Bar,1.0,Hotel Ritzlerhof Sautens,ok,2026-11-23T15:46:35+00:00
 ta:g1184002-d2661447,Tenuta La Santissima,4.9,131,4,Breakfast ($)|Free Wi-Fi|Free parking|Pool|Air conditioning|Pet-friendly|Bar|Restaurant,1.0,Tenuta La Santissima Rosia,ok,2026-11-26T19:45:49+00:00
@@ -72,38 +92,50 @@ ta:g1195037-d1437862,Holzleiten Bio Wellness Hotel,4.8,442,2,Free breakfast|Free
 ta:g1195111-d1184631,Der Brandstetterhof - Adults Only Hotel,4.8,245,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Spa|Bar|Restaurant,0.9,Der Brandstetterhof Stans,ok,2026-11-23T14:37:32+00:00
 ta:g1195150-d1577334,,,,,,0.444,Biohotel Daberer Dellach,not found,2026-11-24T20:51:09+00:00
 ta:g1195203-d12637751,La Terrazza Sulle Vigne,5.0,311,4,Free breakfast|Free Wi-Fi|Free parking|Air conditioning|Pet-friendly|Child-friendly,1.0,La terrazza Sulle Vigne B&B Colombaro-Timoline,ok,2026-11-26T19:45:49+00:00
+ta:g1195270-d279187,,,,,,0.364,Hotel Quelle Nature Spa Resort San Martino,not found,2026-11-28T18:21:48+00:00
 ta:g1195534-d1195537,VILA VITA Pannonia,4.7,967,4,,1.0,Vila Vita Pannonia Pamhagen,ok,2026-11-23T17:07:41+00:00
 ta:g1195856-d1585978,,,,,,0.35,Sportpension Aichholzer Wernberg,not found,2026-11-24T20:51:09+00:00
 ta:g1195968-d562950,,,,,,0.0,Palazzo Malaspina Sambuca,not found,2026-11-26T19:45:49+00:00
+ta:g11962484-d20160236,J44 Lifestyle Hotel Jesolo,4.8,724,5,,0.9,(with) Hotel Orient & Pacific Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
 ta:g1196910-d2231250,Hotel Kleißl,4.9,215,4,,0.833,Hotel Kleissl Oberperfuss,ok,2026-11-23T15:46:35+00:00
 ta:g1197017-d25185293,,,,,,0.524,Alpenhotel Heimspitze Sankt Gallenkirch,not found,2026-11-23T17:07:41+00:00
 ta:g1197052-d1485364,,,,,,0.353,Habachklause Bramberg am Wildkogel,not found,2026-11-23T14:37:32+00:00
 ta:g1197052-d1586671,Hotel Senningerbräu Bramberg,4.7,255,4,,0.9,Hotel Senningerbräu Bramberg am Wildkogel,ok,2026-11-23T14:37:32+00:00
+ta:g1199936-d1192261,Apartments Residence Montana,4.9,979,3,,0.9,Residence Montana Rasun Anterselva - Rasen-Antholz,ok,2026-11-28T18:21:48+00:00
 ta:g1202906-d12458621,,,,,,0.0,Relais Villa Del Borgo Canelli,not found,2026-11-27T20:09:43+00:00
+ta:g12118336-d1095760,Post Alpina - Family Mountain Chalets,4.8,507,4,Free breakfast|Free Wi-Fi|Parking|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Fitness centre,1.0,(with) Hotel Eggele Sesto,ok,2026-11-28T18:21:48+00:00
 ta:g1220549-d617509,Cascina Sant'Eufemia,4.8,76,3,,1.0,Cascina Sant'Eufemia Sinio,ok,2026-11-27T20:09:43+00:00
 ta:g1223267-d32862259,,,,,,0.0,Domaine de Montagne - Chalet Frère Joseph Bussang,not found,2026-11-25T20:03:37+00:00
 ta:g1226846-d1056140,,,,,,0.0,Il Nascondiglio - The Hideaway Comunanza,not found,2026-11-26T19:45:49+00:00
 ta:g1379147-d2627456,,,,,,0.0,Agriturismo b&b Vista Parco Fosso Ghiaia,not found,2026-11-26T19:45:49+00:00
+ta:g1383542-d6547190,Sportony Mountain Lodges,4.6,159,4,Breakfast ($)|Free Wi-Fi|Free parking|Pet-friendly|Spa|Bar|Restaurant|Kitchen in rooms,1.0,Sportony Mountain Lodges Badia,ok,2026-11-28T18:21:48+00:00
 ta:g1401073-d1753309,B&B Il Grappolo Valtellina,4.9,154,3,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Child-friendly,1.0,B&b Il Grappolo Valtellina Bianzone,ok,2026-11-26T19:45:49+00:00
+ta:g1405291-d3332603,Garní Ladinia,4.9,163,3,,1.0,Garni Ladinia Selva di Cadore,ok,2026-11-28T18:21:48+00:00
 ta:g1405352-d610638,Castello di Monterado,4.8,626,4,,1.0,Castello Di Monterado Monterado,ok,2026-11-26T19:45:49+00:00
 ta:g1410653-d2039712,La Rosa Gialla,4.9,287,4,,1.0,La Rosa Gialla Barolo,ok,2026-11-27T20:09:43+00:00
+ta:g1419922-d1900948,Hotel Waldhof,4.8,499,4,,1.0,(with) Alpin Hotel Sonnblick Perca,ok,2026-11-28T18:21:48+00:00
+ta:g1419922-d3795055,Alpin Hotel Sonnblick,4.8,611,4,,1.0,Alpin Hotel Sonnblick Perca,ok,2026-11-28T18:21:48+00:00
 ta:g1425788-d10312871,,,,,,0.0,Dolcevita Ambiez Room & Breakfast Suite Apartments Dorsino,not found,2026-11-26T19:45:49+00:00
 ta:g1425788-d1161517,Flair Hotel Opinione,4.8,249,3,,0.9,Hotel Opinione San Lorenzo in Banale,ok,2026-11-26T19:45:49+00:00
 ta:g1497685-d1553639,AIRONE House,4.8,90,3,Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Breakfast|Kitchen in rooms,1.0,Airone House Offagna,ok,2026-11-26T19:45:49+00:00
 ta:g1497685-d2284926,,,,,,0.0,Bellafiora Affittacamere San Biagio,not found,2026-11-26T19:45:49+00:00
 ta:g1498253-d1229345,Sonne Mellau - Feel good Hotel,4.6,484,4,,0.9,Sonne Mellau Reuthe,ok,2026-11-23T17:07:41+00:00
+ta:g15010878-d279183,Gardena Grödnerhof Hotel & Spa,4.9,354,5,,1.0,(with) Hotel Grones Ortisei,ok,2026-11-28T18:21:48+00:00
 ta:g1509112-d8459142,B & B Le Parfum du Sel,4.9,274,4,,0.929,Le Parfum du Sel Jovencan,ok,2026-11-27T20:09:43+00:00
 ta:g1509125-d6116837,Da Nonna Li bed & breakfast,5.0,390,3,,0.9,B&B Da Nonna LI Villetta Barrea,ok,2026-11-27T20:09:43+00:00
 ta:g1535493-d1536647,Mas La Jaina,4.9,107,,,1.0,Mas la Jaina Bargemon,ok,2026-11-25T20:03:37+00:00
 ta:g1554312-d1458035,Agriturismo Il Casale,4.8,317,4,,1.0,Agriturismo Il Casale Trodica,ok,2026-11-26T19:45:49+00:00
+ta:g15640873-d1841585,Hotel Royal,4.8,227,3,,1.0,Hotel Royal Sesto,ok,2026-11-28T18:21:48+00:00
 ta:g15709246-d1931010,,,,,,0.0,Farfalle E Gabbiani Polvica,not found,2026-11-27T20:09:43+00:00
 ta:g1582949-d5616194,,,,,,0.0,Bed & Breakfast Brigi Porto Sant'Elpidio,not found,2026-11-26T19:45:49+00:00
 ta:g1596637-d279305,Hotel & Spa Du Castellet,4.6,516,,,0.917,Hotel et Spa du Castellet Le Castellet,ok,2026-11-25T20:03:37+00:00
 ta:g1604040-d3396699,,,,,,0.0,Maso Fior di Bosco San Bernardo,not found,2026-11-26T19:45:49+00:00
 ta:g1633631-d575226,La Val Hotel & Spa,4.7,453,4,,1.0,La Val Hotel & Spa Breil,ok,2026-11-23T17:07:41+00:00
+ta:g1643965-d1801652,Eggele Boutique Hotel,4.8,282,4,Free breakfast|Free Wi-Fi|Free parking|Pool|Hot tub|Fitness centre|Spa|Bar,0.9,Hotel Eggele Sesto,ok,2026-11-28T18:21:48+00:00
 ta:g16876028-d1734890,,,,,,0.0,Gintherhof Ehenbichl,not found,2026-11-23T14:37:32+00:00
 ta:g1749064-d3536209,,,,,,0.444,Hotel Muhr Poellauberg,not found,2026-11-23T14:37:32+00:00
 ta:g1749713-d1776059,Hotel Rockenschaub AUSZEIT 1000 Meter über dem Alltag,4.8,432,4,Breakfast|Free Wi-Fi|Free parking|Pool|Pet-friendly|Fitness centre|Spa|Restaurant,0.9,Hotel Rockenschaub Langschlag,ok,2026-11-24T20:51:09+00:00
+ta:g1749729-d1833381,,,,,,0.514,Hotel & Restaurant Alpino Varena,not found,2026-11-28T18:21:48+00:00
 ta:g1786906-d1788330,,,,,,0.645,Alloggio Agrituristico Albafiorita Ronchis,not found,2026-11-26T19:45:49+00:00
 ta:g1808972-d7735522,bomonti hotel Nürnberg-West,4.8,1200,4,,0.923,Bomonti Hotel Nuremberg-West Oberasbach,ok,2026-11-25T20:03:37+00:00
 ta:g187073-d239294,La Maison des Têtes - Relais & Châteaux - Hôtel Colmar & Restaurants,4.5,750,,,0.9,La Maison Des Tetes - Relais & Châteaux Colmar,ok,2026-11-25T20:03:37+00:00
@@ -243,6 +275,11 @@ ta:g187801-d202776,Grand Hotel Majestic già Baglioni,4.6,1200,5,,1.0,(with) Ant
 ta:g187803-d12336397,B&B Le Noci di Feo,5.0,265,4,,1.0,B&B Le Noci di Feo Modena,ok,2026-11-26T19:45:49+00:00
 ta:g187804-d11620683,Palazzo Gozzi Bed & Beauty,4.9,163,3,,1.0,Palazzo Gozzi Bed & Beauty Parma,ok,2026-11-26T19:45:49+00:00
 ta:g187804-d1775632,Villino Di Porporano,4.8,102,4,,1.0,Villino di Porporano Porporano,ok,2026-11-26T19:45:49+00:00
+ta:g187806-d1207094,M club De Luxe B&B,4.8,105,4,Free breakfast|Free Wi-Fi|Parking|Air conditioning|Child-friendly|Smoke-free property,1.0,M club De Luxe B&B Ravenna,ok,2026-11-28T18:21:48+00:00
+ta:g187806-d3856919,Hotel Palazzo Bezzi,4.7,1000,4,,1.0,Palazzo Bezzi Ravenna,ok,2026-11-28T18:21:48+00:00
+ta:g187807-d1475950,Aqua Hotel,4.6,1300,4,,1.0,Aqua Hotel Rimini,ok,2026-11-28T18:21:48+00:00
+ta:g187807-d23514724,,,,,,0.571,Demo Hotel Design Emotion Rimini,not found,2026-11-28T18:21:48+00:00
+ta:g187807-d33239448,Mode Eco Mood Hotel,5.0,62,1,,1.0,Mode Eco Mood Hotel Rimini,ok,2026-11-28T18:21:48+00:00
 ta:g187813-d1406742,Victoria Hotel Letterario,4.6,1700,4,,1.0,Victoria Hotel Letterario Trieste,ok,2026-11-27T20:09:43+00:00
 ta:g187813-d203235,Savoia Excelsior Palace,4.7,3100,4,,0.9,(with) B&B Atelier Lidia Polla Trieste,ok,2026-11-26T19:45:49+00:00
 ta:g187813-d4064942,B & B Atelier Lidia Polla,5.0,83,,,0.944,B&B Atelier Lidia Polla Trieste,ok,2026-11-26T19:45:49+00:00
@@ -263,21 +300,51 @@ ta:g187849-d3595471,Home BB Milano,4.7,46,4,Breakfast ($)|Free Wi-Fi|Parking ($)
 ta:g187849-d4097922,RossoSegnale B&B,4.6,43,4,,0.9,Rosso Segnale Milano Milano,ok,2026-11-27T20:09:43+00:00
 ta:g187849-d7938100,,,,,,0.0,K34 Milano - Bed & Breakfast Milano,not found,2026-11-27T20:09:43+00:00
 ta:g187855-d11958867,Colazione da Augusta,4.9,153,4,,1.0,Colazione da Augusta Turin,ok,2026-11-27T20:09:43+00:00
+ta:g187859-d2025186,Alpine Boutique Villa Gabriela,4.9,146,4,,1.0,Alpine Boutique Villa Gabriela Castelrotto,ok,2026-11-28T18:21:48+00:00
+ta:g187859-d2571862,Hotel Madonna,4.9,246,4,,1.0,Hotel Madonna Castelrotto,ok,2026-11-28T18:21:48+00:00
+ta:g187859-d679198,Sonus Alpis,4.8,478,4,,1.0,Sonus Alpis Siusi,ok,2026-11-28T18:21:48+00:00
 ta:g187863-d3581215,Maison Bondaz,4.9,414,3,,1.0,Maison Bondaz Aosta,ok,2026-11-27T20:09:43+00:00
 ta:g187867-d3403423,Casa Camilla,4.9,294,4,,1.0,B&B Casa Camilla Padova,ok,2026-11-26T19:45:49+00:00
-ta:g187870-d1098534,B&B 3C di Rosa juri castello,4.8,111,4,,0.9,3C B&B Venice,ok,2026-11-26T19:45:49+00:00
-ta:g187870-d1204407,,,,,,0.476,Campiello Zen Venice,not found,2026-11-26T19:45:49+00:00
+ta:g187870-d1057391,Ruzzini Palace Hotel,4.8,992,4,,1.0,Ruzzini Palace Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d10804768,Palazzo Venart Luxury Hotel,4.8,260,5,,1.0,Palazzo Venart Luxury Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d1098534,B&B 3C di Rosa juri castello,4.8,111,4,Free breakfast|Free Wi-Fi|Air conditioning|Airport shuttle|Child-friendly|Smoke-free property,0.9,(with) Londra Palace Venezia Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d1204407,Hotel Campiello,4.2,419,3,Free breakfast|Free Wi-Fi|Parking ($)|Air conditioning|Bar|Restaurant|Room service|Kitchen in some rooms,0.9,(with) Londra Palace Venezia Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d12263777,,,,,,0.0,Palazzo Veneziano Giudecca,not found,2026-11-28T18:21:48+00:00
 ta:g187870-d12579192,Rosa Salva Hotel,4.8,706,3,Free Wi-Fi|Air conditioning|Breakfast|Parking|Airport shuttle|Accessible,1.0,(with) Residenza de l'Osmarin Suites Guesthouse Venice,ok,2026-11-26T19:45:49+00:00
 ta:g187870-d1309168,Ca' Barba B&B,4.8,72,,,1.0,Ca' Barba B&B Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d13478751,Hotel Heureka,4.9,162,4,,1.0,Hotel Heureka Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d14011373,,,,,,0.0,Cà Bonfadini Historic Experience Venice,not found,2026-11-28T18:21:48+00:00
+ta:g187870-d14117477,Santa Croce Boutique Hotel,4.9,462,4,,1.0,Santa Croce Boutique Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d1547281,Canal Grande Hotel,4.7,681,4,,1.0,Hotel Canal Grande Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d16712010,Palazzo San Lorenzo,4.7,327,4,,1.0,Palazzo San Lorenzo Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d17388353,Palazzetto Foscari,4.9,37,,,1.0,Palazzetto Foscari Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d1830235,Bed and Breakfast you and me,5.0,9,,,1.0,Bed and Breakfast You and Me Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d202684,Papadopoli Hotel Venezia - MGallery Collection,4.7,1400,4,,0.9,Hotel Papadopoli Venezia - MGallery Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d202728,Londra Palace Venezia,4.7,569,5,Breakfast ($)|Free Wi-Fi|Air conditioning|Pet-friendly|Parking|Bar|Restaurant|Room service,1.0,Londra Palace Venezia Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d202737,U-Visionary Venezia Hotel,4.6,193,4,Free breakfast|Free Wi-Fi|Air conditioning|Parking|Bar|Restaurant|Room service|Airport shuttle,1.0,U-Visionary Venezia Hotel Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d2202675,B&B Venice,4.2,76,3,Free breakfast|Free Wi-Fi|Air conditioning|Airport shuttle|Smoke-free property,0.9,Venice-BB-Venezia Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d2264971,Scalon del Doge,4.9,258,4,,1.0,Scalon del Doge Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d230427,B&B Venice,4.2,76,3,Free breakfast|Free Wi-Fi|Air conditioning|Airport shuttle|Smoke-free property,0.9,(with) Venice-BB-Venezia Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d233394,Al Ponte Antico,4.9,332,4,,1.0,Al Ponte Antico Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d235850,Hotel Bucintoro,4.8,544,4,,1.0,Hotel Bucintoro Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d239101,Hotel San Gallo,4.5,687,3,,1.0,Hotel San Gallo Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d241742,,,,,,0.0,Ca'Pisani Hotel Giudecca,not found,2026-11-28T18:21:48+00:00
 ta:g187870-d2531259,Residenza de l'Osmarin,4.8,98,4,Free Wi-Fi|Air conditioning|Breakfast|Parking|Kitchen in some rooms|Child-friendly|Smoke-free property,0.9,Residenza de l'Osmarin Suites Guesthouse Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d25333692,Hotel Palazzo Keller,4.9,268,4,,1.0,Palazzo Keller Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d2558563,Carnival Palace,4.7,1600,4,,1.0,Carnival Palace Hotel Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d256010,Sina Palazzo Sant'Angelo,4.8,251,5,Free breakfast|Free Wi-Fi|Parking|Hot tub|Air conditioning|Pet-friendly|Bar|Restaurant,1.0,(with) Bed and Breakfast You and Me Venice,ok,2026-11-26T19:45:49+00:00
-ta:g187870-d2640499,About,4.7,124,4,,0.9,(with) B&B Fortuny Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d2640499,About,4.8,992,4,,0.9,(with) Ruzzini Palace Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d286614,Venezia Palazzo Barocci,4.6,815,4,,0.9,Palazzo Barocci Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d289202,Hotel Antiche Figure,4.8,962,3,Free breakfast|Free Wi-Fi|Air conditioning|Parking|Bar|Room service|Airport shuttle|Full-service laundry,1.0,(with) U-Visionary Venezia Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d3348175,Hotel Moresco,4.9,1800,4,,1.0,(with) Al Ponte Antico Hotel Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d3454812,Corte di Gabriela,4.7,219,4,,1.0,Corte Di Gabriela Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d482693,Ca Maria Adele,4.9,198,4,,1.0,Ca' Maria Adele Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d488758,Donà Palace,4.6,549,4,,1.0,Hotel Dona Palace Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d514008,,,,,,0.0,Al Teatro Bed & Breakfast Venice,not found,2026-11-26T19:45:49+00:00
 ta:g187870-d555225,Ai Mori d'Oriente Hotel,4.7,1300,4,Breakfast ($)|Free Wi-Fi|Air conditioning|Parking|Bar|Room service|Airport shuttle|Full-service laundry,1.0,(with) Venice-BB-Venezia Venice,ok,2026-11-26T19:45:49+00:00
 ta:g187870-d558796,Venice 2025 Hotel Al Ponte Mocenigo,4.8,659,3,Free breakfast|Free Wi-Fi|Air conditioning|Pet-friendly|Parking|Bar|Room service|Accessible,0.9,(with) Venice-BB-Venezia Venice,ok,2026-11-26T19:45:49+00:00
+ta:g187870-d585019,Oltre Il Giardino,4.9,67,4,,1.0,Oltre Il Giardino Venice,ok,2026-11-28T18:21:48+00:00
+ta:g187870-d651332,Hotel Palazzo Stern,4.6,304,4,,1.0,Hotel Palazzo Stern Venice,ok,2026-11-28T18:21:48+00:00
 ta:g187870-d7392736,Hotel L'Orologio Venezia,4.7,631,4,Free breakfast|Free Wi-Fi|Air conditioning|Pet-friendly|Parking|Bar|Room service|Kitchen in some rooms,0.9,(with) Venice-BB-Venezia Venice,ok,2026-11-26T19:45:49+00:00
 ta:g187870-d8028498,Residenza Corte Antica,4.8,100,,,1.0,Residenza Corte Antica Venice,ok,2026-11-26T19:45:49+00:00
 ta:g187870-d8685164,B&B Fortuny,4.7,124,4,,1.0,B&B Fortuny Venice,ok,2026-11-26T19:45:49+00:00
@@ -401,32 +468,78 @@ ta:g1915616-d7392744,Chesa Staila,4.8,58,,Breakfast|Free Wi-Fi|Free parking|Pet-
 ta:g1928103-d7196362,Villa Fontana Relais & Wellness Spa,4.8,589,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Spa,0.776,Villa Fontana Relais Suite & Spa Agliano,ok,2026-11-27T20:09:43+00:00
 ta:g1933306-d565753,Suites de la Tour,4.8,191,,,1.0,Suites de la Tour Gresy-sur-Isere,ok,2026-11-25T20:03:37+00:00
 ta:g1943241-d11616269,Hotel Plaža Duće,4.8,1500,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Fitness centre|Beach access,1.0,Hotel Plaza Duce Duce,ok,2026-11-25T20:03:37+00:00
+ta:g194659-d1732989,Tritone Luxury Hotel Thermae & Spa,4.8,1000,5,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Fitness centre|Spa,1.0,Tritone Luxury Hotel Thermae & Spa Abano Terme,ok,2026-11-28T18:21:48+00:00
+ta:g194659-d485514,Hotel Premiere Abano,4.8,791,5,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Fitness centre,0.9,(with) Tritone Luxury Hotel Thermae & Spa Abano Terme,ok,2026-11-28T18:21:48+00:00
+ta:g194659-d487705,Hotel Mioni Pezzato & SPA,4.6,2900,4,Free breakfast|Free Wi-Fi|Parking|Pools|Hot tub|Air conditioning|Pet-friendly|Spa,1.0,(with) Tritone Luxury Hotel Thermae & Spa Abano Terme,ok,2026-11-28T18:21:48+00:00
 ta:g194664-d3158933,,,,,,0.0,Cascina Giardini Ricca,not found,2026-11-27T20:09:43+00:00
+ta:g194667-d597186,Hotel La Maison Wellness & Spa,4.8,309,4,,1.0,Hotel La Maison Wellness & Spa Alleghe,ok,2026-11-28T18:21:48+00:00
 ta:g194676-d1478251,B & B Villa Fortezza,4.8,130,3,,0.929,Villa Fortezza Ascoli Piceno,ok,2026-11-26T19:45:49+00:00
+ta:g194680-d1836000,Gourmet Hotel Gran Ander,4.8,192,3,,0.9,Hotel Gran Ander Badia,ok,2026-11-28T18:21:48+00:00
+ta:g194680-d2066660,Miraval NaturHotel & Living,4.8,319,3,Free breakfast|Free Wi-Fi|Free parking|Indoor pool|Hot tub|Spa|Bar|Restaurant,0.9,Miraval NaturHotel Badia,ok,2026-11-28T18:21:48+00:00
+ta:g194688-d1049736,Hotel San Salvador,4.8,372,3,,1.0,Hotel San Salvador Bellaria-Igea Marina,ok,2026-11-28T18:21:48+00:00
+ta:g194688-d1493822,Albergo Villa Gori,4.7,118,3,Child-friendly,0.9,Hotel Villa Gori Bellaria-Igea Marina,ok,2026-11-28T18:21:48+00:00
+ta:g194688-d2271272,Hotel Nettuno Igea Marina,4.7,317,3,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Bar|Restaurant,0.9,(with) Hotel Villa Gori Bellaria-Igea Marina,ok,2026-11-28T18:21:48+00:00
+ta:g194688-d4340521,Hotel Belsoggiorno - Bellaria,4.8,257,3,,0.9,Hotel Belsoggiorno Bellaria-Igea Marina,ok,2026-11-28T18:21:48+00:00
 ta:g194690-d1809957,Domus Traiani,4.8,183,4,,0.9,"B&B Domus Traiani, Benevento Benevento",ok,2026-11-27T20:09:43+00:00
+ta:g194691-d1027880,Hotel Montecarlo,4.6,580,4,,1.0,Hotel Montecarlo Bibione,ok,2026-11-28T18:21:48+00:00
+ta:g194691-d23456443,Life Hotel,4.8,425,,,1.0,Life Hotel Bibione,ok,2026-11-28T18:21:48+00:00
+ta:g194691-d616411,Hotel Bibione Palace,4.6,1500,4,,1.0,Hotel Bibione Palace Bibione,ok,2026-11-28T18:21:48+00:00
+ta:g194709-d2157527,Locanda degli Artisti Art Hotel,4.8,301,4,,1.0,(with) Chalet Vites Mountain Hotel Canazei,ok,2026-11-28T18:21:48+00:00
+ta:g194709-d3805960,Chalet Vites Mountain Hotel,4.8,120,4,,1.0,Chalet Vites Mountain Hotel Canazei,ok,2026-11-28T18:21:48+00:00
+ta:g194710-d12405653,AQA Palace,4.8,904,4,,1.0,AQA Palace Caorle,ok,2026-11-28T18:21:48+00:00
+ta:g194710-d677856,,,,,,0.667,Hotel Garden Sea Caorle,not found,2026-11-28T18:21:48+00:00
 ta:g194713-d4782287,,,,,,0.0,A Corte B&B Casola,not found,2026-11-27T20:09:43+00:00
+ta:g194729-d1583949,Hotel Bamby & Resort,4.6,24,4,,1.0,Hotel Bamby Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g194729-d31621746,,,,,,0.0,Bay Village Cervia,not found,2026-11-28T18:21:48+00:00
+ta:g194729-d567471,Hotel Schiller Cervia,4.8,784,3,,0.9,Hotel Schiller Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g194732-d1092378,Executive Evolution Hotel,4.1,109,4,Free breakfast|Free Wi-Fi|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Fitness centre|Parking,1.0,Executive Hotel Evolution Cesenatico,ok,2026-11-28T18:21:48+00:00
+ta:g194732-d1899442,Club Family Hotel Serenissima,4.6,958,4,,1.0,Club Family Hotel Serenissima Gatteo a Mare,ok,2026-11-28T18:21:48+00:00
+ta:g194732-d2013893,Maree Hotel,4.9,350,3,,1.0,Maree Hotel Cesenatico,ok,2026-11-28T18:21:48+00:00
+ta:g194732-d21104697,Club Family Hotel Cesenatico Tosi Beach,4.7,1000,,,0.792,Club Family Hotel Tosi Beach Gatteo a Mare,ok,2026-11-28T18:21:48+00:00
+ta:g194732-d2308393,Hotel Trieste,4.8,255,3,,1.0,Hotel Trieste Cesenatico,ok,2026-11-28T18:21:48+00:00
 ta:g194739-d1577410,Al Giardino Degli Etruschi,4.9,238,4,,1.0,Al Giardino degli Etruschi Chiusi,ok,2026-11-26T19:45:49+00:00
 ta:g194739-d28110949,Agriturismo Podere Grotta Antica,5.0,325,,,1.0,Agriturismo Podere Grotta Antica Chiusi,ok,2026-11-26T19:45:49+00:00
 ta:g194739-d8309748,Residenza Dei Ricci,5.0,101,4,,1.0,Residenza Dei Ricci Chiusi,ok,2026-11-26T19:45:49+00:00
 ta:g194743-d8866261,La Casa sul Mare B&B,4.9,156,4,,1.0,La Casa Sul Mare Civitavecchia,ok,2026-11-27T20:09:43+00:00
+ta:g194745-d482242,"Cristallo, a Luxury Collection Resort & Spa, Cortina d'Ampezzo",4.6,390,,,0.9,Cristallo Resort & Spa Cortina d'Ampezzo,ok,2026-11-28T18:21:48+00:00
+ta:g194746-d1830286,Garnì La Tranquillitè,4.9,162,2,Free breakfast|Free Wi-Fi|Parking|Pet-friendly|Child-friendly,1.0,Garni La Tranquillite B&B Corvara in Badia,ok,2026-11-28T18:21:48+00:00
+ta:g194746-d233138,Hotel La Perla,4.7,490,5,,1.0,Hotel La Perla Corvara in Badia,ok,2026-11-28T18:21:48+00:00
 ta:g194753-d2136159,,,,,,0.0,Jolly B&B - Affittacamere Dimaro,not found,2026-11-26T19:45:49+00:00
 ta:g194760-d2407473,,,,,,0.48,Alkimia Smart Rooms Ferrara,not found,2026-11-26T19:45:49+00:00
 ta:g194760-d484859,Piazza Nova Guest House,5.0,642,,,1.0,Piazza Nova Guest House Ferrara,ok,2026-11-26T19:45:49+00:00
 ta:g194765-d2186650,Villa Olga Bed & Breakfast Formia,4.9,127,4,Free breakfast|Free Wi-Fi|Parking|Air conditioning|Pet-friendly|Child-friendly,0.9,Villa Olga Maranola-Trivio,ok,2026-11-27T20:09:43+00:00
 ta:g194790-d3800234,B&B Giuggiolando,4.9,257,5,,1.0,B&B Giuggiolando L'Aquila,ok,2026-11-27T20:09:43+00:00
+ta:g194796-d1151812,Hotel Miramare,4.7,644,4,,1.0,Hotel Miramare Lignano Sabbiadoro,ok,2026-11-28T18:21:48+00:00
 ta:g194796-d1170642,Hotel Bellavista,4.7,568,4,,1.0,Hotel Bellavista Lignano Sabbiadoro,ok,2026-11-27T20:09:43+00:00
 ta:g194796-d1473191,,,,,,0.0,Monaco Suites Hotel Lignano Sabbiadoro,not found,2026-11-27T20:09:43+00:00
+ta:g194796-d506975,Hotel Daniele,4.7,545,4,,1.0,Hotel Daniele Lignano Sabbiadoro,ok,2026-11-28T18:21:48+00:00
 ta:g194802-d2235843,B&B Antica Maison,4.9,80,,,1.0,B&B Antica Maison Loreto,ok,2026-11-26T19:45:49+00:00
 ta:g194802-d7002486,B&B A Portata di Mare,4.9,129,3,,1.0,B&B A Portata di Mare Loreto,ok,2026-11-26T19:45:49+00:00
 ta:g194819-d12563031,Casa Clementina - Marciano,4.9,266,4,,0.9,Casa Clementina Massa Lubrense,ok,2026-11-27T20:09:43+00:00
 ta:g194819-d13385790,,,,,,0.0,Relais Palazzo Del Barone Massa Lubrense,not found,2026-11-27T20:09:43+00:00
 ta:g194821-d1945473,B&B Le Eriche,5.0,72,,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Child-friendly,1.0,Le Eriche B&B Menaggio,ok,2026-11-27T20:09:43+00:00
+ta:g194823-d1476547,Hotel Miami Beach,4.4,585,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Air conditioning|Pet-friendly|Bar|Restaurant,0.9,Color Miami Beach Family Hotel Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g194823-d1489643,Club Family Hotel Michelangelo Milano Marittima,4.6,528,4,Free breakfast|Free Wi-Fi|Parking|Outdoor pool|Air conditioning|Pet-friendly|Bar|Restaurant,0.9,Club Family Hotel Michelangelo Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g194823-d2175614,Bellettini Hotel,4.8,506,4,Free breakfast|Free Wi-Fi|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Spa|Parking,1.0,Bellettini Hotel Cervia,ok,2026-11-28T18:21:48+00:00
+ta:g194825-d1168892,,,,,,0.0,Hotel Alle Alpi Beauty & Relax Moena,not found,2026-11-28T18:21:48+00:00
+ta:g194825-d2268316,Hotel Costabella,4.8,343,3,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Bar|Restaurant|Airport shuttle|Child-friendly,1.0,Hotel Costabella Falcade Alto,ok,2026-11-28T18:21:48+00:00
+ta:g194825-d528713,Hotel Piedibosco Moena,4.8,308,3,,0.9,Hotel Piedibosco Moena,ok,2026-11-28T18:21:48+00:00
+ta:g194825-d529191,Leading Relax Hotel Maria,4.5,512,4,,1.0,(with) Hotel Garden Moena Moena,ok,2026-11-28T18:21:48+00:00
+ta:g194825-d677729,Hotel Garden Moena,4.7,271,4,,1.0,Hotel Garden Moena Moena,ok,2026-11-28T18:21:48+00:00
+ta:g194832-d482692,Hotel Garden Terme Montegrotto,4.7,966,4,,0.9,Hotel Garden Terme Montegrotto Terme,ok,2026-11-28T18:21:48+00:00
+ta:g194832-d529633,Hotel Esplanade Tergesteo,4.7,2000,5,,0.9,Esplanade Tergesteo - Luxury Retreat Montegrotto Terme,ok,2026-11-28T18:21:48+00:00
 ta:g194833-d501862,,,,,,0.0,Total Tuscany Montepulciano,not found,2026-11-26T19:45:49+00:00
 ta:g194833-d618733,La Locanda di San Francesco,4.5,116,4,,0.905,Locanda San Francesco Montepulciano,ok,2026-11-26T19:45:49+00:00
 ta:g194834-d10399694,,,,,,0.0,B&B Le City Villa Raspa,not found,2026-11-27T20:09:43+00:00
 ta:g194835-d1125876,Palazzo Seneca,4.7,416,4,,1.0,(with) FonteAntica Norcia,ok,2026-11-26T19:45:49+00:00
 ta:g194835-d1383536,FonteAntica Agriturismo,4.8,200,4,,0.9,FonteAntica Norcia,ok,2026-11-26T19:45:49+00:00
 ta:g194838-d10897803,Viverenumana affittacamere e appartamenti,4.9,288,,Free breakfast|Free Wi-Fi|Free parking|Hot tub|Air conditioning|Pet-friendly|Spa|Kitchen in some rooms|Airport shuttle,0.9,Viverenumana Numana,ok,2026-11-26T19:45:49+00:00
+ta:g194841-d1084964,Hotel Grones,4.8,278,4,,1.0,Hotel Grones Ortisei,ok,2026-11-28T18:21:48+00:00
+ta:g194841-d269037,ADLER Dolomiti,4.8,1800,5,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Fitness centre|Spa|Bar,1.0,(with) ADLER Alpe Ortisei,ok,2026-11-28T18:21:48+00:00
+ta:g194841-d567581,Hotel Albion,4.8,757,4,,0.9,Mountain Spa Resort Hotel Albion Ortisei,ok,2026-11-28T18:21:48+00:00
+ta:g194841-d587525,,,,,,0.0,Hotel Uhrerhof-Deur Ortisei,not found,2026-11-28T18:21:48+00:00
+ta:g194841-d670996,Hotel Angelo Engel,4.8,454,4,,1.0,(with) Hotel Grones Ortisei,ok,2026-11-28T18:21:48+00:00
+ta:g194841-d967248,La Cort My Dollhouse - Adults Only,4.8,450,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Fitness centre|Spa|Bar,1.0,(with) ADLER Alpe Ortisei,ok,2026-11-28T18:21:48+00:00
 ta:g194843-d2061112,B&B Michelangeli,4.8,86,,,1.0,B&B Michelangeli Orvieto,ok,2026-11-27T20:09:43+00:00
 ta:g194843-d646632,,,,,,0.432,B&B Ripa Medici Rooms And Suites Orvieto,not found,2026-11-27T20:09:43+00:00
 ta:g194848-d1045345,Agriturismo Torre dei Preti,4.9,188,4,,1.0,Agriturismo Torre dei Preti Peschici,ok,2026-11-27T20:09:43+00:00
@@ -445,10 +558,35 @@ ta:g194867-d276585,Hotel Tramonto D'Oro,4.8,695,4,,1.0,(with) B&B La Barbera Pra
 ta:g194873-d2280506,Auditorium Rooms,4.9,47,3,,1.0,Auditorium Rooms Ravello,ok,2026-11-27T20:09:43+00:00
 ta:g194873-d472225,B&B Punta Civita,4.9,118,,Free breakfast|Free Wi-Fi|Parking ($)|Air conditioning|Child-friendly|Smoke-free property,1.0,B&B Punta Civita Atrani,ok,2026-11-27T20:09:43+00:00
 ta:g194874-d627174,Agriturismo Gravanella,4.6,137,,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Air conditioning|Pet-friendly|Bar|Restaurant|Kitchen in rooms,0.732,Agriturismo Savernano Pian di Sco,ok,2026-11-26T19:45:49+00:00
+ta:g194896-d1168513,Naturhotel Leitlhof,4.8,1500,4,,1.0,(with) Hotel Villa Stefania San Candido,ok,2026-11-28T18:21:48+00:00
+ta:g194896-d529349,Hotel Villa Stefania,4.7,291,4,,1.0,Hotel Villa Stefania San Candido,ok,2026-11-28T18:21:48+00:00
+ta:g194896-d9463893,,,,,,0.0,JOAS natur.hotel.b&b Sesto,not found,2026-11-28T18:21:48+00:00
+ta:g194897-d1124817,Hotel Armentarola,4.6,779,4,Free breakfast|Free Wi-Fi|Free parking|Indoor pool|Pet-friendly|Fitness centre|Spa|Bar,1.0,Armentarola Hotel Badia,ok,2026-11-28T18:21:48+00:00
+ta:g194897-d1391479,,,,,,0.0,Diamant Mountain Hotel Badia,not found,2026-11-28T18:21:48+00:00
+ta:g194897-d1718414,,,,,,0.0,Lagacio Hotel Mountain Residence Badia,not found,2026-11-28T18:21:48+00:00
+ta:g194897-d2587691,,,,,,0.0,Residence Ciasa Planat Badia,not found,2026-11-28T18:21:48+00:00
+ta:g194904-d1908100,Hotel Cendevaves,4.6,494,4,,0.9,Cendevaves Alpine Silence Santa Cristina Valgardena,ok,2026-11-28T18:21:48+00:00
+ta:g194904-d1945361,Vitalhotel Dosses,4.7,337,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Pet-friendly|Fitness centre|Spa,1.0,Vitalhotel Dosses Santa Cristina Valgardena,ok,2026-11-28T18:21:48+00:00
+ta:g194904-d7134941,Dorfhotel Beludei,4.9,357,4,,1.0,(with) Cendevaves Alpine Silence Santa Cristina Valgardena,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d1104983,Chalet S Dolomites,4.8,165,4,,1.0,Chalet S Dolomites Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d1146127,,,,,,0.0,The Laurin Small and Charming Selva,not found,2026-11-28T18:21:48+00:00
+ta:g194912-d1384390,Garni Crepaz,4.9,228,3,,1.0,Garni Crepaz Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d1390516,Hotel Sun Valley,4.8,194,4,,1.0,Hotel Sun Valley Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d1392530,,,,,,0.0,Freina Mountain Lifestyle Hotel Selva,not found,2026-11-28T18:21:48+00:00
 ta:g194912-d1650904,Mountain Chalet Pra Ronch,4.9,73,4,,1.0,Mountain Chalet Pra Ronch Santa Cristina Valgardena,ok,2026-11-26T19:45:49+00:00
+ta:g194912-d1717993,Giardin Boutique Hotel B&B,4.9,89,3,,1.0,Giardin - Boutique Hotel B&B Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d1911857,Garni Hotel Bel Vert,4.9,171,3,,1.0,Garni-Hotel Bel Vert Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d314489,Hotel Aaritz,4.8,252,4,,1.0,Hotel Aaritz Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d314491,Alpenroyal Hotel,4.7,376,5,,1.0,(with) Giardin - Boutique Hotel B&B Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d314512,Hotel Tyrol,4.8,246,5,,1.0,Hotel Tyrol Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194912-d951755,Hotel Granbaita Dolomites,4.8,500,5,,1.0,Granbaita Dolomites Selva,ok,2026-11-28T18:21:48+00:00
+ta:g194915-d1151840,Hotel Monika - Adults only,4.8,684,5,,0.9,(with) Hotel Royal Sesto,ok,2026-11-28T18:21:48+00:00
+ta:g194915-d1966924,Hotel Alpenblick,4.7,359,4,,1.0,(with) Hotel Royal Sesto,ok,2026-11-28T18:21:48+00:00
 ta:g194928-d1893325,B&B Sei Stelle,4.9,146,3,,1.0,B&b Sei Stelle Sulmona,ok,2026-11-27T20:09:43+00:00
 ta:g194928-d3228276,b&b Il Marchese del grillo,4.9,157,3,,1.0,B&B Il Marchese del Grillo Sulmona,ok,2026-11-27T20:09:43+00:00
 ta:g194930-d3200664,Dimora Monsignore,4.9,184,,,1.0,B&b Dimora Monsignore Termoli,ok,2026-11-27T20:09:43+00:00
+ta:g194940-d1522818,Hotel Hubertus,4.8,1400,5,,1.0,Hotel Hubertus Valdaora di Mezzo,ok,2026-11-28T18:21:48+00:00
+ta:g194940-d1535101,Bärenhotel,4.8,450,5,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Pet-friendly|Fitness centre,0.9,Das Bärenhotel Valdaora di Mezzo,ok,2026-11-28T18:21:48+00:00
 ta:g194943-d3292215,B&B Colle Selvotta,4.9,258,,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Air conditioning|Pet-friendly|Child-friendly|Smoke-free property,1.0,Bed and Breakfast Colle Selvotta Marina di Vasto,ok,2026-11-27T20:09:43+00:00
 ta:g194947-d1437339,Villa Ketty,4.9,320,,,1.0,Villa Ketty Resort Vico Equense,ok,2026-11-27T20:09:43+00:00
 ta:g194947-d2499974,,,,,,0.667,Villa Denise Meta,not found,2026-11-27T20:09:43+00:00
@@ -700,7 +838,20 @@ ta:g580201-d7052249,,,,,,0.0,BB Santalucia Conca dei Marini,not found,2026-11-27
 ta:g580223-d1554785,Park Hotel Argento,4.7,418,4,,1.0,(with) Villa Valentina Levanto,ok,2026-11-27T20:09:43+00:00
 ta:g580223-d3139976,Villa Valentina,4.9,159,,,1.0,Villa Valentina Levanto,ok,2026-11-27T20:09:43+00:00
 ta:g580223-d3436936,Agriturismo Costa di Faraggiana,4.8,129,4,,1.0,Agriturismo Costa di Faraggiana Levanto,ok,2026-11-27T20:09:43+00:00
+ta:g580234-d1015630,Hotel Cesa Padon SNC Crepaz Luciano & C.,4.8,349,3,,0.9,Hotel Cesa Padon Livinallongo del Col di Lana,ok,2026-11-28T18:21:48+00:00
 ta:g580240-d267490,,,,,,0.0,Ancora del Chianti Country B&B - Retreat in Tuscany Greve in Chianti,not found,2026-11-26T19:45:49+00:00
+ta:g580246-d1035722,,,,,,0.545,Hotel delle Nazioni Cavallino,not found,2026-11-28T18:21:48+00:00
+ta:g580246-d1109668,"Milton Boutique Hotel ""Adults Only""",4.7,391,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Hot tub|Air conditioning|Fitness centre|Bar,0.9,Milton Boutique Hotel Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d1171946,Hotel Sirenetta,4.6,271,4,,1.0,Hotel Sirenetta Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d1491197,Hotel Adriatic Palace,4.8,385,4,,1.0,Adriatic Palace Hotel Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d1641133,Hotel Galassia,4.4,446,4,,1.0,Hotel Galassia Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d314797,Principe Palace,4.4,360,4,,1.0,(with) Park Hotel Brasilia Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d454998,Park Hotel Brasilia,4.7,478,4,,1.0,Park Hotel Brasilia Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d529294,Hotel Orient & Pacific,4.7,436,4,,1.0,Hotel Orient & Pacific Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d529301,Hotel Cavalieri Palace,4.7,358,4,,1.0,Cavalieri Palace Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d584478,Hotel Bristol,4.7,709,4,,1.0,(with) Almar Jesolo Resort & Spa Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d6207800,Almar Jesolo Resort & Spa,4.6,1300,5,,1.0,Almar Jesolo Resort & Spa Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
+ta:g580246-d662400,Hotel Gardenia,4.9,1000,3,,1.0,Hotel Gardenia Lido di Iesolo,ok,2026-11-28T18:21:48+00:00
 ta:g580339-d631970,,,,,,0.552,Hotel Eden Spiez Spiez,not found,2026-11-23T17:07:41+00:00
 ta:g580344-d637840,,,,,,0.0,Märchenhotel Linthal,not found,2026-11-23T17:07:41+00:00
 ta:g580350-d1233030,,,,,,0.308,Lenk Lodge Lenk,not found,2026-11-23T17:07:41+00:00
@@ -710,6 +861,10 @@ ta:g580355-d1234359,Rivabella au Lac,4.8,160,,,1.0,Rivabella au Lac Brissago,ok,
 ta:g580359-d10537485,Hotel Alte Post Bonaduz,4.7,709,,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Bar|Restaurant|Airport shuttle|Full-service laundry|Accessible,1.0,Hotel Alte Post Bonaduz Saas-Fee,ok,2026-11-23T17:07:41+00:00
 ta:g580360-d8127631,Guarda Lodge,4.9,161,3,,1.0,Guarda Lodge Zernez,ok,2026-11-23T17:07:41+00:00
 ta:g580362-d1959467,,,,,,0.364,LARET Private Boutique Hotel Kappl,not found,2026-11-24T20:51:09+00:00
+ta:g5971121-d1166618,Excelsior Dolomites Life Resort,4.9,841,4,,1.0,(with) Hotel Olympia San Vigilio,ok,2026-11-28T18:21:48+00:00
+ta:g5971121-d1236842,Hotel Condor,4.8,550,4,,1.0,Hotel Condor San Vigilio,ok,2026-11-28T18:21:48+00:00
+ta:g5971121-d2188077,Hotel Olympia,4.8,244,3,,1.0,Hotel Olympia San Vigilio,ok,2026-11-28T18:21:48+00:00
+ta:g5971121-d252531,Hotel Monte Sella,4.8,269,4,,1.0,(with) Hotel Olympia San Vigilio,ok,2026-11-28T18:21:48+00:00
 ta:g608658-d1170227,Hotel Neubergerhof,4.8,481,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Pet-friendly|Fitness centre|Spa|Bar,0.9,Hotel... mein Neubergerhof Filzmoos,ok,2026-11-23T14:37:32+00:00
 ta:g608661-d10533258,,,,,,0.0,AlpenParks Hotel & Apartment Orgler Kaprun Kaprun,not found,2026-11-23T14:37:32+00:00
 ta:g608661-d1371831,,,,,,0.4,Pension St. Georg Kaprun,not found,2026-11-24T20:51:09+00:00
@@ -862,12 +1017,15 @@ ta:g656520-d646017,Kunzmann's Hotel,4.6,813,4,,1.0,Kunzmann's Hotel | Spa Bad Bo
 ta:g656615-d10483209,Rome Airport Inn,4.6,579,4,Free breakfast|Free Wi-Fi|Free parking|Air conditioning|Bar|Room service|Kitchen in some rooms|Airport shuttle,1.0,Rome Airport Inn Fiumicino-Isola Sacra,ok,2026-11-27T20:09:43+00:00
 ta:g656615-d2039718,,,,,,0.0,B&B Retro Lido di Ostia,not found,2026-11-27T20:09:43+00:00
 ta:g656615-d2058643,"Guest House ""Albis Rooms""",4.7,101,4,,0.9,Albis Rooms Fiumicino-Isola Sacra,ok,2026-11-27T20:09:43+00:00
+ta:g656841-d1457592,Hotel Garni Laurino,4.8,385,4,,1.0,Hotel Garnì Laurino Cavalese,ok,2026-11-28T18:21:48+00:00
+ta:g656842-d1552002,Hotel Alpen Tesitin,4.9,1100,5,,1.0,Hotel Alpen Tesitin Monguelfo,ok,2026-11-28T18:21:48+00:00
 ta:g656889-d503428,Hotel Castell,4.8,337,,,1.0,Hotel Castell Zuoz,ok,2026-11-24T20:51:09+00:00
 ta:g657849-d10277887,Assisium Agriturismo,4.7,621,4,,1.0,Assisium Agriturismo Santa Maria degli Angeli,ok,2026-11-26T19:45:49+00:00
 ta:g658282-d2480709,,,,,,0.0,Hotel Annelies Schladming,not found,2026-11-24T20:51:09+00:00
 ta:g658285-d2241394,Hotel Das Köhle,4.8,172,4,,0.9,Hotel & Garni Das Kohle Serfaus,ok,2026-11-23T15:46:35+00:00
 ta:g658716-d1367444,Familienresort Buchau am Achensee,4.7,838,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Pet-friendly|Fitness centre|All-inclusive available,0.9,Familienresort Buchau Jenbach,ok,2026-11-23T15:46:35+00:00
 ta:g659313-d13995694,"Chut ! c'est ici, chambres d'hôtes Venelles",5.0,85,,,0.9,Chut ! c'est ici Venelles,ok,2026-11-25T20:03:37+00:00
+ta:g659470-d1189304,Hotel Madonnina,4.7,780,3,,1.0,Hotel Madonnina Soraga,ok,2026-11-28T18:21:48+00:00
 ta:g659640-d1027842,,,,,,0.714,Löwen Hotel Montafon Schruns,not found,2026-11-23T17:07:41+00:00
 ta:g660756-d1184847,Reduce Hotel Thermal Bad Tatzmannsdorf,4.7,709,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Pet-friendly|Fitness centre|Spa,0.9,(with) Reduce Hotel Vital Bad Tatzmannsdorf,ok,2026-11-23T15:46:35+00:00
 ta:g660756-d1373883,Reduce Hotel Vital Bad Tatzmannsdorf,4.5,881,3,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Pet-friendly|Fitness centre,0.9,Reduce Hotel Vital Bad Tatzmannsdorf,ok,2026-11-23T15:46:35+00:00
@@ -882,6 +1040,9 @@ ta:g666530-d10124343,Dachsteinkönig – Familux Resort,4.9,1800,5,,1.0,Dachstei
 ta:g666530-d1020558,,,,,,0.48,Landhaus Koller Bad Goisern,not found,2026-11-23T14:37:32+00:00
 ta:g666969-d664228,,,,,,0.0,Wellness & Naturresort Reischlhof Sonnen,not found,2026-11-25T20:03:37+00:00
 ta:g667020-d1236658,,,,,,0.0,Hotel Schwaigerhof Schladming,not found,2026-11-23T14:37:32+00:00
+ta:g668546-d1382610,,,,,,0.581,Family Hotel Andes Vigo di Fassa,not found,2026-11-28T18:21:48+00:00
+ta:g668546-d3836197,Ciarnadoi Spa Suite Hotel Val di Fassa,4.2,409,3,Free breakfast|Free Wi-Fi|Free parking|Indoor pool|Hot tub|Spa|Bar|Restaurant,0.9,Hotel Ciarnadoi Vigo di Fassa,ok,2026-11-28T18:21:48+00:00
+ta:g668546-d633921,MyTime Hotels La Grotta Vigo di Fassa,4.8,435,4,,0.9,MyTime Hotels La Grotta Vigo di Fassa,ok,2026-11-28T18:21:48+00:00
 ta:g669639-d5291539,"LODJI, a 4-star tourist hotel.",4.7,575,,Breakfast|Free Wi-Fi|Parking ($)|Indoor pool|Hot tub|Pet-friendly|Fitness centre|Spa,0.9,Lodji Hotel Saint-Martin-de-Belleville,ok,2026-11-25T20:03:37+00:00
 ta:g670544-d645367,Wellnesshotel Erlebach Riezlern - Kleinwalsertal,4.6,231,4,Breakfast ($)|Free Wi-Fi|Free parking|Outdoor pool|Pet-friendly|Spa|Bar|Restaurant,0.9,Hotel Erlebach Mittelberg,ok,2026-11-23T17:07:41+00:00
 ta:g670762-d234520,,,,,,0.0,Oberjoch - Familux Resort Schattwald,not found,2026-11-24T20:51:09+00:00
@@ -897,10 +1058,12 @@ ta:g676650-d3749911,Gradonna Mountain Resort Châlets & Hotel,4.8,587,4,Breakfas
 ta:g676650-d7676365,,,,,,0.545,MoaAlm Mountain Retreat Matrei in Osttirol,not found,2026-11-24T20:51:09+00:00
 ta:g676772-d1954803,Romantic hotel Mlyn Karlstejn,4.5,764,,Free breakfast|Free Wi-Fi|Free parking|Hot tub|Air conditioning|Fitness centre|Bar|Restaurant|Room service,0.9,Hotel Karlštejn & Spa Revnice,ok,2026-11-24T20:51:09+00:00
 ta:g677523-d610090,IL Canto Del Sole,4.9,218,4,,1.0,Il Canto del Sole Ponte A Tressa,ok,2026-11-26T19:45:49+00:00
+ta:g681249-d4064587,Hyatt Centric Murano Venice,4.5,1700,4,,1.0,Hyatt Centric Murano Venice Murano,ok,2026-11-28T18:21:48+00:00
 ta:g6885244-d2485745,Il Borgo di Via Chiesa CIN:037030B4WO6UTWWJ,4.9,68,,037030B4WO6UTWWJ: Free breakfast|Free Wi-Fi|Free parking|Air conditioning|Accessible|Child-friendly|Smoke-free property,0.9,Il Borgo di Via Chiesa Granarolo dell'Emilia e Viadagola,ok,2026-11-26T19:45:49+00:00
 ta:g729917-d258717,"Casa Portagioia, Tuscany B&B",5.0,62,4,Free breakfast|Free Wi-Fi|Free parking|Outdoor pool|Air conditioning|Pet-friendly|Restaurant|Kitchen in some rooms,1.0,Casa Portagioia - Tuscany Bed and Breakfast Castiglion Fiorentino,ok,2026-11-26T19:45:49+00:00
 ta:g736252-d4811665,Les Trompeurs Chez Odette,4.9,126,3,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Child-friendly,0.75,Les Trompeurs Chambres D'Hotes Cogne,ok,2026-11-27T20:09:43+00:00
 ta:g754051-d10033788,Castellum Hotel Hollókő,4.7,1900,4,,1.0,Castellum Hotel Hollókő Rimoc,ok,2026-11-26T19:45:49+00:00
+ta:g775302-d1993151,Residence Al Lago,4.7,170,,,1.0,Residence Al Lago Auronzo,ok,2026-11-28T18:21:48+00:00
 ta:g776159-d588925,,,,,,0.0,Garni B&B La Rua Pescocostanzo,not found,2026-11-27T20:09:43+00:00
 ta:g776244-d650210,Hotel KOLLERs,4.8,511,4,,1.0,KOLLER's Hotel Seeboden,ok,2026-11-24T20:51:09+00:00
 ta:g780652-d12986998,Dimora Naviglio B&B,4.9,73,3,,1.0,Dimora Naviglio Dolo,ok,2026-11-26T19:45:49+00:00
@@ -927,9 +1090,12 @@ ta:g811455-d575300,Hotel Quellenhof Leutasch,4.8,859,4,,1.0,Hotel Quellenhof Leu
 ta:g811462-d1595255,,,,,,0.0,Premium Wanderhotel Steirerhof Schladming,not found,2026-11-23T14:37:32+00:00
 ta:g8309764-d1849253,"Petit Hôtel Confidentiel · Hôtel 5 étoiles, a 5-star tourist hotel.",4.8,451,,Breakfast ($)|Free Wi-Fi|Parking|Indoor pool|Hot tub|Air conditioning|Pet-friendly|Fitness centre,0.9,Petit Hotel Confidentiel Jacob-Bellecombette,ok,2026-11-25T20:03:37+00:00
 ta:g8553459-d19806813,Hotel de l'Ours Preles,4.9,319,,Free breakfast|Free Wi-Fi|Free parking|Pet-friendly|Bar|Restaurant|Accessible|Business centre|Smoke-free property,1.0,Hotel de l’Ours Preles La Neuveville,ok,2026-11-23T17:07:41+00:00
+ta:g858371-d1125725,Brunet Dolomites Resort,4.8,1500,4,,1.0,Brunet The Dolomites Resort Fiera di Primiero,ok,2026-11-28T18:21:48+00:00
+ta:g858371-d1224789,Hotel Mirabello - Slow Hotel Spa Benessere in Trentino,4.7,3200,4,,0.9,(with) Brunet The Dolomites Resort Fiera di Primiero,ok,2026-11-28T18:21:48+00:00
 ta:g939822-d286609,,,,,,0.286,Hotel Schloss Seefels Schiefling am See,not found,2026-11-23T14:37:32+00:00
 ta:g939841-d1153220,,,,,,0.429,Hotel Garni Frohnatur Langkampfen,not found,2026-11-23T15:46:35+00:00
 ta:g948560-d2455437,Boutiquehotel Clara,4.9,230,3,Free breakfast|Free Wi-Fi|Free parking|Spa|Kitchen in some rooms|Golf|Accessible|Child-friendly,0.839,Boutique Hotel Clara Riscone,ok,2026-11-26T19:45:49+00:00
 ta:g948560-d529642,Hotel Rudolf,4.8,870,4,Free breakfast|Free Wi-Fi|Free parking|Pools|Hot tub|Air conditioning|Pet-friendly|Fitness centre,1.0,(with) Boutique Hotel Clara Riscone,ok,2026-11-26T19:45:49+00:00
+ta:g949926-d14009018,,,,,,0.348,You & Me Beach Hotel Santa Giustina,not found,2026-11-28T18:21:48+00:00
 ta:g954021-d582835,7132 House of Architects,4.2,251,5,,0.9,7132 Hotel Hinterrhein,ok,2026-11-23T17:07:41+00:00
 ta:g9745745-d10171320,Avalon Resort & SPA,4.7,1400,5,,1.0,Avalon Resort & Spa Miskolc,ok,2026-11-26T19:45:49+00:00
