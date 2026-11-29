@@ -1,8 +1,7 @@
-15:44:28 id Chalet Blanche: not found j1D2mq8l Appart'hotel Bellamy Chamonix 0.28 km (63 hotels in the area)
-15:45:14 21 searches, 43 hotel-nights priced
-15:45:52 41 searches, 61 hotel-nights priced
-15:46:30 61 searches, 69 hotel-nights priced
-15:47:12 81 searches, 104 hotel-nights priced
-15:48:40 101 searches, 385 hotel-nights priced
-15:49:38 121 searches, 448 hotel-nights priced
-15:49:42 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 121, 'priced': 448, 'available': 448, 'errors': 0, 'stored_nights': 2738, 'ids_coverage': '524/1500'}
+19:36:23 20 searches, 15 hotel-nights priced
+19:37:01 40 searches, 33 hotel-nights priced
+19:37:55 60 searches, 73 hotel-nights priced
+19:38:39 80 searches, 103 hotel-nights priced
+19:39:13 100 searches, 125 hotel-nights priced
+19:39:41 120 searches, 140 hotel-nights priced
+19:39:44 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 140, 'available': 140, 'errors': 0, 'stored_nights': 2430, 'ids_coverage': '524/1500'}
