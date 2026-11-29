@@ -1,1 +1,5 @@
-12:18:29 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '662/1500'}
+16:10:04 Chalet Blanche Chamonix-Mont-Blanc: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-selenium='autosugg
+16:10:24 id Chalet Blanche: not found 10555190 Chalet Blanche Neige 42.67 km
+16:10:26 agoda: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '662/1500'}
