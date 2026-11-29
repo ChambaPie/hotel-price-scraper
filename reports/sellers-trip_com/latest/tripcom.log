@@ -1,8 +1,4 @@
-15:44:35 id Chalet Blanche: not found 2133661 Chalet Hôtel le Prieuré & Spa 0.65 km
-15:45:02 Green Rose 2027-01-08: not in the answer ([])
-15:45:24 Green Rose 2027-07-09: not in the answer ([])
-15:45:46 Park Chalet Village 2026-12-18: not in the answer ([])
-15:55:18 Hotel Garni Dello Sportivo 2027-04-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=330
-16:15:13 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 103, 'priced': 25, 'available': 8, 'errors': 1, 'missing': 78, 'stored_nights': 1170, 'ids_coverage': '1270/1500'}
+19:35:51 Au Coeur du Village 2027-05-07: not in the answer ([])
+19:36:13 Au Coeur du Village 2027-11-05: not in the answer ([])
+19:36:38 Hôtel Chalet Alpage 2027-07-07: not in the answer ([])
+20:05:34 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 134, 'priced': 59, 'available': 24, 'errors': 0, 'missing': 75, 'stored_nights': 1204, 'ids_coverage': '1270/1500'}
