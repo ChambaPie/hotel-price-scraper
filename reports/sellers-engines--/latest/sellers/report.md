@@ -2,14 +2,14 @@
 
 ## Official websites: booking engines
 
-1067 of 1500 watched hotels have an official website in OpenStreetMap; 966 answered.
+1067 of 1500 watched hotels have an official website in OpenStreetMap; 969 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 453 |
-| simplebooking | 110 |
+| (not recognised) | 456 |
+| simplebooking | 111 |
 | synxis | 74 |
-| seekda | 61 |
+| seekda | 62 |
 | d_edge | 33 |
 | bookingexpert | 30 |
 | vertical_booking | 27 |
@@ -19,14 +19,14 @@
 | wubook | 11 |
 | krossbooking | 11 |
 | octorate | 11 |
-| feratel | 9 |
 | bookassist | 9 |
+| feratel | 8 |
 | easybooking | 8 |
 | casablanca | 8 |
 | scidoo | 8 |
-| siteminder | 7 |
 | dirs21 | 7 |
 | mews | 7 |
+| siteminder | 6 |
 | reservit | 6 |
 | passepartout | 5 |
 | iperbooking | 5 |
@@ -85,4 +85,4 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
 
-Sites not answering 200: 403 x47, 503 x12, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x6, 404 x5, error: [Errno 101] Network is unreachable x5, 202 x3
+Sites not answering 200: 403 x47, 503 x12, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x6, 404 x5, 202 x3, error: [Errno 101] Network is unreachable x2
