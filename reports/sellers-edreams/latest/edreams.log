@@ -1,25 +1,22 @@
-15:44:42 position 27037: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:44:42 id Chalet Blanche: not found 11219684 Chalet Du Crey 60.05 km
-15:45:10 20 searches, 21 hotel-nights priced
-15:45:40 40 searches, 63 hotel-nights priced
-15:46:12 60 searches, 125 hotel-nights priced
-15:46:47 80 searches, 211 hotel-nights priced
-15:47:24 100 searches, 369 hotel-nights priced
-15:47:56 120 searches, 475 hotel-nights priced
-15:48:27 140 searches, 514 hotel-nights priced
-15:48:56 160 searches, 559 hotel-nights priced
-15:49:28 180 searches, 603 hotel-nights priced
-15:50:05 200 searches, 694 hotel-nights priced
-15:50:40 220 searches, 781 hotel-nights priced
-15:51:12 240 searches, 828 hotel-nights priced
-15:51:45 260 searches, 891 hotel-nights priced
-15:52:21 280 searches, 993 hotel-nights priced
-15:52:53 300 searches, 1044 hotel-nights priced
-15:53:24 320 searches, 1118 hotel-nights priced
-15:53:54 340 searches, 1148 hotel-nights priced
-15:54:24 360 searches, 1193 hotel-nights priced
-15:54:55 380 searches, 1219 hotel-nights priced
-15:55:24 400 searches, 1258 hotel-nights priced
-15:55:53 420 searches, 1308 hotel-nights priced
-15:56:22 440 searches, 1346 hotel-nights priced
-15:56:39 edreams: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 446, 'priced': 1403, 'available': 1403, 'errors': 0, 'stored_nights': 35051, 'ids_coverage': '598/1500'}
+19:35:49 20 searches, 55 hotel-nights priced
+19:36:24 40 searches, 158 hotel-nights priced
+19:37:00 60 searches, 283 hotel-nights priced
+19:37:35 80 searches, 389 hotel-nights priced
+19:38:06 100 searches, 436 hotel-nights priced
+19:38:40 120 searches, 475 hotel-nights priced
+19:39:25 140 searches, 617 hotel-nights priced
+19:40:18 160 searches, 835 hotel-nights priced
+19:41:10 180 searches, 1020 hotel-nights priced
+19:42:02 200 searches, 1229 hotel-nights priced
+19:43:02 220 searches, 1593 hotel-nights priced
+19:44:09 240 searches, 2046 hotel-nights priced
+19:45:15 260 searches, 2505 hotel-nights priced
+19:46:24 280 searches, 3028 hotel-nights priced
+19:47:32 300 searches, 3504 hotel-nights priced
+19:48:19 320 searches, 3732 hotel-nights priced
+19:48:52 340 searches, 3780 hotel-nights priced
+19:49:27 360 searches, 3864 hotel-nights priced
+19:50:10 380 searches, 4021 hotel-nights priced
+19:51:00 400 searches, 4221 hotel-nights priced
+19:51:31 420 searches, 4268 hotel-nights priced
+19:51:57 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 4384, 'available': 4384, 'errors': 0, 'stored_nights': 37162, 'ids_coverage': '598/1500'}
