@@ -1,9 +1,7 @@
-18:41:15 id Chalet Aux Joux: not found 9W3Vaw6G Hotel l'Equipe 0.77 km (12 hotels in the area)
-18:41:15 id Ara Maris Hotel & Spa: not found jdYZyQMG Rossy House Sorrento 0.1 km (110 hotels in the area)
-18:42:01 22 searches, 16 hotel-nights priced
-18:42:59 42 searches, 33 hotel-nights priced
-18:43:57 62 searches, 81 hotel-nights priced
-18:45:00 82 searches, 122 hotel-nights priced
-18:45:57 102 searches, 132 hotel-nights priced
-18:46:50 122 searches, 147 hotel-nights priced
-18:46:53 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 147, 'available': 147, 'errors': 0, 'stored_nights': 2430, 'ids_coverage': '523/1500'}
+22:32:10 20 searches, 4 hotel-nights priced
+22:33:09 40 searches, 24 hotel-nights priced
+22:34:02 60 searches, 43 hotel-nights priced
+22:34:45 80 searches, 60 hotel-nights priced
+22:35:40 100 searches, 80 hotel-nights priced
+22:36:31 120 searches, 90 hotel-nights priced
+22:36:34 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 90, 'available': 90, 'errors': 0, 'stored_nights': 2373, 'ids_coverage': '523/1500'}
