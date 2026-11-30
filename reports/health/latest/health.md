@@ -1,9 +1,9 @@
 ## Health check
 
-- `booking.yml`: last success 2026-11-29T16:04:15Z
-- `clock.yml`: last success 2026-11-29T13:23:02Z
-- `catalog.yml`: last success 2026-11-29T12:59:11Z
-- `osm.yml`: last success 2026-11-23T10:57:52Z
-- `places.yml`: last success 2026-11-28T18:42:05Z
+- `booking.yml`: last success 2026-11-30T20:30:47Z
+- `clock.yml`: last success 2026-11-30T16:09:23Z
+- `catalog.yml`: last success 2026-11-30T14:50:41Z
+- `osm.yml`: last success 2026-11-30T12:05:24Z
+- `places.yml`: last success 2026-11-29T19:11:23Z
 - `sellers.yml`: last success 2026-11-27T10:24:52Z
-- `vendors.yml`: last success 2026-11-29T12:43:33Z
+- `vendors.yml`: last success 2026-11-30T18:01:00Z
