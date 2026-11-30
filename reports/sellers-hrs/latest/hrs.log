@@ -1,4 +1,2 @@
-18:40:50 id Chalet Aux Joux: not found 1541168 Chalet Tara 0.99 km
-18:40:51 id Ara Maris Hotel & Spa: ok 763245 Ara Maris 0.01 km
-18:40:53 took HRS's own hotel search from its results page
-18:54:59 hrs: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 240, 'priced': 5916, 'available': 991, 'errors': 0, 'stored_nights': 94139, 'ids_coverage': '938/1500'}
+22:31:22 took HRS's own hotel search from its results page
+22:42:23 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 240, 'priced': 5916, 'available': 1263, 'errors': 0, 'stored_nights': 94139, 'ids_coverage': '938/1500'}
