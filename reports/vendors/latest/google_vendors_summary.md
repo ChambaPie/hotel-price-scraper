@@ -1,6 +1,6 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 15 of 15 due (0 with a list of sellers); coverage 478/1500; official site listed for 254, website address known for 835.
+Checked 0 of 0 due (0 with a list of sellers); coverage 478/1500; official site listed for 254, website address known for 835.
 
 | vendor | hotels |
 |---|---|
