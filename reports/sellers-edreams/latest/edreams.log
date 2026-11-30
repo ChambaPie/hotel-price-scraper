@@ -1,27 +1,23 @@
-18:41:07 position 26198271: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-18:41:08 position 28989: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-18:41:08 id Chalet Aux Joux: not found    km
-18:41:09 id Ara Maris Hotel & Spa: ok 163967 Ara Maris Hotel & Spa 0.18 km
-18:41:40 20 searches, 29 hotel-nights priced
-18:42:15 40 searches, 145 hotel-nights priced
-18:42:46 60 searches, 188 hotel-nights priced
-18:43:19 80 searches, 280 hotel-nights priced
-18:43:49 100 searches, 339 hotel-nights priced
-18:44:28 120 searches, 473 hotel-nights priced
-18:45:02 140 searches, 593 hotel-nights priced
-18:45:43 160 searches, 738 hotel-nights priced
-18:46:33 180 searches, 974 hotel-nights priced
-18:47:07 200 searches, 1033 hotel-nights priced
-18:47:41 220 searches, 1115 hotel-nights priced
-18:48:16 240 searches, 1197 hotel-nights priced
-18:48:54 260 searches, 1285 hotel-nights priced
-18:49:27 280 searches, 1320 hotel-nights priced
-18:49:57 300 searches, 1358 hotel-nights priced
-18:50:32 320 searches, 1425 hotel-nights priced
-18:51:05 340 searches, 1516 hotel-nights priced
-18:51:35 360 searches, 1543 hotel-nights priced
-18:52:07 380 searches, 1845 hotel-nights priced
-18:52:40 400 searches, 2248 hotel-nights priced
-18:53:15 420 searches, 2693 hotel-nights priced
-18:53:50 440 searches, 3036 hotel-nights priced
-18:54:05 edreams: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 445, 'priced': 3104, 'available': 3104, 'errors': 0, 'stored_nights': 35573, 'ids_coverage': '598/1500'}
+22:32:09 20 searches, 238 hotel-nights priced
+22:32:40 40 searches, 650 hotel-nights priced
+22:33:09 60 searches, 1063 hotel-nights priced
+22:33:39 80 searches, 1487 hotel-nights priced
+22:34:07 100 searches, 1549 hotel-nights priced
+22:34:38 120 searches, 1590 hotel-nights priced
+22:35:09 140 searches, 1625 hotel-nights priced
+22:35:42 160 searches, 1688 hotel-nights priced
+22:36:18 180 searches, 1790 hotel-nights priced
+22:36:54 200 searches, 1962 hotel-nights priced
+22:37:24 220 searches, 2000 hotel-nights priced
+22:37:54 240 searches, 2046 hotel-nights priced
+22:38:25 260 searches, 2089 hotel-nights priced
+22:38:57 280 searches, 2145 hotel-nights priced
+22:39:34 300 searches, 2239 hotel-nights priced
+22:40:09 320 searches, 2316 hotel-nights priced
+22:40:40 340 searches, 2353 hotel-nights priced
+22:41:16 360 searches, 2478 hotel-nights priced
+22:41:47 380 searches, 2523 hotel-nights priced
+22:42:17 400 searches, 2551 hotel-nights priced
+22:42:50 420 searches, 2635 hotel-nights priced
+22:43:20 440 searches, 2672 hotel-nights priced
+22:43:23 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 440, 'priced': 2672, 'available': 2672, 'errors': 0, 'stored_nights': 35039, 'ids_coverage': '598/1500'}
