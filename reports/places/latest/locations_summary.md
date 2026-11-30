@@ -1,6 +1,6 @@
 ## Hotel positions
 
-Located 1 of 1 due; coverage 1500/1500. Status: confirmed 848, listing only 646, check 4, corrected 2. Source: osm 749, listing 650, photon 101. Photon searches 1 (0 failed).
+Located 2 of 2 due; coverage 1500/1500. Status: confirmed 849, listing only 645, check 4, corrected 2. Source: osm 749, listing 649, photon 102. Photon searches 2 (0 failed).
 
 Moved furthest from the listed position:
 
