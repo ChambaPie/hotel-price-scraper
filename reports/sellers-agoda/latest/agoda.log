@@ -1,1 +1,4 @@
-03:41:54 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 752, 'priced': 728, 'available': 153, 'errors': 0, 'available_by_lead': {'0-30 days': [57, 182], '91-180 days': [58, 182], '181-365 days': [38, 364]}, 'cities': '310 with mapped hotels', 'stored_nights': 11668, 'ids_coverage': '662/1500'}
+07:26:19 city 16582 2027-03-07: citySearch HTTP 500: {"errors":[{"message":"Exception in component : ShardSQL message : Future has timed out after 500 milliseconds and exceptionMessage: Future has timed out after 500 milliseconds "}
+07:26:21 city 16582 2027-03-07: citySearch HTTP 500: {"errors":[{"message":"Exception in component : ShardSQL message : Future has timed out after 500 milliseconds and exceptionMessage: Future has timed out after 500 milliseconds "}
+07:26:38 took a fresh request from Agoda's page (1)
+07:32:44 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 762, 'priced': 738, 'available': 158, 'errors': 2, 'available_by_lead': {'0-30 days': [58, 185], '91-180 days': [59, 183], '181-365 days': [41, 370]}, 'cities': '310 with mapped hotels', 'stored_nights': 11678, 'ids_coverage': '662/1500'}
