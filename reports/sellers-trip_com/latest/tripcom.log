@@ -1,4 +1,7 @@
-17:46:04 Hotel Al Ponte Mocenigo 2027-08-11: not in the answer ([])
-17:46:37 Residenza Corte Antica B&B 2027-01-05: not in the answer ([])
-17:46:59 Residenza Corte Antica B&B 2027-07-06: not in the answer ([])
-18:15:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 212, 'priced': 154, 'available': 107, 'errors': 0, 'missing': 58, 'stored_nights': 1292, 'ids_coverage': '1270/1500'}
+21:37:03 Hotel Waltershof 2027-01-08: not in the answer ([])
+21:37:25 Hotel Waltershof 2027-07-09: not in the answer ([])
+21:37:47 Alps Oriental Wellness Hotel 2027-03-05: not in the answer ([])
+21:42:06 Villa Fortezza Antique Rooms 2027-05-22: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=318
+22:06:58 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 113, 'priced': 38, 'available': 16, 'errors': 1, 'missing': 75, 'stored_nights': 1176, 'ids_coverage': '1270/1500'}
