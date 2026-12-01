@@ -1,7 +1,4 @@
-06:13:37 Hotel Babymio 2027-01-13: not in the answer ([])
-06:13:59 Hotel Babymio 2027-07-14: not in the answer ([])
-06:14:24 Hotel Kristall - Adults Only 2027-07-24: not in the answer ([])
-06:25:24 Wellness Hotel Chopok 2026-12-29: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=954
-06:43:36 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 46, 'available': 22, 'errors': 1, 'missing': 73, 'stored_nights': 1184, 'ids_coverage': '1270/1500'}
+10:04:29 Alpin Hotel Sonnblick 2027-01-15: not in the answer ([])
+10:04:51 Alpin Hotel Sonnblick 2027-07-16: not in the answer ([])
+10:05:13 DolceVita Ambiez B&B 2027-03-31: not in the answer ([])
+10:34:25 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 150, 'priced': 80, 'available': 43, 'errors': 0, 'missing': 70, 'stored_nights': 1218, 'ids_coverage': '1270/1500'}
