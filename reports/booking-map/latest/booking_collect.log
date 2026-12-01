@@ -1,42 +1,43 @@
-14:55:34 session token: yes
-14:56:01 town Rome: 199 cards, 0 of 13 matched
-14:56:15 empty search 'Lido di Iesolo': landed on https://www.booking.com/searchresults.en-gb.html?ss=Lido%20di%20Iesolo&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selecte title 'Booking.com: Search results: Lido%20di%20Iesolo. Book your hotel now!'
-14:56:28 empty search 'Lido di Iesolo': landed on https://www.booking.com/searchresults.en-gb.html?ss=Lido%20di%20Iesolo&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selecte title 'Booking.com: Search results: Lido%20di%20Iesolo. Book your hotel now!'
-14:56:28 town Lido di Iesolo: 0 cards, 0 of 12 matched
-14:56:54 town Venice: 151 cards, 0 of 10 matched
-14:57:20 town Riccione: 141 cards, 0 of 7 matched
-14:57:47 town Stare Mesto: 82 cards, 0 of 6 matched
-14:58:15 town Florence: 199 cards, 0 of 6 matched
-14:58:40 town Cervia: 155 cards, 0 of 6 matched
-14:59:08 town Andalo: 30 cards, 0 of 6 matched
-14:59:34 town Sankt Anton am Arlberg: 12 cards, 0 of 5 matched
-15:00:00 town Morzine: 15 cards, 0 of 5 matched
-15:00:13 empty search 'Capezzano Inferiore': landed on https://www.booking.com/searchresults.en-gb.html?ss=Capezzano%20Inferiore&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&sele title 'Booking.com: Search results: Capezzano%20Inferiore. Book your hotel now!'
-15:00:25 town Capezzano Inferiore: 0 cards, 0 of 5 matched
-15:00:52 town Cattolica: 125 cards, 0 of 5 matched
-15:01:18 town Verona: 173 cards, 0 of 4 matched
-15:01:45 town Vatican City: 199 cards, 1 of 4 matched
-15:02:12 town Napoli: 197 cards, 0 of 4 matched
-15:02:39 town Sorrento: 126 cards, 0 of 4 matched
-15:03:05 town Sesto: 6 cards, 0 of 4 matched
-15:03:32 town Praiano: 164 cards, 0 of 4 matched
-15:04:04 town Stans: 61 cards, 0 of 3 matched
-15:04:31 town Seefeld in Tirol: 14 cards, 0 of 3 matched
-15:04:58 town Saas-Fee: 15 cards, 0 of 3 matched
-15:05:24 town Zermatt: 18 cards, 0 of 3 matched
-15:05:50 town Montepulciano: 111 cards, 0 of 3 matched
-15:06:17 town Massa Lubrense: 199 cards, 1 of 3 matched
-15:06:43 town Lana: 0 cards, 0 of 3 matched
-15:07:10 town Naturno: 7 cards, 0 of 3 matched
-15:07:35 town Soelden: 5 cards, 0 of 2 matched
-15:08:01 town Fiss: 4 cards, 0 of 2 matched
-15:08:26 town Graen: 8 cards, 0 of 2 matched
-15:08:52 town Lech: 14 cards, 0 of 2 matched
-15:09:19 town Arosa: 27 cards, 0 of 2 matched
-15:09:47 town Montana: 181 cards, 0 of 2 matched
-15:10:14 town Mala Strana: 168 cards, 0 of 2 matched
-15:10:14 mapping: 2 found, 0 not found; 1036 mapped
-## Booking.com collection (mapping, last-minute): 0 calendars, 0 calls, 921 s
+19:06:51 session token: yes
+19:07:04 empty search 'Rome': landed on https://www.booking.com/searchresults.en-gb.html?ss=Rome&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR title 'Booking.com: Search results: Rome. Book your hotel now!'
+19:07:17 empty search 'Rome': landed on https://www.booking.com/searchresults.en-gb.html?ss=Rome&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR title 'Booking.com: Search results: Rome. Book your hotel now!'
+19:07:17 town Rome: 0 cards, 0 of 13 matched
+19:07:30 empty search 'Lido di Iesolo': landed on https://www.booking.com/searchresults.en-gb.html?ss=Lido%20di%20Iesolo&checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selecte title 'Booking.com: Search results: Lido%20di%20Iesolo. Book your hotel now!'
+19:07:42 town Lido di Iesolo: 0 cards, 0 of 12 matched
+19:08:08 town Venice: 0 cards, 0 of 10 matched
+19:08:33 town Riccione: 0 cards, 0 of 7 matched
+19:08:58 town Stare Mesto: 0 cards, 0 of 6 matched
+19:09:24 town Florence: 0 cards, 0 of 6 matched
+19:09:49 town Cervia: 0 cards, 0 of 6 matched
+19:10:15 town Andalo: 0 cards, 0 of 6 matched
+19:10:41 town Sankt Anton am Arlberg: 0 cards, 0 of 5 matched
+19:11:06 town Morzine: 0 cards, 0 of 5 matched
+19:11:32 town Capezzano Inferiore: 0 cards, 0 of 5 matched
+19:11:57 town Cattolica: 0 cards, 0 of 5 matched
+19:12:23 town Verona: 0 cards, 0 of 4 matched
+19:12:48 town Napoli: 0 cards, 0 of 4 matched
+19:13:13 town Sorrento: 0 cards, 0 of 4 matched
+19:13:39 town Sesto: 0 cards, 0 of 4 matched
+19:14:04 town Praiano: 0 cards, 0 of 4 matched
+19:14:29 town Stans: 0 cards, 0 of 3 matched
+19:14:55 town Seefeld in Tirol: 0 cards, 0 of 3 matched
+19:15:20 town Saas-Fee: 0 cards, 0 of 3 matched
+19:15:45 town Zermatt: 0 cards, 0 of 3 matched
+19:16:11 town Montepulciano: 0 cards, 0 of 3 matched
+19:16:36 town Vatican City: 0 cards, 0 of 3 matched
+19:17:01 town Lana: 0 cards, 0 of 3 matched
+19:17:26 town Naturno: 0 cards, 0 of 3 matched
+19:17:52 town Soelden: 0 cards, 0 of 2 matched
+19:18:17 town Fiss: 0 cards, 0 of 2 matched
+19:18:42 town Graen: 0 cards, 0 of 2 matched
+19:19:08 town Lech: 0 cards, 0 of 2 matched
+19:19:33 town Arosa: 0 cards, 0 of 2 matched
+19:19:58 town Montana: 0 cards, 0 of 2 matched
+19:20:23 town Mala Strana: 0 cards, 0 of 2 matched
+19:20:49 town Bodenmais: 0 cards, 0 of 2 matched
+19:21:18 town Chamonix-Mont-Blanc: 0 cards, 0 of 2 matched
+19:21:18 mapping: 0 found, 0 not found; 1036 mapped
+## Booking.com collection (mapping, last-minute): 0 calendars, 0 calls, 908 s
 
-Mapping: 2 found, 0 not found. Failed: 0. Last-minute cards: 721.
+Mapping: 0 found, 0 not found. Failed: 0. Last-minute cards: 0.
 

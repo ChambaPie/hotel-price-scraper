@@ -1,3 +1,3 @@
-## Booking.com collection (mapping, last-minute): 0 calendars, 0 calls, 921 s
+## Booking.com collection (mapping, last-minute): 0 calendars, 0 calls, 908 s
 
-Mapping: 2 found, 0 not found. Failed: 0. Last-minute cards: 721.
+Mapping: 0 found, 0 not found. Failed: 0. Last-minute cards: 0.
