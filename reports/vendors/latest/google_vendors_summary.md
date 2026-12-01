@@ -1,10 +1,10 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 478/1500; official site listed for 254, website address known for 835.
+Checked 110 of 206 due (4 with a list of sellers); coverage 482/1500; official site listed for 254, website address known for 835.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 366 |
+| Booking.com | 367 |
 | Expedia | 290 |
 | Priceline | 289 |
 | Hotels.com | 280 |
@@ -18,9 +18,9 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 478/1500; official site 
 | Etrip.net | 201 |
 | Hotel Booking Zone | 199 |
 | eDreams | 193 |
-| Bluepillow.com | 183 |
+| Bluepillow.com | 184 |
 | Vio.com | 182 |
-| Tripadvisor.com | 156 |
+| Tripadvisor.com | 158 |
 | goseek.com | 156 |
 | dealbase.com | 148 |
 | Qantas Hotels | 133 |
@@ -42,8 +42,8 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 478/1500; official site 
 | ZenHotels.com | 51 |
 | CHECK24.de | 43 |
 | Best Hotel Deals | 34 |
+| HolidayCheck.at | 30 |
 | HomeToGo | 30 |
-| HolidayCheck.at | 29 |
 | Bookhotel.direct | 26 |
 | Reservation Day | 26 |
 | Prestigia.com | 26 |
@@ -60,9 +60,9 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 478/1500; official site 
 | Preferred Hotels & Resorts | 8 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
+| trivago.com | 5 |
 | müv AI | 4 |
 | Agriturismo.farm | 4 |
-| trivago.com | 4 |
 | hutchgo (Hutchison Travel Limited) | 4 |
 | Design Hotels | 4 |
 | Halalbooking.com | 3 |
@@ -84,7 +84,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=accommodation.edreams.net | 55 |
 | Visit site=h-en.reserving.com | 35 |
 | Visit site=hotelbookingzone.com | 33 |
-| Visit site=bluepillow.com | 29 |
+| Visit site=bluepillow.com | 30 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 17 |
 | Visit site=clicktrip.com | 16 |
@@ -102,6 +102,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=reservationday.com | 4 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
+|  Condé Nast TravelerVisit site=cntraveler.com | 4 |
 | Featured in The 20 best boutique hotels in Lake Geneva / Vaud – BoutiqueHotel.meVisit site=boutiquehotel.me | 4 |
 | Visit site=deals.goseek.com | 4 |
 | Visit site=upps.at | 3 |
@@ -109,8 +110,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The 8 Best Boutique Hotels in Rome (with Prices)Visit site=jetsetter.com | 3 |
 | Featured in The Best Spa Hotels in MilanVisit site=theculturetrip.com | 3 |
 | Featured in Hotels on the Grand Canal, VeniceVisit site=italyheaven.co.uk | 3 |
-|  Condé Nast TravelerVisit site=cntraveler.com | 3 |
 | Featured in What Are the Best Hotels to Book on Lake Garda, Italy?Visit site=theculturetrip.com | 3 |
+| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 3 |
 |  Prague Tourist InformationVisit site=praguetouristinformation.com | 3 |
 | Visit site=ibe.seekda.com | 3 |
 | uppsFree cancellation until 19 Dec, · Total per nightNightly price with taxes + feesNightly price with taxes + feesStay=upps.at | 2 |
@@ -144,13 +145,13 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |  Fodor's TravelVisit site=fodors.com | 2 |
 | Super.com€117 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€107€107€117=super.com | 2 |
 | The following are included with your stay if you book with Tablet Hotels: €90 hotel credit to spend on sit=tablethotels.com | 2 |
+| Visit site=holidaycheck.at | 2 |
 | Featured in The Best Spa Hotels to Book in PragueVisit site=theculturetrip.com | 2 |
 | Featured in The 6 Best Hotels in Prague for Incredible ViewsVisit site=fodors.com | 2 |
 | Featured in Top 20 Hotel Bars in Budapest - Ingrid Holm's Guide 2022Visit site=hotelbars.guide | 2 |
 | Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
 | Featured in The Best Spa Hotels to Book in Budapest, HungaryVisit site=theculturetrip.com | 2 |
 | Featured in The 17 best boutique hotels in High Tatras – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
-| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 2 |
 | for Locanda la Pieve B&B - Vicino a Saturnia, rigenerarsi a Ottobre; Relax, Terme e Sagre....=locandalapieve.it | 1 |
 | for Resort Das Achental=das-achental.com | 1 |
 | Official siteFree cancellation until 31 Jan, · Total per nightNightly price with taxes + feesNight=secure-hotel-tracker.com | 1 |
@@ -160,4 +161,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | for Schlosshotel Kronberg, an SLH Hotel=schlosshotel-kronberg.com | 1 |
 | Vio.comFree cancellation until 22 Dec, · €470 with taxes + feesNightly base priceNightly price with taxes + feesStay tot=deals.vio.com | 1 |
 | dealbase.comFree cancellation until 22 Dec, · €470 with taxes + feesNightly base priceNightly price with taxes + feesSta=deals.dealbase.com | 1 |
-| Featured in Germany's Best Golf Hotel 2021 « World Golf AwardsVisit site=worldgolfawards.com | 1 |
