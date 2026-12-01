@@ -1,4 +1,7 @@
-22:32:01 Cortisen am See - Adults Only 2027-02-05: not in the answer ([])
-22:32:23 Cortisen am See - Adults Only 2027-08-06: not in the answer ([])
-22:32:47 Hotel Supetar 2027-11-24: not in the answer ([])
-23:01:43 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 30, 'available': 7, 'errors': 0, 'missing': 78, 'stored_nights': 1172, 'ids_coverage': '1270/1500'}
+02:22:23 Rauriserhof 4 Sterne Superior 2027-04-21: not in the answer ([])
+02:22:45 Rauriserhof 4 Sterne Superior 2027-10-20: not in the answer ([])
+02:23:14 B&B Il Pavone 2027-04-30: not in the answer ([])
+02:38:19 Verwöhnhotel Kristall 2027-04-14: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
+02:52:18 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 123, 'priced': 55, 'available': 26, 'errors': 1, 'missing': 68, 'stored_nights': 1193, 'ids_coverage': '1270/1500'}
