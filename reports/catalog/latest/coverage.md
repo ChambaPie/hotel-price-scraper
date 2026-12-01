@@ -1,4 +1,4 @@
-## Coverage: 3934 of 5898 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3931 of 5898 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
