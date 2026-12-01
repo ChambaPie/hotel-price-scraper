@@ -1,15 +1,15 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 110 of 206 due (4 with a list of sellers); coverage 482/1500; official site listed for 254, website address known for 835.
+Checked 96 of 96 due (1 with a list of sellers); coverage 483/1500; official site listed for 255, website address known for 824.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 367 |
+| Booking.com | 368 |
 | Expedia | 290 |
 | Priceline | 289 |
 | Hotels.com | 280 |
 | Super.com | 274 |
-| Official site | 254 |
+| Official site | 255 |
 | Travelocity.com | 252 |
 | Orbitz.com | 225 |
 | CheapTickets.com | 223 |
@@ -91,10 +91,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 14 |
 | Visit site=evendo.com | 13 |
+| Visit site=booking.com | 12 |
 | Visit site=wego.com | 12 |
 | Visit site=deals.dealbase.com | 11 |
 | Visit site=deals.etrip.net | 11 |
-| Visit site=booking.com | 11 |
 | Visit site=priceline.com | 9 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=catchit.com | 5 |
