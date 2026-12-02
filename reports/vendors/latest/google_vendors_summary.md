@@ -1,61 +1,61 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 175 of 300 due (4 with a list of sellers); coverage 487/1500; official site listed for 257, website address known for 812.
+Checked 141 of 165 due (5 with a list of sellers); coverage 492/1500; official site listed for 260, website address known for 796.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 371 |
-| Expedia | 291 |
-| Priceline | 289 |
-| Hotels.com | 281 |
-| Super.com | 275 |
-| Official site | 257 |
-| Travelocity.com | 252 |
-| Orbitz.com | 225 |
-| CheapTickets.com | 223 |
-| Trip.com | 213 |
-| Agoda | 213 |
-| Etrip.net | 201 |
+| Booking.com | 376 |
+| Expedia | 293 |
+| Priceline | 290 |
+| Hotels.com | 283 |
+| Super.com | 278 |
+| Official site | 260 |
+| Travelocity.com | 254 |
+| Orbitz.com | 226 |
+| CheapTickets.com | 225 |
+| Trip.com | 215 |
+| Agoda | 215 |
+| Etrip.net | 202 |
 | Hotel Booking Zone | 200 |
-| eDreams | 193 |
-| Bluepillow.com | 184 |
-| Vio.com | 182 |
-| Tripadvisor.com | 158 |
+| eDreams | 195 |
+| Bluepillow.com | 186 |
+| Vio.com | 183 |
+| Tripadvisor.com | 161 |
 | goseek.com | 156 |
 | dealbase.com | 148 |
-| Qantas Hotels | 133 |
-| Reserving | 131 |
-| trivago DEALS | 119 |
-| TravelUp | 99 |
-| Evendo | 98 |
+| Qantas Hotels | 134 |
+| Reserving | 132 |
+| trivago DEALS | 120 |
+| TravelUp | 100 |
+| Evendo | 99 |
 | Traveluro | 91 |
 | Kiwi.com | 87 |
 | Wego.com | 81 |
 | Clicktrip.com | 74 |
-| Closest Hotel | 65 |
+| Closest Hotel | 66 |
 | Stayforlong | 63 |
-| KAYAK.com | 61 |
+| KAYAK.com | 62 |
 | klook | 60 |
-| momondo.com | 58 |
-| Hotelscombined.com | 53 |
-| Catchit.com | 52 |
-| ZenHotels.com | 51 |
+| momondo.com | 59 |
+| Hotelscombined.com | 54 |
+| Catchit.com | 53 |
+| ZenHotels.com | 52 |
 | CHECK24.de | 43 |
-| Best Hotel Deals | 34 |
+| Best Hotel Deals | 35 |
+| HomeToGo | 31 |
 | HolidayCheck.at | 30 |
-| HomeToGo | 30 |
-| Reservation Day | 27 |
+| Reservation Day | 28 |
 | Bookhotel.direct | 26 |
 | Prestigia.com | 26 |
-| Tablet Hotels | 25 |
-| Skyscanner | 24 |
+| Tablet Hotels | 26 |
+| Skyscanner | 25 |
 | Michelin Guide Hotels | 22 |
 | BusinessHotels.com | 15 |
 | HolidayCheck.de | 14 |
+| Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
-| Bed-and-Breakfast.it | 13 |
+| mrandmrssmith.com | 12 |
 | CHECK24 | 11 |
-| mrandmrssmith.com | 10 |
 | upps | 8 |
 | Preferred Hotels & Resorts | 8 |
 | Relais & Châteaux | 6 |
@@ -67,11 +67,11 @@ Checked 175 of 300 due (4 with a list of sellers); coverage 487/1500; official s
 | Design Hotels | 4 |
 | Halalbooking.com | 3 |
 | Szallas.hu | 3 |
+| Hotel prive | 2 |
 | Pilot | 2 |
 | EcoHotels.com | 2 |
 | lastminute.com | 1 |
 | Weekendesk.it | 1 |
-| Hotel prive | 1 |
 | Kurzwego.de Mehr als eine Übernachtung | 1 |
 | Spadreams | 1 |
 | Terra The Magic Place | 1 |
@@ -81,12 +81,12 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=accommodation.edreams.net | 55 |
+| Visit site=accommodation.edreams.net | 56 |
 | Visit site=h-en.reserving.com | 35 |
 | Visit site=hotelbookingzone.com | 33 |
-| Visit site=bluepillow.com | 30 |
+| Visit site=bluepillow.com | 31 |
 | Visit site=cheaptickets.com | 28 |
-| Visit site=super.com | 17 |
+| Visit site=super.com | 18 |
 | Visit site=clicktrip.com | 16 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 14 |
@@ -110,6 +110,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The 8 Best Boutique Hotels in Rome (with Prices)Visit site=jetsetter.com | 3 |
 | Featured in The Best Spa Hotels in MilanVisit site=theculturetrip.com | 3 |
 | Featured in Hotels on the Grand Canal, VeniceVisit site=italyheaven.co.uk | 3 |
+| Featured in Best Hotels in Venice with Grand Canal ViewsVisit site=themostperfectview.com | 3 |
 | Featured in What Are the Best Hotels to Book on Lake Garda, Italy?Visit site=theculturetrip.com | 3 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 3 |
 |  Prague Tourist InformationVisit site=praguetouristinformation.com | 3 |
@@ -134,7 +135,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotels.com | 2 |
 | Featured in The 12 Best Boutique Hotels in Venice, Italy – Wandering WheatleysVisit site=wanderingwheatleys.com | 2 |
 | Featured in Best Hotels in Venice Italy Near Cruise Port (Marittima Terminal)Visit site=hotelfollower.com | 2 |
-| Featured in Best Hotels in Venice with Grand Canal ViewsVisit site=themostperfectview.com | 2 |
 | Super.com€145 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€133€133€145=super.com | 2 |
 | Featured in My 20 most Romantic Hotels in FlorenceVisit site=romantichotels.guide | 2 |
 | Visit site=trivago.deals | 2 |
