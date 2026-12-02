@@ -7,4 +7,4 @@
 - priced: 0
 - available: 0
 - errors: 0
-- ids_coverage: 661/1500
+- ids_coverage: 660/1500
