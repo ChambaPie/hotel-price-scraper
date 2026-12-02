@@ -1,7 +1,4 @@
-21:37:03 Hotel Waltershof 2027-01-08: not in the answer ([])
-21:37:25 Hotel Waltershof 2027-07-09: not in the answer ([])
-21:37:47 Alps Oriental Wellness Hotel 2027-03-05: not in the answer ([])
-21:42:06 Villa Fortezza Antique Rooms 2027-05-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=318
-22:06:58 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 113, 'priced': 38, 'available': 16, 'errors': 1, 'missing': 75, 'stored_nights': 1176, 'ids_coverage': '1270/1500'}
+01:27:35 Hotel Carmen 2027-01-04: not in the answer ([])
+01:27:57 Hotel Carmen 2027-07-05: not in the answer ([])
+01:28:22 Hotel Atlantic 2027-06-15: not in the answer ([])
+01:57:35 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 19, 'available': 9, 'errors': 0, 'missing': 79, 'stored_nights': 1154, 'ids_coverage': '1269/1500'}
