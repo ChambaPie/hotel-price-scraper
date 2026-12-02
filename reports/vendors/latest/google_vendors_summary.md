@@ -1,22 +1,22 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 483/1500; official site listed for 255, website address known for 824.
+Checked 175 of 300 due (4 with a list of sellers); coverage 487/1500; official site listed for 257, website address known for 812.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 368 |
-| Expedia | 290 |
+| Booking.com | 371 |
+| Expedia | 291 |
 | Priceline | 289 |
-| Hotels.com | 280 |
-| Super.com | 274 |
-| Official site | 255 |
+| Hotels.com | 281 |
+| Super.com | 275 |
+| Official site | 257 |
 | Travelocity.com | 252 |
 | Orbitz.com | 225 |
 | CheapTickets.com | 223 |
 | Trip.com | 213 |
-| Agoda | 212 |
+| Agoda | 213 |
 | Etrip.net | 201 |
-| Hotel Booking Zone | 199 |
+| Hotel Booking Zone | 200 |
 | eDreams | 193 |
 | Bluepillow.com | 184 |
 | Vio.com | 182 |
@@ -30,7 +30,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 483/1500; official site 
 | Evendo | 98 |
 | Traveluro | 91 |
 | Kiwi.com | 87 |
-| Wego.com | 80 |
+| Wego.com | 81 |
 | Clicktrip.com | 74 |
 | Closest Hotel | 65 |
 | Stayforlong | 63 |
@@ -44,8 +44,8 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 483/1500; official site 
 | Best Hotel Deals | 34 |
 | HolidayCheck.at | 30 |
 | HomeToGo | 30 |
+| Reservation Day | 27 |
 | Bookhotel.direct | 26 |
-| Reservation Day | 26 |
 | Prestigia.com | 26 |
 | Tablet Hotels | 25 |
 | Skyscanner | 24 |
@@ -60,7 +60,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 483/1500; official site 
 | Preferred Hotels & Resorts | 8 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
-| trivago.com | 5 |
+| trivago.com | 6 |
 | müv AI | 4 |
 | Agriturismo.farm | 4 |
 | hutchgo (Hutchison Travel Limited) | 4 |
@@ -91,8 +91,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 14 |
 | Visit site=evendo.com | 13 |
-| Visit site=booking.com | 12 |
-| Visit site=wego.com | 12 |
+| Visit site=booking.com | 13 |
+| Visit site=wego.com | 13 |
 | Visit site=deals.dealbase.com | 11 |
 | Visit site=deals.etrip.net | 11 |
 | Visit site=priceline.com | 9 |
