@@ -1,2 +1,7 @@
-19:47:40 took HRS's own hotel search from its results page
-19:58:21 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 240, 'priced': 5916, 'available': 1188, 'errors': 0, 'stored_nights': 93155, 'ids_coverage': '937/1500'}
+23:38:59 took HRS's own hotel search from its results page
+23:43:29 2027-07-13 (25 hotels): HRS HTTP 502: <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+</
+23:47:24 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 239, 'priced': 5891, 'available': 1192, 'errors': 1, 'stored_nights': 88235, 'ids_coverage': '937/1500'}
