@@ -1,23 +1,24 @@
-19:48:32 20 searches, 53 hotel-nights priced
-19:49:04 40 searches, 94 hotel-nights priced
-19:49:36 60 searches, 143 hotel-nights priced
-19:50:08 80 searches, 190 hotel-nights priced
-19:50:41 100 searches, 282 hotel-nights priced
-19:51:21 120 searches, 390 hotel-nights priced
-19:51:55 140 searches, 451 hotel-nights priced
-19:52:32 160 searches, 573 hotel-nights priced
-19:53:06 180 searches, 655 hotel-nights priced
-19:53:43 200 searches, 702 hotel-nights priced
-19:54:16 220 searches, 732 hotel-nights priced
-19:55:11 240 searches, 924 hotel-nights priced
-19:56:08 260 searches, 1084 hotel-nights priced
-19:57:05 280 searches, 1288 hotel-nights priced
-19:58:10 Rinuccini Relais 2027-09-05: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-19:58:22 303 searches, 1509 hotel-nights priced
-19:59:41 323 searches, 1951 hotel-nights priced
-20:00:54 343 searches, 2398 hotel-nights priced
-20:02:08 363 searches, 2834 hotel-nights priced
-20:03:23 383 searches, 3351 hotel-nights priced
-20:04:34 403 searches, 3804 hotel-nights priced
-20:05:18 423 searches, 3958 hotel-nights priced
-20:05:47 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 435, 'priced': 4003, 'available': 4003, 'errors': 1, 'stored_nights': 36711, 'ids_coverage': '597/1500'}
+23:39:30 20 searches, 59 hotel-nights priced
+23:40:11 40 searches, 225 hotel-nights priced
+23:40:56 60 searches, 442 hotel-nights priced
+23:41:29 80 searches, 535 hotel-nights priced
+23:42:01 100 searches, 689 hotel-nights priced
+23:42:35 120 searches, 970 hotel-nights priced
+23:43:09 140 searches, 1237 hotel-nights priced
+23:43:43 160 searches, 1479 hotel-nights priced
+23:44:18 180 searches, 1645 hotel-nights priced
+23:45:02 200 searches, 2011 hotel-nights priced
+23:45:43 220 searches, 2370 hotel-nights priced
+23:46:20 240 searches, 2598 hotel-nights priced
+23:46:50 260 searches, 2648 hotel-nights priced
+23:47:22 280 searches, 2789 hotel-nights priced
+23:47:53 300 searches, 2854 hotel-nights priced
+23:48:21 320 searches, 2927 hotel-nights priced
+23:48:51 340 searches, 3000 hotel-nights priced
+23:49:21 360 searches, 3067 hotel-nights priced
+23:49:51 380 searches, 3112 hotel-nights priced
+23:50:24 400 searches, 3329 hotel-nights priced
+23:50:57 420 searches, 3506 hotel-nights priced
+23:51:28 440 searches, 3583 hotel-nights priced
+23:51:35 442 searches, 3592 hotel-nights priced
+23:51:37 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 442, 'priced': 3592, 'available': 3592, 'errors': 0, 'stored_nights': 35818, 'ids_coverage': '597/1500'}
