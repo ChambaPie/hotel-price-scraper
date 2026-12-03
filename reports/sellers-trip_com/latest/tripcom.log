@@ -1,4 +1,7 @@
-15:57:10 Hotel Chalet S - Dolomites Des 2026-12-12: not in the answer ([])
-15:57:32 Hotel Chalet S - Dolomites Des 2027-06-12: not in the answer ([])
-15:57:54 The Laurin Small & Charming 2027-02-22: not in the answer ([])
-16:26:54 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 100, 'priced': 21, 'available': 9, 'errors': 0, 'missing': 79, 'stored_nights': 1154, 'ids_coverage': '1269/1500'}
+19:48:24 Le Palais Art Hotel Prague 2027-04-28: not in the answer ([])
+19:48:45 Le Palais Art Hotel Prague 2027-10-27: not in the answer ([])
+19:49:15 Maximilian Hotel 2027-11-26: not in the answer ([])
+20:11:13 Guesthouse S&L 2027-09-24: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=390
+20:18:04 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 221, 'priced': 167, 'available': 120, 'errors': 1, 'missing': 54, 'stored_nights': 1300, 'ids_coverage': '1269/1500'}
