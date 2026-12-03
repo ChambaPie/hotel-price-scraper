@@ -1,30 +1,30 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 492/1500; official site listed for 260, website address known for 793.
+Checked 135 of 296 due (3 with a list of sellers); coverage 495/1500; official site listed for 260, website address known for 771.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 376 |
-| Expedia | 293 |
-| Priceline | 290 |
-| Hotels.com | 283 |
-| Super.com | 278 |
+| Booking.com | 378 |
+| Expedia | 295 |
+| Priceline | 292 |
+| Hotels.com | 285 |
+| Super.com | 280 |
 | Official site | 260 |
-| Travelocity.com | 254 |
-| Orbitz.com | 226 |
-| CheapTickets.com | 225 |
-| Trip.com | 215 |
+| Travelocity.com | 256 |
+| Orbitz.com | 228 |
+| CheapTickets.com | 227 |
+| Trip.com | 218 |
 | Agoda | 215 |
-| Etrip.net | 202 |
-| Hotel Booking Zone | 200 |
-| eDreams | 195 |
-| Bluepillow.com | 186 |
-| Vio.com | 183 |
-| Tripadvisor.com | 161 |
-| goseek.com | 156 |
+| Etrip.net | 203 |
+| Hotel Booking Zone | 201 |
+| eDreams | 197 |
+| Bluepillow.com | 188 |
+| Vio.com | 184 |
+| Tripadvisor.com | 162 |
+| goseek.com | 157 |
 | dealbase.com | 148 |
 | Qantas Hotels | 134 |
-| Reserving | 132 |
+| Reserving | 133 |
 | trivago DEALS | 120 |
 | TravelUp | 100 |
 | Evendo | 99 |
@@ -39,16 +39,16 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 492/1500; official site 
 | momondo.com | 59 |
 | Hotelscombined.com | 54 |
 | Catchit.com | 53 |
-| ZenHotels.com | 52 |
+| ZenHotels.com | 53 |
 | CHECK24.de | 43 |
-| Best Hotel Deals | 35 |
+| Best Hotel Deals | 36 |
 | HomeToGo | 31 |
 | HolidayCheck.at | 30 |
 | Reservation Day | 28 |
 | Bookhotel.direct | 26 |
+| Skyscanner | 26 |
 | Prestigia.com | 26 |
 | Tablet Hotels | 26 |
-| Skyscanner | 25 |
 | Michelin Guide Hotels | 22 |
 | BusinessHotels.com | 15 |
 | HolidayCheck.de | 14 |
@@ -70,6 +70,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 492/1500; official site 
 | Hotel prive | 2 |
 | Pilot | 2 |
 | EcoHotels.com | 2 |
+| Tripening Hotels | 2 |
 | lastminute.com | 1 |
 | Weekendesk.it | 1 |
 | Kurzwego.de Mehr als eine Übernachtung | 1 |
@@ -81,7 +82,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=accommodation.edreams.net | 56 |
+| Visit site=accommodation.edreams.net | 57 |
 | Visit site=h-en.reserving.com | 35 |
 | Visit site=hotelbookingzone.com | 33 |
 | Visit site=bluepillow.com | 31 |
@@ -93,8 +94,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
+| Visit site=deals.etrip.net | 12 |
 | Visit site=deals.dealbase.com | 11 |
-| Visit site=deals.etrip.net | 11 |
 | Visit site=priceline.com | 9 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=catchit.com | 5 |
