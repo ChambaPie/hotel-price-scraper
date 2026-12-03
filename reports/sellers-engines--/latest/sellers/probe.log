@@ -1,30 +1,30 @@
-22:54:00 engines: 1059 watched hotels with an official website
+04:01:05 engines: 1039 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-1059 of 1500 watched hotels have an official website in OpenStreetMap; 962 answered.
+1039 of 1500 watched hotels have an official website in OpenStreetMap; 903 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 450 |
-| simplebooking | 112 |
-| synxis | 70 |
-| seekda | 64 |
-| d_edge | 33 |
-| bookingexpert | 32 |
-| vertical_booking | 27 |
-| blastness | 17 |
-| ericsoft | 13 |
+| (not recognised) | 420 |
+| simplebooking | 102 |
+| synxis | 66 |
+| seekda | 65 |
+| d_edge | 32 |
+| bookingexpert | 26 |
+| vertical_booking | 22 |
+| blastness | 16 |
 | hotelnetsolutions | 12 |
-| wubook | 11 |
-| krossbooking | 11 |
+| ericsoft | 12 |
+| wubook | 10 |
+| krossbooking | 10 |
 | octorate | 10 |
 | bookassist | 9 |
-| feratel | 8 |
 | easybooking | 8 |
 | casablanca | 8 |
 | scidoo | 8 |
+| feratel | 7 |
 | siteminder | 7 |
 | mews | 7 |
 | dirs21 | 6 |
@@ -34,9 +34,9 @@
 | capcorn | 4 |
 | zimres | 4 |
 | cloudbeds | 3 |
+| slope | 3 |
 | smoobu | 2 |
 | bedzzle | 2 |
-| slope | 2 |
 | mirai | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
@@ -45,11 +45,10 @@
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 10
-- book2.nozio.com: 4
+- secure-reservation.cloud: 9
 - booking.ireservation.it: 3
+- book2.nozio.com: 3
 - hospitality-guest.teamsystem.cloud: 3
-- secure.bookingevolution.com: 2
 - bookingsuedtirol.com: 2
 - reservations.fontanellestate.com: 2
 - fideliobooking.at: 1
@@ -67,6 +66,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - buchen.landhof.com: 1
 - cognitoforms.com: 1
 - derpostwirt.at: 1
+- booking.laschensky.at: 1
 - buchen.hotel-muhr.at: 1
 - reservierung-vital.reduce.at: 1
 - reservierung-thermal.reduce.at: 1
@@ -86,5 +86,5 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
 
-Sites not answering 200: 403 x47, 503 x12, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x5, 202 x3, error: [Errno 104] Connection reset by peer x3
+Sites not answering 200: 403 x47, 202 x46, 503 x12, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, 404 x6, error: timed out x2, error: [Errno -2] Name or service not known x2
 
