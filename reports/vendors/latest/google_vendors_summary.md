@@ -1,10 +1,10 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 154 of 161 due (8 with a list of sellers); coverage 503/1500; official site listed for 265, website address known for 761.
+Checked 7 of 7 due (1 with a list of sellers); coverage 504/1500; official site listed for 265, website address known for 762.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 386 |
+| Booking.com | 387 |
 | Expedia | 299 |
 | Priceline | 298 |
 | Hotels.com | 291 |
@@ -15,12 +15,12 @@ Checked 154 of 161 due (8 with a list of sellers); coverage 503/1500; official s
 | CheapTickets.com | 229 |
 | Trip.com | 220 |
 | Agoda | 220 |
+| Hotel Booking Zone | 204 |
 | Etrip.net | 204 |
-| Hotel Booking Zone | 203 |
 | eDreams | 200 |
-| Bluepillow.com | 194 |
+| Bluepillow.com | 195 |
 | Vio.com | 185 |
-| Tripadvisor.com | 163 |
+| Tripadvisor.com | 164 |
 | goseek.com | 158 |
 | dealbase.com | 150 |
 | Qantas Hotels | 135 |
@@ -58,7 +58,7 @@ Checked 154 of 161 due (8 with a list of sellers); coverage 503/1500; official s
 | CHECK24 | 11 |
 | upps | 9 |
 | Preferred Hotels & Resorts | 8 |
-| Tripening Hotels | 7 |
+| Tripening Hotels | 8 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
 | trivago.com | 6 |
@@ -84,8 +84,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |---|---|
 | Visit site=accommodation.edreams.net | 58 |
 | Visit site=h-en.reserving.com | 35 |
+| Visit site=bluepillow.com | 33 |
 | Visit site=hotelbookingzone.com | 33 |
-| Visit site=bluepillow.com | 32 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 17 |
