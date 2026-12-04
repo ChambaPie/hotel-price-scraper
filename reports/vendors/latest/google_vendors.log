@@ -1,30 +1,80 @@
+03:59:31 Hermitage Hotel & Spa: 0 vendors: 
+03:59:40 Les Neiges d'Antan: 0 vendors: 
+03:59:50 Be Mate Torino Centro: 0 vendors: 
+03:59:59 Turin Palace Hotel True Stay: 0 vendors: 
+04:00:09 Hotel Liliana Diano Marina: 0 vendors: 
+04:00:18 La Maison Du Pont Relais | B&B Hotel: 0 vendors: 
+04:00:27 Relais du Paradis Chambres d'Hotes e B&B: 0 vendors: 
+04:00:59 Relais Del Nazionale: 1 vendors: Bluepillow.com
+04:01:47 Apricus Locanda: 2 vendors: Booking.com, Bluepillow.com
+04:01:56 Au Coeur des Neiges: 0 vendors: 
+04:02:43 Hotel Bouton d'Or - Courmayeur: 0 vendors: 
+04:02:52 Gran Baita Hotel & Wellness Resort: 0 vendors: 
+04:03:40 Auberge de la Maison: 0 vendors: 
+04:03:49 It's Room Naples: 0 vendors: 
+04:04:18 Hotel Etoile Des Neiges: 0 vendors: 
+04:04:27 Hotel Corallo Sorrento: 0 vendors: 
+04:04:37 Hotel Caravel Sorrento: 0 vendors: 
+04:04:45 Magi House Relais: 0 vendors: 
+04:04:58 Grand Hotel De La Ville Sorrento: 0 vendors: 
+04:05:08 Sorrento Flats: 0 vendors: 
+04:05:17 Best Western Hotel La Solara Sorrento: 0 vendors: 
+04:05:25 Anna Belle Elegant Agriresort: 0 vendors: 
+04:05:34 Positano Art Hotel Pasitea: 0 vendors: 
+04:05:47 Hotel Punta Regina: 0 vendors: 
+04:05:56 Romantic Relais Sorrento: 0 vendors: 
+04:06:05 Villa Fiorella Art Hotel: 0 vendors: 
+04:06:14 Divina Costiera: 0 vendors: 
+04:06:24 Hotel Prestige Sorrento: 0 vendors: 
+04:06:34 Holidays Fico d'India: 0 vendors: 
+04:07:23 Hotel Pellegrino: 0 vendors: 
+04:08:06 Hotel Sant'Agata: 0 vendors: 
+04:08:58 Borgo Santandrea: 11 vendors: Expedia, Hotels.com, Orbitz.com, Travelocity.com, goseek.com, Closest Hotel, dealbase.com, Etrip.net, CheapTickets.com, mrandmrssmith.com, Reserving
+04:09:08 Albadamare Boutique Hotel: 0 vendors: 
+04:09:54 Hotel Ravesi: 0 vendors: 
+04:10:07 Principe Di Salina: 0 vendors: 
+04:10:15 Punta Barone: 0 vendors: 
+04:10:24 L'Ariana Isole Eolie - UNA Esperienze: 0 vendors: 
+04:10:34 Boutique Hotel Townhouse 27: 0 vendors: 
+04:10:43 Hotel Mint: 0 vendors: 
+04:10:51 Selection Apartments & Rooms: 0 vendors: 
+04:11:04 Pri Lenart Hotel: 0 vendors: 
+04:11:13 Barbo Palace Apartments and Rooms: 0 vendors: 
+04:11:22 Dvor Tacen Bed and Breakfast: 0 vendors: 
+04:12:09 Penzion Kaps: 0 vendors: 
+04:12:57 Garni Hotel Berc: 0 vendors: 
+04:13:07 Hotel Danubia Gate Bratislava: 0 vendors: 
+04:13:16 Wellness Hotel Chopok: 0 vendors: 
+04:13:24 Kontakt Wellness Hotel: 0 vendors: 
+04:13:34 B&B A Picture of Rome: 0 vendors: 
+04:13:43 My Bed Vatican Museum: 0 vendors: 
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site listed for 265, website address known for 762.
+Checked 50 of 50 due (3 with a list of sellers); coverage 507/1500; official site listed for 265, website address known for 758.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 387 |
-| Expedia | 299 |
+| Booking.com | 388 |
+| Expedia | 300 |
 | Priceline | 298 |
-| Hotels.com | 291 |
+| Hotels.com | 292 |
 | Super.com | 285 |
 | Official site | 265 |
-| Travelocity.com | 258 |
-| Orbitz.com | 230 |
-| CheapTickets.com | 229 |
+| Travelocity.com | 259 |
+| Orbitz.com | 231 |
+| CheapTickets.com | 230 |
 | Trip.com | 220 |
 | Agoda | 220 |
+| Etrip.net | 205 |
 | Hotel Booking Zone | 204 |
-| Etrip.net | 204 |
 | eDreams | 200 |
-| Bluepillow.com | 195 |
+| Bluepillow.com | 197 |
 | Vio.com | 185 |
 | Tripadvisor.com | 164 |
-| goseek.com | 158 |
-| dealbase.com | 150 |
+| goseek.com | 159 |
+| dealbase.com | 151 |
+| Reserving | 135 |
 | Qantas Hotels | 135 |
-| Reserving | 134 |
 | trivago DEALS | 123 |
 | TravelUp | 103 |
 | Evendo | 102 |
@@ -32,7 +82,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site 
 | Kiwi.com | 89 |
 | Wego.com | 83 |
 | Clicktrip.com | 75 |
-| Closest Hotel | 67 |
+| Closest Hotel | 68 |
 | KAYAK.com | 63 |
 | Stayforlong | 63 |
 | klook | 62 |
@@ -54,7 +104,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site 
 | HolidayCheck.de | 14 |
 | Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
-| mrandmrssmith.com | 13 |
+| mrandmrssmith.com | 14 |
 | CHECK24 | 11 |
 | upps | 9 |
 | Preferred Hotels & Resorts | 8 |
@@ -83,8 +133,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 58 |
-| Visit site=h-en.reserving.com | 35 |
-| Visit site=bluepillow.com | 33 |
+| Visit site=h-en.reserving.com | 36 |
+| Visit site=bluepillow.com | 35 |
 | Visit site=hotelbookingzone.com | 33 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 19 |

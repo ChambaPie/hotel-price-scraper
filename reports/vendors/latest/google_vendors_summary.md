@@ -1,30 +1,30 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site listed for 265, website address known for 762.
+Checked 50 of 50 due (3 with a list of sellers); coverage 507/1500; official site listed for 265, website address known for 758.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 387 |
-| Expedia | 299 |
+| Booking.com | 388 |
+| Expedia | 300 |
 | Priceline | 298 |
-| Hotels.com | 291 |
+| Hotels.com | 292 |
 | Super.com | 285 |
 | Official site | 265 |
-| Travelocity.com | 258 |
-| Orbitz.com | 230 |
-| CheapTickets.com | 229 |
+| Travelocity.com | 259 |
+| Orbitz.com | 231 |
+| CheapTickets.com | 230 |
 | Trip.com | 220 |
 | Agoda | 220 |
+| Etrip.net | 205 |
 | Hotel Booking Zone | 204 |
-| Etrip.net | 204 |
 | eDreams | 200 |
-| Bluepillow.com | 195 |
+| Bluepillow.com | 197 |
 | Vio.com | 185 |
 | Tripadvisor.com | 164 |
-| goseek.com | 158 |
-| dealbase.com | 150 |
+| goseek.com | 159 |
+| dealbase.com | 151 |
+| Reserving | 135 |
 | Qantas Hotels | 135 |
-| Reserving | 134 |
 | trivago DEALS | 123 |
 | TravelUp | 103 |
 | Evendo | 102 |
@@ -32,7 +32,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site 
 | Kiwi.com | 89 |
 | Wego.com | 83 |
 | Clicktrip.com | 75 |
-| Closest Hotel | 67 |
+| Closest Hotel | 68 |
 | KAYAK.com | 63 |
 | Stayforlong | 63 |
 | klook | 62 |
@@ -54,7 +54,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 504/1500; official site 
 | HolidayCheck.de | 14 |
 | Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
-| mrandmrssmith.com | 13 |
+| mrandmrssmith.com | 14 |
 | CHECK24 | 11 |
 | upps | 9 |
 | Preferred Hotels & Resorts | 8 |
@@ -83,8 +83,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 58 |
-| Visit site=h-en.reserving.com | 35 |
-| Visit site=bluepillow.com | 33 |
+| Visit site=h-en.reserving.com | 36 |
+| Visit site=bluepillow.com | 35 |
 | Visit site=hotelbookingzone.com | 33 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 19 |
