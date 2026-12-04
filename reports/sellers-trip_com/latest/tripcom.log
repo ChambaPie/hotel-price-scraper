@@ -1,7 +1,4 @@
-19:48:24 Le Palais Art Hotel Prague 2027-04-28: not in the answer ([])
-19:48:45 Le Palais Art Hotel Prague 2027-10-27: not in the answer ([])
-19:49:15 Maximilian Hotel 2027-11-26: not in the answer ([])
-20:11:13 Guesthouse S&L 2027-09-24: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=390
-20:18:04 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 221, 'priced': 167, 'available': 120, 'errors': 1, 'missing': 54, 'stored_nights': 1300, 'ids_coverage': '1269/1500'}
+23:38:46 Adriatic Palace Hotel 2026-12-11: not in the answer ([])
+23:39:11 Hotel Galassia Suites & Spa 2027-05-07: not in the answer ([])
+23:39:33 Hotel Galassia Suites & Spa 2027-11-05: not in the answer ([])
+00:08:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 106, 'priced': 27, 'available': 12, 'errors': 0, 'missing': 79, 'stored_nights': 1160, 'ids_coverage': '1269/1500'}
