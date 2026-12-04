@@ -1,24 +1,26 @@
-03:30:07 20 searches, 25 hotel-nights priced
-03:30:39 40 searches, 140 hotel-nights priced
-03:31:08 60 searches, 178 hotel-nights priced
-03:31:41 80 searches, 274 hotel-nights priced
-03:32:10 100 searches, 345 hotel-nights priced
-03:32:48 120 searches, 483 hotel-nights priced
-03:33:19 140 searches, 603 hotel-nights priced
-03:34:03 160 searches, 758 hotel-nights priced
-03:34:55 180 searches, 963 hotel-nights priced
-03:35:27 200 searches, 1038 hotel-nights priced
-03:35:55 220 searches, 1110 hotel-nights priced
-03:36:28 240 searches, 1217 hotel-nights priced
-03:37:01 260 searches, 1293 hotel-nights priced
-03:37:32 280 searches, 1329 hotel-nights priced
-03:38:00 300 searches, 1366 hotel-nights priced
-03:38:31 320 searches, 1428 hotel-nights priced
-03:39:02 340 searches, 1514 hotel-nights priced
-03:39:29 360 searches, 1545 hotel-nights priced
-03:40:01 380 searches, 1841 hotel-nights priced
-03:40:35 400 searches, 2331 hotel-nights priced
-03:41:09 420 searches, 2783 hotel-nights priced
-03:41:42 440 searches, 3211 hotel-nights priced
-03:41:48 442 searches, 3238 hotel-nights priced
-03:41:51 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 442, 'priced': 3238, 'available': 3238, 'errors': 0, 'stored_nights': 34963, 'ids_coverage': '597/1500'}
+07:21:06 20 searches, 266 hotel-nights priced
+07:21:37 40 searches, 670 hotel-nights priced
+07:22:08 60 searches, 1063 hotel-nights priced
+07:22:42 80 searches, 1467 hotel-nights priced
+07:23:09 100 searches, 1544 hotel-nights priced
+07:23:41 120 searches, 1587 hotel-nights priced
+07:24:12 Valamar Argosy Hotel 2027-12-03: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+07:24:12 123 searches, 1594 hotel-nights priced
+07:24:17 Hilton Imperial Dubrovnik 2027-09-01: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+07:24:42 142 searches, 1643 hotel-nights priced
+07:25:13 162 searches, 1706 hotel-nights priced
+07:25:51 182 searches, 1843 hotel-nights priced
+07:26:24 202 searches, 1972 hotel-nights priced
+07:26:54 222 searches, 2010 hotel-nights priced
+07:27:23 242 searches, 2045 hotel-nights priced
+07:28:05 Hotel Erzberg 2027-06-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+07:28:17 261 searches, 2097 hotel-nights priced
+07:28:53 281 searches, 2161 hotel-nights priced
+07:29:29 301 searches, 2253 hotel-nights priced
+07:30:01 321 searches, 2324 hotel-nights priced
+07:30:31 341 searches, 2356 hotel-nights priced
+07:31:11 361 searches, 2504 hotel-nights priced
+07:31:40 381 searches, 2537 hotel-nights priced
+07:32:33 401 searches, 2579 hotel-nights priced
+07:33:03 421 searches, 2639 hotel-nights priced
+07:33:34 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 438, 'priced': 2669, 'available': 2669, 'errors': 3, 'stored_nights': 34756, 'ids_coverage': '597/1500'}
