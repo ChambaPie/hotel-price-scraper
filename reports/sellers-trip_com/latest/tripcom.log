@@ -1,4 +1,7 @@
-18:53:47 B&B Guerrazzi 2027-05-11: not in the answer ([])
-18:54:08 B&B Guerrazzi 2027-11-09: not in the answer ([])
-18:54:30 Torraccia di Chiusi Agriturism 2027-02-19: not in the answer ([])
-19:23:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 210, 'priced': 150, 'available': 100, 'errors': 0, 'missing': 60, 'stored_nights': 1381, 'ids_coverage': '1269/1500'}
+22:44:37 Mandarin Oriental Cristallo, C 2027-05-11: not in the answer ([])
+22:44:59 Mandarin Oriental Cristallo, C 2027-11-09: not in the answer ([])
+22:45:21 B&B la Tranquillitè 2027-03-04: not in the answer ([])
+22:55:26 Hotel Miramare 2026-12-26: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=327
+23:14:39 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 101, 'priced': 24, 'available': 11, 'errors': 1, 'missing': 77, 'stored_nights': 1255, 'ids_coverage': '1269/1500'}
