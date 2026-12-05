@@ -1,167 +1,210 @@
-10:16:33 hotelnetsolutions BelArosa Hotel                      204 nights priced
-10:16:42 synxis   Kulm Hotel                          8 nights priced
-10:16:44 Matterhorn FOCUS Design Hotel: simplebooking HTTP 203 
-10:16:44 Christiania Mountain & Spa: simplebooking HTTP 203 
-10:16:45 Hotel Firefly: simplebooking HTTP 203 
-10:16:47 Grand Hotel Zermatterhof: simplebooking HTTP 203 
-10:16:48 Schloss  Zermatt: simplebooking HTTP 203 
-10:16:49 Hotel Sonne: simplebooking HTTP 203 
-10:16:50 Hotel Bellerive: simplebooking HTTP 203 
-10:16:51 Hotel Eden Wellness: simplebooking HTTP 203 
-10:16:51 The Omnia: simplebooking HTTP 203 
-10:17:07 synxis   Hôtel Angleterre                    8 nights priced
-10:17:21 seekda   Hotel  Bristol Salzburg             329 nights priced
-10:17:42 Hotel Sacher Salzburg: synxis: the booking page made no getProductAvailability call
-10:18:02 Hotel Sacher Wien: synxis: the booking page made no getProductAvailability call
-10:18:25 ericsoft Hotel Mioni Pezzato & SPA           8 nights priced
-10:18:36 ericsoft Hotel La Maison Wellness & Spa      8 nights priced
-10:18:37 Hotel Bibione Palace: simplebooking HTTP 203 
-10:18:39 Hotel La Genzianella: simplebooking HTTP 203 
-10:18:40 Hotel Larice Bianco: simplebooking HTTP 203 
-10:18:41 Hotel Montecristo: simplebooking HTTP 203 
-10:18:42 Chalet Vites Mountain Hotel: simplebooking HTTP 203 
-10:18:57 Hotel Schiller: ericsoft: the booking page made no /api/book/GetSolutions call
-10:19:17 Hotel La Perla: synxis: the booking page made no getProductAvailability call
-10:19:18 Hotel Torino Wellness & Spa: simplebooking HTTP 203 
-10:19:19 Hotel La Baita: simplebooking HTTP 203 
-10:19:29 ericsoft Hotel Villa Florida                 8 nights priced
-10:19:30 Hotel Miramare: simplebooking HTTP 203 
-10:19:47 blastness Monaco Suites Hotel                 8 nights priced
-10:19:48 Hotel Daniele: simplebooking HTTP 203 
-10:19:58 ericsoft Hotel Chalet all'Imperatore         8 nights priced
-10:19:59 Hotel Crozzon: simplebooking HTTP 203 
-10:20:00 Grand Hotel Francia & Quirinale: simplebooking HTTP 203 
-10:20:01 Hotel Eden Roc: simplebooking HTTP 203 
-10:20:11 ericsoft Hotel Punta Regina                  8 nights priced
-10:20:12 Hotel Tramonto D'oro: simplebooking HTTP 203 
-10:20:13 Dan Hotel: simplebooking HTTP 203 
-10:20:14 Hotel Vagabond: simplebooking HTTP 203 
-10:20:15 Hotel Tenerife: simplebooking HTTP 203 
-10:20:35 Lido Palace: synxis: the booking page made no getProductAvailability call
-10:20:51 seekda   Naturhotel Leitlhof                 308 nights priced
-10:20:52 Hotel Villa Garden: simplebooking HTTP 203 
-10:21:07 seekda   Granbaita Dolomites                 192 nights priced
-10:21:08 Aktivhotel Santalucia: simplebooking HTTP 203 
-10:21:22 blastness La Tuja Relais Du Parc              8 nights priced
-10:21:37 d_edge   St-Alban Hotel & Spa                258 nights priced
-10:21:56 seekda   Hotel Bären Titisee                 312 nights priced
-10:21:58 Romantik Hotel Schweizerhof & Spa: simplebooking HTTP 203 
-10:22:18 Grand Hotel Kronenhof: synxis: the booking page made no getProductAvailability call
-10:22:19 Hotel Garni Chesa Mulin: simplebooking HTTP 203 
-10:22:20 Parkhotel Margna: simplebooking HTTP 203 
-10:22:21 The Capra: simplebooking HTTP 203 
-10:22:41 Chalet RoyAlp Hotel & Spa: synxis: the booking page made no getProductAvailability call
-10:22:43 Hotel Schweizerhof: simplebooking HTTP 203 
-10:22:43 Castello del Sole Beach Resort & SP: simplebooking HTTP 203 
-10:23:02 hotelnetsolutions Hotel Bergkristall                  88 nights priced
-10:23:17 seekda   Grand Hotel Lienz                   349 nights priced
-10:23:30 hotelnetsolutions Aribo Hotel                         347 nights priced
-10:23:44 seekda   Hotel Arlberg Lech                  31 nights priced
-10:23:58 seekda   Der Berghof                         146 nights priced
-10:24:13 seekda   Hotel Gotthard                      135 nights priced
-10:24:26 seekda   Hotel Austria Lech                  82 nights priced
-10:24:43 d_edge   Hotel Golden Star                   360 nights priced
-10:25:03 Hotel Clark Budapest: synxis: the booking page made no getProductAvailability call
-10:25:23 Hotel Vision Budapest: synxis: the booking page made no getProductAvailability call
-10:25:43 Boutique Hotel Victoria Budapest: synxis: the booking page made no getProductAvailability call
-10:26:03 Hotel Moments Budapest: synxis: the booking page made no getProductAvailability call
-10:26:18 seekda   Hotel Central                       232 nights priced
-10:26:32 seekda   Hotel Alte Schmiede                 230 nights priced
-10:26:46 seekda   Parkhotel Seefeld                   223 nights priced
-10:26:47 HOTEL MONTANA: simplebooking HTTP 203 
-10:27:00 seekda   Sonnen Resort                       39 nights priced
-10:27:15 seekda   Feldhof DolceVita Resort            260 nights priced
-10:27:16 Lindenhof: simplebooking HTTP 203 
-10:27:17 Milton Boutique Hotel: simplebooking HTTP 203 
-10:27:18 Hotel Sirenetta: simplebooking HTTP 203 
-10:27:31 ericsoft Hotel Galassia                      8 nights priced
-10:27:32 Hotel Bristol: simplebooking HTTP 203 
-10:27:32 Märchenhotel: simplebooking HTTP 203 
-10:27:49 seekda   AlpenParks Hotel & Apartment Orgler 331 nights priced
-10:28:06 seekda   Der Kapruner Hof                    301 nights priced
-10:28:23 seekda   Hotel Stadt Wien                    223 nights priced
-10:28:54 seekda   POP-UP Living Zell am See           357 nights priced
-10:29:14 Hotel & Restaurant Tannenhof: synxis: the booking page made no getProductAvailability call
-10:29:29 hotelnetsolutions Hotel Zur Pfeffermühle              204 nights priced
-10:29:48 seekda   Hotel Das Central                   223 nights priced
-10:30:03 seekda   Bergland Design and Wellness Hotel  217 nights priced
-10:30:16 seekda   Hotel Arlberghaus                   90 nights priced
-10:30:31 hotelnetsolutions Hotel Schwarzschmied                340 nights priced
-10:30:32 Follonico: simplebooking HTTP 203 
-10:30:33 Park Hotel Sport: simplebooking HTTP 203 
-10:30:35 Corona Dolomites Hotel Andalo: simplebooking HTTP 203 
-10:30:36 Hotel Cristallo Andalo: simplebooking HTTP 203 
-10:30:37 Hotel Nordik: simplebooking HTTP 203 
-10:30:38 Sassdei My Active Suite Hotel: simplebooking HTTP 203 
-10:30:39 Cavallino Lovely Hotel: simplebooking HTTP 203 
-10:30:40 Il Piccolo Dolomiti Resort: simplebooking HTTP 203 
-10:31:00 Abbadia San Giorgio: synxis: the booking page made no getProductAvailability call
-10:31:20 Grand Hotel Tremezzo: synxis: the booking page made no getProductAvailability call
-10:31:40 seekda   Evident Hotel Prägant               260 nights priced
-10:32:00 seekda   Hotel Salzburger Hof                231 nights priced
-10:32:18 seekda   Seehotel Einwaller                  248 nights priced
-10:32:31 seekda   Auenhotel                           74 nights priced
-10:32:49 seekda   Alpinhotel Berghaus Spa             191 nights priced
-10:33:03 seekda   Hotel Eden                          183 nights priced
-10:33:17 seekda   Hotel Alpin Spa Tuxerhof            158 nights priced
-10:33:32 seekda   Das Alois                           88 nights priced
-10:34:07 seekda   Aparthotel Schloss Thannegg         253 nights priced
-10:34:27 ericsoft Gran Paradiso Hotel Spa             8 nights priced
-10:34:47 Spa Hotel Jagdhof: synxis: the booking page made no getProductAvailability call
-10:35:02 seekda   Alpeiner Nature Resort              275 nights priced
-10:35:18 seekda   Premium Activehotel Bergkonig       311 nights priced
-10:35:49 seekda   Hotel Der Stubaierhof               330 nights priced
-10:35:50 Grand Hotel Due Golfi: simplebooking HTTP 203 
-10:35:51 Hotel Vigna: simplebooking HTTP 203 
-10:35:52 Torre Palombara - Dimora Storica: simplebooking HTTP 203 
-10:36:07 seekda   Hotel Gebhard                       155 nights priced
-10:36:22 seekda   Hotel Fisserhof                     228 nights priced
-10:36:36 seekda   Hotel Toalstock                     205 nights priced
-10:37:01 seekda   Familienresort Buchau               324 nights priced
-10:37:17 seekda   Giardino Marling                    230 nights priced
-10:37:37 Boutique-Hotel Remorino: synxis: the booking page made no getProductAvailability call
-10:37:47 ericsoft Hotel Pironi                        8 nights priced
-10:37:47 Hotel Europa: simplebooking HTTP 203 
-10:38:01 seekda   Landhaus Koller                     202 nights priced
-10:38:18 hotelnetsolutions Hotel Schwaigerhof                  252 nights priced
-10:38:19 Hotel Interalpen: simplebooking HTTP 203 
-10:38:20 Hotel Ciarnadoi: simplebooking HTTP 203 
-10:38:33 seekda   Wanderhotel Taurerwirt              35 nights priced
-10:38:44 ericsoft Relais Del Maro                     8 nights priced
-10:39:04 Terra - The Magic Place: synxis: the booking page made no getProductAvailability call
-10:39:20 seekda   Alpines Gourmethotel Montanara      133 nights priced
-10:39:20 Brunet The Dolomites Resort: simplebooking HTTP 203 
-10:39:36 seekda   Dolomitengolf Suites                259 nights priced
-10:39:49 seekda   Naturhotel Waldklause               93 nights priced
-10:40:06 seekda   Adler Inn Tyrol Mountain Resort Sup 118 nights priced
-10:40:22 seekda   Hotel Alpenhof                      266 nights priced
-10:40:33 ericsoft Auberge de la Maison                8 nights priced
-10:40:51 seekda   Cyprianerhof Dolomit Resort         272 nights priced
-10:41:05 seekda   Das Kaltenbach - Nature Hotel       174 nights priced
-10:41:19 seekda   Romantik & Spa Alpen-herz           202 nights priced
-10:41:41 seekda   Hotel Sonnenpark                    333 nights priced
-10:41:56 hotelnetsolutions Das Naturhotel Chesa Valisa         271 nights priced
-10:42:06 ericsoft Berghotel Miramonti                 8 nights priced
-10:42:25 seekda   Miramonti Boutique Hotel            336 nights priced
-10:42:40 seekda   The Onya Resort & Spa               236 nights priced
-10:42:55 seekda   Hotel Andy                          194 nights priced
-10:43:09 seekda   Alpenhotel Heimspitze               84 nights priced
-10:43:24 d_edge   Domaine de Montagne - Chalet Frère  341 nights priced
-10:43:25 Hotel Opinione: simplebooking HTTP 203 
-10:43:26 Garnì Lilly: simplebooking HTTP 203 
-10:43:27 Alloggio Agrituristico Albafiorita: simplebooking HTTP 203 
-10:43:42 d_edge   La Chèvre D'Or                      197 nights priced
-10:43:56 hotelnetsolutions Hotel VICTORIA                      296 nights priced
-10:44:16 Borgo Santandrea: synxis: the booking page made no getProductAvailability call
-10:44:17 Antica Dimora Magi: simplebooking HTTP 203 
-10:44:18 Hotel Lorelei Londres: simplebooking HTTP 203 
-10:44:38 Grand Hotel Excelsior Vittoria: synxis: the booking page made no getProductAvailability call
-10:44:39 Villa Oriana Relais: simplebooking HTTP 203 
-10:44:40 Palazzo Marziale: simplebooking HTTP 203 
-10:45:00 Hotel Monte Cenci: synxis: the booking page made no getProductAvailability call
-10:45:01 Althea Inn Roof Terrace: simplebooking HTTP 203 
-10:45:21 Hotel Locarno: synxis: the booking page made no getProductAvailability call
-10:45:41 J.K. Place Roma: synxis: the booking page made no getProductAvailability call
-10:46:00 blastness Argentina Residenza Style Hotel     8 nights priced
-10:46:20 Villa Spalletti Trivelli: synxis: the booking page made no getProductAvailability call
-10:46:23 engines: {'ids_due': 0, 'ids_found': 0, 'hotels_priced': 81, 'nights': 14486, 'errors': 85, 'shared_codes': 0, 'ids_coverage': '219/310 hotels on seekda, d_edge, simplebooking, hotelnetsolutions, ericsoft, synxis, blastness'}
+14:07:08 seekda   Naturhotel Leitlhof                 308 nights priced
+14:07:08 Hotel Villa Garden: simplebooking HTTP 203 
+14:07:20 seekda   Granbaita Dolomites                 193 nights priced
+14:07:21 Aktivhotel Santalucia: simplebooking HTTP 203 
+14:07:37 blastness La Tuja Relais Du Parc              8 nights priced
+14:07:51 d_edge   St-Alban Hotel & Spa                258 nights priced
+14:08:08 seekda   Hotel Bären Titisee                 312 nights priced
+14:08:08 Romantik Hotel Schweizerhof & Spa: simplebooking HTTP 203 
+14:08:19 synxis   Grand Hotel Kronenhof               8 nights priced
+14:08:20 Hotel Garni Chesa Mulin: simplebooking HTTP 203 
+14:08:21 Parkhotel Margna: simplebooking HTTP 203 
+14:08:22 The Capra: simplebooking HTTP 203 
+14:08:36 synxis   Chalet RoyAlp Hotel & Spa           8 nights priced
+14:08:37 Hotel Schweizerhof: simplebooking HTTP 203 
+14:08:38 Castello del Sole Beach Resort & SP: simplebooking HTTP 203 
+14:08:53 hotelnetsolutions Hotel Bergkristall                  85 nights priced
+14:09:05 seekda   Grand Hotel Lienz                   349 nights priced
+14:09:17 hotelnetsolutions Aribo Hotel                         347 nights priced
+14:09:27 seekda   Hotel Arlberg Lech                  31 nights priced
+14:09:39 seekda   Der Berghof                         146 nights priced
+14:09:51 seekda   Hotel Gotthard                      135 nights priced
+14:10:02 seekda   Hotel Austria Lech                  83 nights priced
+14:10:14 d_edge   Hotel Golden Star                   359 nights priced
+14:10:27 synxis   Hotel Clark Budapest                8 nights priced
+14:10:38 synxis   Hotel Vision Budapest               8 nights priced
+14:10:49 synxis   Boutique Hotel Victoria Budapest    8 nights priced
+14:11:01 synxis   Hotel Moments Budapest              8 nights priced
+14:11:12 seekda   Hotel Central                       232 nights priced
+14:11:23 seekda   Hotel Alte Schmiede                 230 nights priced
+14:11:35 seekda   Parkhotel Seefeld                   224 nights priced
+14:11:35 HOTEL MONTANA: simplebooking HTTP 203 
+14:11:46 seekda   Sonnen Resort                       39 nights priced
+14:11:58 seekda   Feldhof DolceVita Resort            260 nights priced
+14:11:59 Lindenhof: simplebooking HTTP 203 
+14:12:00 Milton Boutique Hotel: simplebooking HTTP 203 
+14:12:00 Hotel Sirenetta: simplebooking HTTP 203 
+14:12:14 ericsoft Hotel Galassia                      8 nights priced
+14:12:14 Hotel Bristol: simplebooking HTTP 203 
+14:12:15 Märchenhotel: simplebooking HTTP 203 
+14:12:29 seekda   AlpenParks Hotel & Apartment Orgler 331 nights priced
+14:12:43 seekda   Der Kapruner Hof                    301 nights priced
+14:12:57 seekda   Hotel Stadt Wien                    223 nights priced
+14:13:25 seekda   POP-UP Living Zell am See           357 nights priced
+14:13:35 synxis   Hotel & Restaurant Tannenhof        8 nights priced
+14:13:48 hotelnetsolutions Hotel Zur Pfeffermühle              204 nights priced
+14:14:04 seekda   Hotel Das Central                   223 nights priced
+14:14:16 seekda   Bergland Design and Wellness Hotel  217 nights priced
+14:14:27 seekda   Hotel Arlberghaus                   106 nights priced
+14:14:41 hotelnetsolutions Hotel Schwarzschmied                340 nights priced
+14:14:42 Follonico: simplebooking HTTP 203 
+14:14:42 Park Hotel Sport: simplebooking HTTP 203 
+14:14:43 Corona Dolomites Hotel Andalo: simplebooking HTTP 203 
+14:14:44 Hotel Cristallo Andalo: simplebooking HTTP 203 
+14:14:46 Hotel Nordik: simplebooking HTTP 203 
+14:14:46 Sassdei My Active Suite Hotel: simplebooking HTTP 203 
+14:14:47 Cavallino Lovely Hotel: simplebooking HTTP 203 
+14:14:47 Il Piccolo Dolomiti Resort: simplebooking HTTP 203 
+14:14:56 synxis   Abbadia San Giorgio                 8 nights priced
+14:15:11 synxis   Grand Hotel Tremezzo                8 nights priced
+14:15:28 seekda   Evident Hotel Prägant               260 nights priced
+14:15:45 seekda   Hotel Salzburger Hof                231 nights priced
+14:16:01 seekda   Seehotel Einwaller                  248 nights priced
+14:16:12 seekda   Auenhotel                           74 nights priced
+14:16:26 seekda   Alpinhotel Berghaus Spa             191 nights priced
+14:16:38 seekda   Hotel Eden                          183 nights priced
+14:16:49 seekda   Hotel Alpin Spa Tuxerhof            158 nights priced
+14:17:01 seekda   Das Alois                           88 nights priced
+14:17:33 seekda   Aparthotel Schloss Thannegg         253 nights priced
+14:17:50 ericsoft Gran Paradiso Hotel Spa             8 nights priced
+14:18:03 synxis   Spa Hotel Jagdhof                   8 nights priced
+14:18:15 seekda   Alpeiner Nature Resort              275 nights priced
+14:18:29 seekda   Premium Activehotel Bergkonig       311 nights priced
+14:18:58 seekda   Hotel Der Stubaierhof               330 nights priced
+14:18:58 Grand Hotel Due Golfi: simplebooking HTTP 203 
+14:18:59 Hotel Vigna: simplebooking HTTP 203 
+14:19:00 Torre Palombara - Dimora Storica: simplebooking HTTP 203 
+14:19:12 seekda   Hotel Gebhard                       155 nights priced
+14:19:24 seekda   Hotel Fisserhof                     228 nights priced
+14:19:35 seekda   Hotel Toalstock                     205 nights priced
+14:19:59 seekda   Familienresort Buchau               324 nights priced
+14:20:12 seekda   Giardino Marling                    230 nights priced
+14:20:23 synxis   Boutique-Hotel Remorino             8 nights priced
+14:20:31 ericsoft Hotel Pironi                        8 nights priced
+14:20:32 Hotel Europa: simplebooking HTTP 203 
+14:20:43 seekda   Landhaus Koller                     202 nights priced
+14:20:57 hotelnetsolutions Hotel Schwaigerhof                  252 nights priced
+14:20:59 Hotel Interalpen: simplebooking HTTP 203 
+14:21:00 Hotel Ciarnadoi: simplebooking HTTP 203 
+14:21:11 seekda   Wanderhotel Taurerwirt              35 nights priced
+14:21:20 ericsoft Relais Del Maro                     8 nights priced
+14:21:32 synxis   Terra - The Magic Place             8 nights priced
+14:21:45 seekda   Alpines Gourmethotel Montanara      133 nights priced
+14:21:46 Brunet The Dolomites Resort: simplebooking HTTP 203 
+14:21:59 seekda   Dolomitengolf Suites                259 nights priced
+14:22:09 seekda   Naturhotel Waldklause               93 nights priced
+14:22:23 seekda   Adler Inn Tyrol Mountain Resort Sup 118 nights priced
+14:22:36 seekda   Hotel Alpenhof                      266 nights priced
+14:22:46 ericsoft Auberge de la Maison                8 nights priced
+14:23:01 seekda   Cyprianerhof Dolomit Resort         272 nights priced
+14:23:13 seekda   Das Kaltenbach - Nature Hotel       174 nights priced
+14:23:23 seekda   Romantik & Spa Alpen-herz           202 nights priced
+14:23:43 seekda   Hotel Sonnenpark                    333 nights priced
+14:23:56 hotelnetsolutions Das Naturhotel Chesa Valisa         271 nights priced
+14:24:05 ericsoft Berghotel Miramonti                 8 nights priced
+14:24:20 seekda   Miramonti Boutique Hotel            336 nights priced
+14:24:32 seekda   The Onya Resort & Spa               236 nights priced
+14:24:44 seekda   Hotel Andy                          194 nights priced
+14:24:56 seekda   Alpenhotel Heimspitze               84 nights priced
+14:25:08 d_edge   Domaine de Montagne - Chalet Frère  341 nights priced
+14:25:09 Hotel Opinione: simplebooking HTTP 203 
+14:25:09 Garnì Lilly: simplebooking HTTP 203 
+14:25:10 Alloggio Agrituristico Albafiorita: simplebooking HTTP 203 
+14:25:22 d_edge   La Chèvre D'Or                      197 nights priced
+14:25:34 hotelnetsolutions Hotel VICTORIA                      296 nights priced
+14:25:45 synxis   Borgo Santandrea                    8 nights priced
+14:25:46 Antica Dimora Magi: simplebooking HTTP 203 
+14:25:46 Hotel Lorelei Londres: simplebooking HTTP 203 
+14:26:01 synxis   Grand Hotel Excelsior Vittoria      8 nights priced
+14:26:02 Villa Oriana Relais: simplebooking HTTP 203 
+14:26:02 Palazzo Marziale: simplebooking HTTP 203 
+14:26:11 synxis   Hotel Monte Cenci                   8 nights priced
+14:26:12 Althea Inn Roof Terrace: simplebooking HTTP 203 
+14:26:25 synxis   Hotel Locarno                       8 nights priced
+14:26:39 synxis   J.K. Place Roma                     8 nights priced
+14:26:55 blastness Argentina Residenza Style Hotel     8 nights priced
+14:27:06 synxis   Villa Spalletti Trivelli            8 nights priced
+14:27:07 Hotel Villa Cattani Stuart: simplebooking HTTP 203 
+14:27:20 synxis   Grand Hotel Majestic Gia Baglioni   8 nights priced
+14:27:21 Savhotel Fiera Bologna: simplebooking HTTP 203 
+14:27:21 Palazzo Bezzi: simplebooking HTTP 203 
+14:27:34 d_edge   Up Hotel                            278 nights priced
+14:27:46 d_edge   Grand Hotel Miramare                195 nights priced
+14:27:47 Hotel Spadari al Duomo True Stay: simplebooking HTTP 203 
+14:27:47 iQ Hotel Milano: simplebooking HTTP 203 
+14:27:48 Saint Hubertus Resort: simplebooking HTTP 203 
+14:27:58 synxis   Hermitage Hotel & Spa               8 nights priced
+14:27:58 Hotel Bouton d'Or - Courmayeur: simplebooking HTTP 203 
+14:28:10 blastness Gran Baita Hotel & Wellness Resort  8 nights priced
+14:28:11 Ca' Barba B&B: simplebooking HTTP 203 
+14:28:12 Santa Croce Boutique Hotel: simplebooking HTTP 203 
+14:28:13 Hotel Moresco: simplebooking HTTP 203 
+14:28:13 Corte Di Gabriela: simplebooking HTTP 203 
+14:28:14 Hotel Dona Palace: simplebooking HTTP 203 
+14:28:15 Oltre Il Giardino: simplebooking HTTP 203 
+14:28:27 blastness Villa Marsili                       8 nights priced
+14:28:28 Milu Hotel: simplebooking HTTP 203 
+14:28:29 Eco Urban B&B: simplebooking HTTP 203 
+14:28:44 blastness The Frame Hotel                     8 nights priced
+14:28:46 Hotel Calimala Florence: simplebooking HTTP 203 
+14:28:56 synxis   Villa Cora                          8 nights priced
+14:28:57 Hotel David: simplebooking HTTP 203 
+14:29:15 synxis   Bernini Palace Hotel                8 nights priced
+14:29:16 Hotel Spadai: simplebooking HTTP 203 
+14:29:17 The Market Urban Hotel: simplebooking HTTP 203 
+14:29:17 Hotel Davanzati: simplebooking HTTP 203 
+14:29:28 synxis   Collegio alla Querce Auberge Collec 8 nights priced
+14:29:47 synxis   Hotel Number Nine                   8 nights priced
+14:29:47 Hotel Ilaria: simplebooking HTTP 203 
+14:29:48 Torre Mozza: simplebooking HTTP 203 
+14:30:03 blastness Hotel Certosa di Maggiano           8 nights priced
+14:30:17 d_edge   Hotel D Geneva                      363 nights priced
+14:30:28 synxis   Hotel D'angleterre                  8 nights priced
+14:30:29 Art Deco Hotel Montana: simplebooking HTTP 203 
+14:30:40 synxis   Le Grand Bellevue                   8 nights priced
+14:30:54 synxis   The Alpina Gstaad                   8 nights priced
+14:30:55 Hotel Gletschergarten: simplebooking HTTP 203 
+14:30:56 Hotel Fiescherblick: simplebooking HTTP 203 
+14:30:57 Hotel Belvedere Grindelwald: simplebooking HTTP 203 
+14:31:13 seekda   Waldhotel Arosa                     111 nights priced
+14:31:25 hotelnetsolutions BelArosa Hotel                      204 nights priced
+14:31:38 synxis   Kulm Hotel                          8 nights priced
+14:31:39 Matterhorn FOCUS Design Hotel: simplebooking HTTP 203 
+14:31:39 Christiania Mountain & Spa: simplebooking HTTP 203 
+14:31:40 Hotel Firefly: simplebooking HTTP 203 
+14:31:41 Grand Hotel Zermatterhof: simplebooking HTTP 203 
+14:31:42 Schloss  Zermatt: simplebooking HTTP 203 
+14:31:42 Hotel Sonne: simplebooking HTTP 203 
+14:31:43 Hotel Bellerive: simplebooking HTTP 203 
+14:31:44 Hotel Eden Wellness: simplebooking HTTP 203 
+14:31:44 The Omnia: simplebooking HTTP 203 
+14:32:02 synxis   Hôtel Angleterre                    8 nights priced
+14:32:13 seekda   Hotel  Bristol Salzburg             328 nights priced
+14:32:32 synxis   Hotel Sacher Salzburg               8 nights priced
+14:32:45 synxis   Hotel Sacher Wien                   8 nights priced
+14:33:06 ericsoft Hotel Mioni Pezzato & SPA           8 nights priced
+14:33:15 ericsoft Hotel La Maison Wellness & Spa      8 nights priced
+14:33:16 Hotel Bibione Palace: simplebooking HTTP 203 
+14:33:17 Hotel La Genzianella: simplebooking HTTP 203 
+14:33:18 Hotel Larice Bianco: simplebooking HTTP 203 
+14:33:18 Hotel Montecristo: simplebooking HTTP 203 
+14:33:19 Chalet Vites Mountain Hotel: simplebooking HTTP 203 
+14:33:34 Hotel Schiller: ericsoft: the booking page made no /api/book/GetSolutions call
+14:33:48 synxis   Hotel La Perla                      8 nights priced
+14:33:48 Hotel Torino Wellness & Spa: simplebooking HTTP 203 
+14:33:49 Hotel La Baita: simplebooking HTTP 203 
+14:33:58 ericsoft Hotel Villa Florida                 8 nights priced
+14:33:59 Hotel Miramare: simplebooking HTTP 203 
+14:34:11 blastness Monaco Suites Hotel                 8 nights priced
+14:34:12 Hotel Daniele: simplebooking HTTP 203 
+14:34:22 ericsoft Hotel Chalet all'Imperatore         8 nights priced
+14:34:22 Hotel Crozzon: simplebooking HTTP 203 
+14:34:23 Grand Hotel Francia & Quirinale: simplebooking HTTP 203 
+14:34:24 Hotel Eden Roc: simplebooking HTTP 203 
+14:34:33 ericsoft Hotel Punta Regina                  8 nights priced
+14:34:34 Hotel Tramonto D'oro: simplebooking HTTP 203 
+14:34:34 Dan Hotel: simplebooking HTTP 203 
+14:34:35 Hotel Vagabond: simplebooking HTTP 203 
+14:34:35 Hotel Tenerife: simplebooking HTTP 203 
+14:34:47 synxis   Lido Palace                         8 nights priced
+14:34:50 engines: {'ids_due': 0, 'ids_found': 0, 'hotels_priced': 120, 'nights': 15607, 'errors': 89, 'shared_codes': 0, 'ids_coverage': '219/311 hotels on seekda, d_edge, simplebooking, hotelnetsolutions, ericsoft, synxis, blastness'}
