@@ -1,7 +1,4 @@
-22:44:37 Mandarin Oriental Cristallo, C 2027-05-11: not in the answer ([])
-22:44:59 Mandarin Oriental Cristallo, C 2027-11-09: not in the answer ([])
-22:45:21 B&B la Tranquillitè 2027-03-04: not in the answer ([])
-22:55:26 Hotel Miramare 2026-12-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=327
-23:14:39 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 101, 'priced': 24, 'available': 11, 'errors': 1, 'missing': 77, 'stored_nights': 1255, 'ids_coverage': '1269/1500'}
+02:35:12 Hotel Lisetta 2027-02-26: not in the answer ([])
+02:35:33 Hotel Lisetta 2027-08-27: not in the answer ([])
+02:35:59 SomVita Suites 2027-08-31: not in the answer ([])
+03:05:24 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 130, 'priced': 55, 'available': 28, 'errors': 0, 'missing': 75, 'stored_nights': 1284, 'ids_coverage': '1269/1500'}
