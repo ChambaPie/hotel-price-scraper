@@ -1,19 +1,19 @@
-05:23:32 engines: 1006 watched hotels with an official website
+13:31:10 engines: 1006 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-1006 of 1500 watched hotels have an official website in OpenStreetMap; 906 answered.
+1006 of 1500 watched hotels have an official website in OpenStreetMap; 909 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 414 |
-| simplebooking | 107 |
+| (not recognised) | 416 |
+| simplebooking | 108 |
 | synxis | 70 |
 | seekda | 64 |
 | bookingexpert | 30 |
 | d_edge | 30 |
-| vertical_booking | 25 |
+| vertical_booking | 26 |
 | blastness | 18 |
 | hotelnetsolutions | 12 |
 | wubook | 11 |
@@ -23,7 +23,7 @@
 | ericsoft | 9 |
 | feratel | 8 |
 | easybooking | 8 |
-| casablanca | 8 |
+| casablanca | 7 |
 | siteminder | 7 |
 | mews | 7 |
 | dirs21 | 6 |
@@ -45,7 +45,7 @@
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 6
+- secure-reservation.cloud: 5
 - book2.nozio.com: 4
 - booking.ireservation.it: 3
 - hospitality-guest.teamsystem.cloud: 3
@@ -72,6 +72,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - reservierung-thermal.reduce.at: 1
 - shop.holzleiten.at: 1
 - schlosshotel.samera.one: 1
+- booking.sonne-ischgl.at: 1
 - s003740.officialbookings.com: 1
 - booking.hotel-kristberg.at: 1
 - booking.haldenhof.at: 1
@@ -84,7 +85,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tbooking.toubiz.de: 1
 - booking.schluessel-beckenried.ch: 1
 - spa.parkhotel-vitznau.ch: 1
-- bookings.balances.ch: 1
 
-Sites not answering 200: 403 x51, 503 x11, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x5, 202 x3, 500 x2
+Sites not answering 200: 403 x51, 503 x11, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x5, 202 x2, error: Remote end closed connection without response x2
 
