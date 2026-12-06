@@ -1,4 +1,7 @@
-21:49:11 Alm- & Wellnesshotel Alpenhof 2027-12-02: not in the answer ([])
-21:49:35 Hotel Edelweiss Berchtesgaden  2027-09-08: not in the answer ([])
-21:50:02 Kral - Residenz Erlangen 2026-12-20: not in the answer ([])
-22:18:44 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 170, 'priced': 102, 'available': 53, 'errors': 0, 'missing': 68, 'stored_nights': 1331, 'ids_coverage': '1269/1500'}
+01:39:47 Cinqueterre Residence 2027-04-20: not in the answer ([])
+01:40:09 Cinqueterre Residence 2027-10-19: not in the answer ([])
+01:40:46 Grand Hotel Miramare 2026-12-07: not in the answer ([])
+01:58:49 Hotel Heureka 2027-09-28: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
+02:09:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 187, 'priced': 130, 'available': 90, 'errors': 1, 'missing': 57, 'stored_nights': 1354, 'ids_coverage': '1269/1500'}
