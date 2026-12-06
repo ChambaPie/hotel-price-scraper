@@ -1,7 +1,10 @@
-05:31:10 Le Grand Bellevue 2027-10-10: not in the answer ([])
-05:31:45 Hotel Fiescherblick 2027-07-14: not in the answer ([])
-05:32:58 Waldhotel Arosa 2027-06-16: Page.goto: Timeout 60000ms exceeded.
+09:21:23 Hotel Sporting Family Hospital 2027-04-10: not in the answer ([])
+09:21:45 Hotel Sporting Family Hospital 2027-10-09: not in the answer ([])
+09:22:07 Hotel Larice 2027-03-22: not in the answer ([])
+09:42:56 Il Tosco 2027-09-08: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=397
-05:33:29 Hotel Hohe Promenade 2027-07-16: not in the answer ([])
-06:00:50 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 177, 'priced': 114, 'available': 67, 'errors': 1, 'missing': 63, 'stored_nights': 1338, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=329
+09:49:57 B&B Michelangeli - Private Par 2027-10-12: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=100
+09:51:47 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 36, 'available': 13, 'errors': 2, 'missing': 72, 'stored_nights': 1260, 'ids_coverage': '1269/1500'}
