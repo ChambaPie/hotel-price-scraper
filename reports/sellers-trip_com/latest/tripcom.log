@@ -1,7 +1,7 @@
-01:39:47 Cinqueterre Residence 2027-04-20: not in the answer ([])
-01:40:09 Cinqueterre Residence 2027-10-19: not in the answer ([])
-01:40:46 Grand Hotel Miramare 2026-12-07: not in the answer ([])
-01:58:49 Hotel Heureka 2027-09-28: Page.goto: Timeout 60000ms exceeded.
+05:31:10 Le Grand Bellevue 2027-10-10: not in the answer ([])
+05:31:45 Hotel Fiescherblick 2027-07-14: not in the answer ([])
+05:32:58 Waldhotel Arosa 2027-06-16: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-02:09:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 187, 'priced': 130, 'available': 90, 'errors': 1, 'missing': 57, 'stored_nights': 1354, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=397
+05:33:29 Hotel Hohe Promenade 2027-07-16: not in the answer ([])
+06:00:50 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 177, 'priced': 114, 'available': 67, 'errors': 1, 'missing': 63, 'stored_nights': 1338, 'ids_coverage': '1269/1500'}
