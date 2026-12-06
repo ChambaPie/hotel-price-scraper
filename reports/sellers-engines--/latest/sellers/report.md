@@ -2,17 +2,17 @@
 
 ## Official websites: booking engines
 
-1006 of 1500 watched hotels have an official website in OpenStreetMap; 909 answered.
+1006 of 1500 watched hotels have an official website in OpenStreetMap; 892 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 416 |
-| simplebooking | 108 |
+| (not recognised) | 405 |
+| simplebooking | 105 |
 | synxis | 70 |
-| seekda | 64 |
+| seekda | 63 |
+| d_edge | 31 |
 | bookingexpert | 30 |
-| d_edge | 30 |
-| vertical_booking | 26 |
+| vertical_booking | 23 |
 | blastness | 18 |
 | hotelnetsolutions | 12 |
 | wubook | 11 |
@@ -65,7 +65,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - buchen.landhof.com: 1
 - cognitoforms.com: 1
 - derpostwirt.at: 1
-- booking.laschensky.at: 1
 - buchen.hotel-muhr.at: 1
 - reservierung-vital.reduce.at: 1
 - reservierung-thermal.reduce.at: 1
@@ -84,5 +83,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tbooking.toubiz.de: 1
 - booking.schluessel-beckenried.ch: 1
 - spa.parkhotel-vitznau.ch: 1
+- bookings.balances.ch: 1
 
-Sites not answering 200: 403 x51, 503 x11, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x5, 202 x2, error: Remote end closed connection without response x2
+Sites not answering 200: 403 x50, error: timed out x21, 503 x11, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, 202 x3, error: [Errno 101] Network is unreachable x3

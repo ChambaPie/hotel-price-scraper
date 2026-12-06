@@ -84,7 +84,7 @@ ta:g608680-d498793,Der Postwirt,AT,http://www.hotel-postwirt-soell.at/,200,,,htt
 ta:g808076-d1094556,Gardenhotel Crystal,AT,https://www.gartenhotel-crystal.at/,200,zimres,zimres.com,https://gartenhotel-crystal-booking.zimres.com/booking?cd=137961&amp;id=l4WsVsL8&amp;lang=de,gartenhotel-crystal-booking.zimres.com,1
 ta:g608680-d535058,Hotel Greil,AT,http://www.hotelgreil.com/,200,,,https://www.hotelgreil.com/de/zimmer/anfragen/,hotelgreil.com,3
 ta:g641759-d656203,Hotel & Spa Der Steirerhof,AT,https://www.dersteirerhof.at/?sa=X&ved=2ahUKEwjl3a-Yv66YAxWWBPkAHeRhIA4QyK4DegUIAxCPAw,200,feratel,feratel,https://www.dersteirerhof.at/de/ihre-unverbindliche-steirerhof-zimmeranfrage.html,dersteirerhof.at,1
-ta:g635758-d510312,Hotel Laschenskyhof,AT,https://www.laschensky.at/,200,,,https://booking.laschensky.at/Websline-ABM/Homepage/Booking/Index/de,booking.laschensky.at,3
+ta:g635758-d510312,Hotel Laschenskyhof,AT,https://www.laschensky.at/,200,,,,,1
 ta:g1101280-d1730915,Hotel Stadler,AT,https://www.seegasthof-stadler.at,200,capcorn,capcorn.net,https://www.capcorn.net/hotel-stadler-booking/Query?MB=7170&FL=20&LG=0,capcorn.net,1
 ta:g190441-d253252,Hotel Sacher Salzburg,AT,https://www.sacher.com/de/salzburg/,200,synxis,synxis.com,https://reservations.salzburg.sacher.com/?Hotel=6724&#038;Chain=24447&#038;locale=de-DE&#038;adult=2,reservations.salzburg.sacher.com,2
 ta:g190441-d228064,Hotel  Bristol Salzburg,AT,https://www.bristol-salzburg.at,200,seekda,seekda,https://booking.bristol-salzburg.at/,booking.bristol-salzburg.at,2
@@ -98,17 +98,17 @@ ta:g644054-d292033,Spa Hotel Jagdhof,AT,https://www.hotel-jagdhof.at/,200,synxis
 ta:g608674-d500363,Hotel Alpina deluxe,AT,http://www.hotelalpina.com,200,,,https://www.hotelalpina.com/zimmer/schnellanfrage-hotel-obergurgl.html,hotelalpina.com,3
 ta:g939841-d1153220,Hotel Garni Frohnatur,AT,https://www.hotel-frohnatur.tirol/,200,feratel,deskline,https://direct.bookingandmore.com/accommodation/2d4bc222-77d7-49f8-8ec2-09915665ad3e?lang=de&#038;packageIds=79dba74e-0ad5-4ebe-b00f-630aefac7c8a,direct.bookingandmore.com,2
 ta:g658716-d1367444,Familienresort Buchau,AT,https://buchau.com/,200,seekda,seekda,https://booking.buchau.com/?skd-language-code=de,booking.buchau.com,2
-ta:g641748-d1098731,Seehotel Einwaller,AT,https://www.einwaller.at/,200,seekda,seekda,https://www.einwaller.at/en/rooms-prices/book,booking.einwaller.at,2
+ta:g641748-d1098731,Seehotel Einwaller,AT,https://www.einwaller.at/,error: The read operation timed out,,,,,1
 ta:g641748-d566024,Verwöhnhotel Kristall,AT,https://www.kristall-pertisau.at/,200,,,https://www.kristall-pertisau.at/en/online-buchen/,kristall-pertisau.at,2
 ta:g641768-d292031,Wellness & Kuschelhotel Winzer,AT,https://www.hotel-winzer.at,200,,,,,1
 ta:g608679-d1143015,Hotel Das Central,AT,https://www.central-soelden.com/,200,seekda,seekda,https://booking.central-soelden.com?skd-language-code=DE,booking.central-soelden.com,2
 ta:g608679-d659782,Bergland Design and Wellness Hotel Sölden,AT,http://www.bergland-soelden.at/,200,seekda,seekda,https://booking.bergland-soelden.at/?skd-language-code=en,booking.bergland-soelden.at,2
 ta:g616044-d583396,Posthotel Achenkirch,AT,https://www.posthotel.at/,200,,,,,1
-ta:g1196910-d2231250,Hotel Kleissl,AT,https://www.kleissl.at/,200,,,https://www.kleissl.at/de/nc/anfragen-buchen/,kleissl.at,2
+ta:g1196910-d2231250,Hotel Kleissl,AT,https://www.kleissl.at/,200,,,https://www.kleissl.at/de/nc/de/anfragen-buchen/,kleissl.at,2
 ta:g660756-d1373883,Reduce Hotel Vital,AT,https://www.reduce.at/reduce-vital/,200,,,https://reservierung-vital.reduce.at/websLINE-ABM/Homepage/Booking,reservierung-vital.reduce.at,3
 ta:g660756-d1184847,Reduce Hotel Thermal,AT,https://www.reduce.at/reduce-thermal/,200,,,https://reservierung-thermal.reduce.at/websLINE-ABM/Homepage/Booking,reservierung-thermal.reduce.at,3
 ta:g1055481-d599886,Naturhotel Waldklause,AT,http://www.waldklause.at/?sa=X&ved=2ahUKEwiB3d_uwK6YAxWWNfkAHQeRHiIQyK4DegUIAxDjAg,200,seekda,seekda,https://booking.waldklause.at/,booking.waldklause.at,2
-ta:g319732-d1140276,Hotel Princess Bergfrieden,AT,https://www.oasisresorts.de/princessbergfrieden,405,,,,,1
+ta:g319732-d1140276,Hotel Princess Bergfrieden,AT,https://www.oasisresorts.de/princessbergfrieden,202,,,,,1
 ta:g319732-d500477,Hotel Alte Schmiede,AT,https://www.hotel-alte-schmiede.at/,200,seekda,seekda,https://booking.hotel-alte-schmiede.at/room/AP_TOP4,booking.hotel-alte-schmiede.at,2
 ta:g319732-d500144,Hotel Central,AT,https://www.central-seefeld.at/,200,seekda,seekda,https://booking.central-seefeld.com/,booking.central-seefeld.com,1
 ta:g319732-d646259,Parkhotel Seefeld,AT,https://www.parkhotel-seefeld.at/,200,seekda,seekda,https://booking.parkhotel-seefeld.at/,booking.parkhotel-seefeld.at,1
@@ -154,7 +154,7 @@ ta:g190413-d1518844,Privathotel Das-Schmidt,AT,https://www.das-schmidt.at/,200,s
 ta:g1071604-d26657180,Hotel Freigold ****Superior,AT,https://www.hotel-freigold.at/,200,casablanca,casablanca.at,https://www.hotel-freigold.at/aufenthalt/buchen-anfragen-1/,hotel-freigold.at,3
 ta:g608682-d1024087,Hotel Arlberghaus,AT,https://www.arlberghaus.com/,200,seekda,seekda,https://booking.arlberghaus.com/,booking.arlberghaus.com,1
 ta:g608682-d1018711,Hotel Erzberg,AT,https://www.hotel-erzberg.at/,200,,,https://www.hotel-erzberg.at/en/contact-service/book-now/,hotel-erzberg.at,3
-ta:g670877-d669912,Hotel Turmhof,AT,https://www.hotel-turmhof.at/,200,,,https://www.hotel-turmhof.at/de/zimmer-suiten/anfrage.html,hotel-turmhof.at,3
+ta:g670877-d669912,Hotel Turmhof,AT,https://www.hotel-turmhof.at/,200,,,,,1
 ta:g262035-d657387,Hotel Kristberg,AT,https://www.hotel-kristberg.at/,200,,,https://booking.hotel-kristberg.at/websLINE-ABM/homepage/booking/index/de,booking.hotel-kristberg.at,3
 ta:g262035-d1734862,Hotel Garni Schneider,AT,https://schneider-lech.at/,200,easybooking,easy-booking.at,https://www.schneider-lech.at/anfrage/,schneider-lech.at,2
 ta:g262035-d315708,Der Berghof,AT,https://www.derberghof.at/,200,seekda,seekda,https://bookings.derberghof.at,bookings.derberghof.at,1
@@ -200,13 +200,13 @@ ta:g1498253-d1229345,Sonne Mellau,AT,https://sonnemellau.com/,200,casablanca,cas
 ta:g295388-d1801954,Villa Cardak,BA,https://www.pansion-cardak.com/?sa=X&ved=2ahUKEwjp0uTLw7GYAxXuiC0JHV_5A8kQyK4DegUIAxDwAg,200,,,https://www.pansion-cardak.com/rezervacija.php,pansion-cardak.com,2
 ta:g580360-d8127631,Guarda Lodge,CH,http://www.guardalodge.ch/?sa=X&ved=2ahUKEwjd5sLhw7GYAxUTWKsCHWd1ArUQyK4DegUIAxDjAg,200,dirs21,dirs21,https://v4.ibe.dirs21.de/Channels/guardalodgech/?in_tab=true,v4.ibe.dirs21.de,1
 ta:g198832-d253630,Hotel Garni Chesa Mulin,CH,http://www.chesa-mulin.ch/?sa=X&ved=2ahUKEwj0z8zUjKCYAxUPPNQBHaQvHWEQyK4DegUIAxC9Aw,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/4342?lang=EN&amp;cur=CHF,simplebooking.it,1
-ta:g198832-d236315,Grand Hotel Kronenhof,CH,https://www.kronenhof.com/,200,synxis,synxis.com,https://reservations.kronenhof.com/?adult=2&arrive=2026-12-06&chain=10205&child=0&currency=CHF&depart=2026-12-08&hotel=6058&level=hotel&locale=en-US&nocache=true&rooms=1,reservations.kronenhof.com,2
+ta:g198832-d236315,Grand Hotel Kronenhof,CH,https://www.kronenhof.com/,200,synxis,synxis.com,https://reservations.kronenhof.com/?adult=2&arrive=2026-12-07&chain=10205&child=0&currency=CHF&depart=2026-12-09&hotel=6058&level=hotel&locale=en-US&nocache=true&rooms=1,reservations.kronenhof.com,2
 ta:g656889-d503428,Hotel Castell,CH,https://castellzuoz.com/,200,,,,,1
 ta:g188088-d228245,Hotel Chesa Rosatsch - Home of Food,CH,https://www.rosatsch.ch/,200,mews,mews.com/distributor,https://api.mews.com/distributor/737d727f-118c-4b61-a594-adce00627457,api.mews.com,1
 ta:g198833-d620985,Hotel Donatz,CH,http://www.hoteldonatz.ch/?sa=X&ved=2ahUKEwiuweH1jKCYAxWQEtQBHTuOJ3cQyK4DegUIAxCQBA,200,simplebooking,simplebooking.it,,,1
 ta:g188088-d244788,Cresta Palace Celerina,CH,https://www.crestapalace.ch/,200,,,,,1
 ta:g188091-d206213,Badrutt's Palace Hotel St.Moritz,CH,https://www.badruttspalace.com/,200,,,,,1
-ta:g188091-d233005,Kulm Hotel,CH,https://kulm.com,200,synxis,synxis.com,https://be.synxis.com/?adult=2&arrive=2026-12-06&chain=24447&child=0&currency=CHF&depart=2026-12-08&hotel=6921&level=hotel&locale=en-US&nocache=true&rooms=1,be.synxis.com,1
+ta:g188091-d233005,Kulm Hotel,CH,https://kulm.com,200,synxis,synxis.com,https://be.synxis.com/?adult=2&arrive=2026-12-07&chain=24447&child=0&currency=CHF&depart=2026-12-09&hotel=6921&level=hotel&locale=en-US&nocache=true&rooms=1,be.synxis.com,1
 ta:g188091-d196851,Suvretta House,CH,https://www.suvrettahouse.ch/,200,synxis,synxis.com,,,1
 ta:g188091-d2332172,Hotel Giardino Mountain,CH,https://giardinohotels.ch/st-moritz/?sa=X&ved=2ahUKEwjzxp6qjaCYAxUPpgMAHaDBOGQQyK4DegUIAxDCBA,200,synxis,synxis.com,https://be.synxis.com/?_ga=2.104449024.1061988142.1738256911-1716906712.1738256911&amp;_gac=1.120552954.1738360723.Cj0KCQiAhvK8BhDfARIsABsPy4gGYmSbWRfcrrWp1aUQ2gZqdSE862pXPAcJo0wMHGHBJKYf3P11aCMaAqb6EALw_wcB&amp;_gl=1*lesi04*_gcl_aw*R0NMLjE3MzgzNjA3MjQuQ2owS0NRaUFodks4QmhEZkFSSXNBQnNQeTRnR1ltU2JXUmZ,be.synxis.com,1
 ta:g198834-d233004,Hotel Waldhaus,CH,https://waldhaus-sils.ch/,200,,,https://booking.waldhaus-sils.ch/waldhaus-sils,booking.waldhaus-sils.ch,3
@@ -223,7 +223,7 @@ ta:g954021-d582835,7132 Hotel,CH,http://www.7132.ch,200,simplebooking,simplebook
 ta:g188095-d228201,Luganodante Boutique & Lifestyle Hotel,CH,https://www.hotel-luganodante.com/,200,vertical_booking,verticalbooking,,,1
 ta:g664160-d254104,Boutique-Hotel Remorino,CH,https://www.remorino.ch/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/11864?lang=EN&amp;cur=CHF,simplebooking.it,1
 ta:g198865-d234214,Castello del Sole Beach Resort & SPA,CH,https://www.castellodelsole.com/,200,,,https://www.castellodelsole.com/en/#/booking/step-1?data=(,castellodelsole.com,2
-ta:g198865-d231846,Giardino Ascona,CH,https://www.giardino-ascona.ch/,200,synxis,synxis.com,https://be.synxis.com/?_ga=2.264618191.1946620487.1737823753-945747624.1737823753&#038;_gac=1.189891033.1737823753.CjwKCAiAtNK8BhBBEiwA8wVt9w6uVHD8PtXiYgyXS7an3kEesNtOBl64lLkEShAyk8ZbeDh3dUyyHRoCsBIQAvD_BwE&#038;_gl=1*d99cqr*_gcl_aw*R0NMLjE3Mzc4MjM3NjAuQ2p3S0NBaUF0Tks4QmhCQkVpd0E4d1Z0OXc2dVZIRDhQdFh,be.synxis.com,1
+ta:g198865-d231846,Giardino Ascona,CH,https://www.giardino-ascona.ch/,200,synxis,synxis.com,https://be.synxis.com/?_ga=2.264618191.1946620487.1737823753-945747624.1737823753&amp;_gac=1.189891033.1737823753.CjwKCAiAtNK8BhBBEiwA8wVt9w6uVHD8PtXiYgyXS7an3kEesNtOBl64lLkEShAyk8ZbeDh3dUyyHRoCsBIQAvD_BwE&amp;_gl=1*d99cqr*_gcl_aw*R0NMLjE3Mzc4MjM3NjAuQ2p3S0NBaUF0Tks4QmhCQkVpd0E4d1Z0OXc2dVZIRDhQdFhpW,be.synxis.com,1
 ta:g188068-d228151,Einstein St. Gallen,CH,https://www.einstein.ch/,200,synxis,synxis.com,https://www.einstein.ch/en/eating-drinking/book-a-table,einstein.ch,1
 ta:g580344-d637840,Märchenhotel,CH,https://www.maerchenhotel.ch/,200,simplebooking,simplebooking.it,https://maerchenhotel.simplebooking.it/ibe2/hotel/5748?cur=CHF&amp;lang=DE&lang=DE,maerchenhotel.simplebooking.it,1
 ta:g580355-d1234359,Rivabella au Lac,CH,http://www.rivabellaaulac.ch/?sa=X&ved=2ahUKEwjhh-r8xLGYAxXEV6sCHTHSH4AQyK4DegUIAxDNAg,200,,,https://tbooking.toubiz.de/TDS00020010052991274/tbooking/?globalReset=1&amp;lang=en,tbooking.toubiz.de,2
@@ -247,7 +247,7 @@ ta:g188080-d253751,Hotel Belvedere Grindelwald,CH,https://www.belvedere-grindelw
 ta:g198839-d267880,Elite Alpine Lodge,CH,http://www.elite-saas-fee.ch/?sa=X&ved=2ahUKEwiEuJ3tx7GYAxXxgy0JHbNeD2gQyK4DegUIAxDxAg,200,easybooking,easy-booking.at,https://www.elite-saas-fee.ch/Booking,elite-saas-fee.ch,2
 ta:g188098-d1582687,CERVO Mountain Resort,CH,https://www.cervo.ch,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/portal?pid=50&lang=en&tid=44,simplebooking.it,1
 ta:g188098-d1163050,Christiania Mountain & Spa,CH,https://www.christiania-zermatt.com/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/5030?lang=en&cur=CHF,simplebooking.it,1
-ta:g188098-d230196,Hotel Metropol & Spa Zermatt,CH,https://www.metropol-zermatt.ch/,200,reconline,reconline.com,http://www.reconline.com/ibe/reco/directsearch?idhotel=30014&amp;bs=30003&amp;checkin=05.12.2026&amp;checkout=06.12.2026&amp;dateformat=dd.MM.yyyy&amp;numrooms=1&amp;adults=2&amp;children=0&amp;ratecode=Z3920,reconline.com,1
+ta:g188098-d230196,Hotel Metropol & Spa Zermatt,CH,https://www.metropol-zermatt.ch/,200,reconline,reconline.com,http://www.reconline.com/ibe/reco/directsearch?idhotel=30014&amp;bs=30003&amp;checkin=06.12.2026&amp;checkout=07.12.2026&amp;dateformat=dd.MM.yyyy&amp;numrooms=1&amp;adults=2&amp;children=0&amp;ratecode=Z3920,reconline.com,1
 ta:g188098-d236181,Europe Hotel & Spa,CH,http://www.europe-zermatt.ch/?sa=X&ved=2ahUKEwig4NDGyLGYAxUsaqsCHa_LK1IQyK4DegUIAxD6Ag,200,simplebooking,simplebooking.it,,,1
 ta:g188098-d561189,Hotel Eden Wellness,CH,https://hotel-eden.ch/home/?sa=X&ved=2ahUKEwjAscbcyLGYAxWeUKsCHed9CqkQyK4DegUIAxD4Ag,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/hotelbooking/search?hid=8912&amp;lang=DE,simplebooking.it,1
 ta:g188098-d238057,Schloss  Zermatt,CH,https://www.schlosszermatt.swiss/?sa=X&ved=2ahUKEwjdxJGt_KCYAxUSP_kAHdD3Gn0QyK4DegUIAxDWBA,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/9035?lang=EN&cur=CHF,simplebooking.it,1
@@ -288,7 +288,7 @@ ta:g188057-d8537968,Fraser Suites Geneva,CH,http://www.frasershospitality.com/en
 ta:g188057-d196004,"Mandarin Oriental, Geneva",CH,https://www.mandarinoriental.com/en/geneva/rhone-river?src=loc.local_listing.mogva.ggl&sa=X&ved=2ahUKEwi3k4eYgKGYAxWDLfkAHWlFAJkQyK4DegUIAxDxCA,200,synxis,synxis.com,https://be.synxis.com/signin?chain=507,be.synxis.com,1
 ta:g274707-d311877,House at the Big Boot,CZ,http://www.dumuvelkeboty.cz/?sa=X&ved=2ahUKEwjL4d2sgKGYAxWYF_kAHU_qJncQyK4DegUIAxDjAg,200,wubook,wubook,https://www.dumuvelkeboty.cz/cs/#reservation,dumuvelkeboty.cz,1
 ta:g4758655-d2548715,Chateau Heralec - Boutique Hotel & Spa by L'OCCITANE,CZ,https://www.chateauheralec.cz/,200,,,https://www.chateauheralec.cz/en/booking,chateauheralec.cz,3
-ta:g676772-d1954803,Hotel Karlštejn & Spa,CZ,https://www.hotel-karlstejn.cz/,200,,,https://www.hotel-karlstejn.cz/cs/rezervace/,hotel-karlstejn.cz,2
+ta:g676772-d1954803,Hotel Karlštejn & Spa,CZ,https://www.hotel-karlstejn.cz/,200,,,,,1
 ta:g274703-d19813417,Revelton Studios Mariánské Lázně,CZ,https://revelton.com/ml-studios/?sa=X&ved=2ahUKEwjW-Ym9gKGYAxUpEvkAHWP9Fp4QyK4DegUIAxD9Aw,200,,,,,1
 ta:g1160467-d2476062,Boutique hotel RADUN,CZ,https://www.hotelradun.cz/,200,,,https://www.hotelradun.cz/rezervovat-pobyt/,hotelradun.cz,2
 ta:g274707-d275239,Le Palais Art Hotel Prague,CZ,https://www.lepalaishotel.eu/,200,d_edge,secure-hotel-booking.com,,,1
@@ -374,7 +374,7 @@ ta:g207359-d1958878,Chalet Fourmiliere Morzine,FR,https://chaletfourmiliere.com/
 ta:g1984485-d1457305,Villa Le Port d'Attache,FR,https://www.portdattache.com/?sa=X&ved=2ahUKEwiWmv7PkrKYAxUTRqsCHTafDTkQyK4DegUIAxCPAw,200,,,,,1
 ta:g196614-d21305452,Au Nid Cosy D'Isa,FR,https://nid-cosy.fr/?sa=X&ved=2ahUKEwjxqs7hkrKYAxUsaqsCHa_LK1IQyK4DegUIAxDHAg,200,,,https://heyzine.com/flip-book/890ac648d7.html,heyzine.com,3
 ta:g1150303-d4721136,L'alpen Roc,FR,http://www.lalpenroc.fr/?sa=X&ved=2ahUKEwiuppmqzqGYAxWcs8UCHbqcDboQyK4DegUIAxDKAw,200,,,https://via.eviivo.com/en-GB/lalpenroc,via.eviivo.com,3
-ta:g1535493-d1536647,Mas la Jaina,FR,http://www.maslajaina.com/?sa=X&ved=2ahUKEwiRwv6yzqGYAxVFssUCHXg6IVcQyK4DegUIAxCQAw,200,,,https://mas-la-jaina.amenitiz.io/en/booking/room#DatesGuests-BE,mas-la-jaina.amenitiz.io,3
+ta:g1535493-d1536647,Mas la Jaina,FR,http://www.maslajaina.com/?sa=X&ved=2ahUKEwiRwv6yzqGYAxVFssUCHXg6IVcQyK4DegUIAxCQAw,error: [Errno 101] Network is unreachable,,,,,1
 ta:g187235-d4607584,Les Aurochs,FR,http://www.lesaurochs.com/?sa=X&ved=2ahUKEwjIvrX5krKYAxWLTasCHQkFLpkQyK4DegUIAxC_Ag,200,,,,,1
 ta:g616122-d967545,Le Mas de Cotignac,FR,http://www.lemasdecotignac.fr/?sa=X&ved=2ahUKEwipg8nfzqGYAxVbq44EHebULpkQyK4DegUIAxCaAw,200,,,https://reservation.elloha.com/?idPublication=864bf60b-d55c-4349-9b23-71d0332309e1&amp;idoi=9048976c-9877-4fa3-ac0d-e4545b6a4005&amp;culture=fr-FR&amp;reload=1&amp;searchFirstAvailableDates=1,reservation.elloha.com,3
 ta:g659313-d13995694,Chut ! c'est ici,FR,http://www.chutcestici.com/?sa=X&ved=2ahUKEwiD2LvuzqGYAxWesMUCHZkZLPsQyK4DegUIAxDmAg,200,,,https://chutcestici.thais-hotel.com/hotel/website/reservations.php,chutcestici.thais-hotel.com,3
@@ -437,7 +437,7 @@ ta:g295371-d302876,Valamar Argosy Hotel,HR,https://www.valamar.com/en/hotels-dub
 ta:g295371-d559522,Hilton Imperial Dubrovnik,HR,https://www.hilton.com/en/hotels/dbvhihi-hilton-imperial-dubrovnik/,403,,,,,1
 ta:g295371-d21303097,Heritage Villa Nobile,HR,https://hotel-marcopolo.com/en/heritage-villa-nobile/?utm_source=GMB&utm_medium=organic&utm_term=%7B%7Bad.name%7D%7D&utm_content=Listing&utm_campaign=GMB2&sa=X&ved=2ahUKEwi_4Ne7_LOYAxXTCfkAHc_oLKgQyK4DegUIAxCWAw,200,,,https://secure.phobs.net/booking.php?sid=epgujamtjhd9lur6l84mrcd9q1&amp;companyid=20&amp;crcid=4bb68193d31a8c03bf3f293d25fce3b2&amp;date=today&amp;nights=1&amp;lang=en&amp;,secure.phobs.net,3
 ta:g303804-d615523,Hotel Supetar Cavtat,HR,https://www.adriaticluxuryhotels.com/hotel-supetar-dubrovnik-cavtat?utm_source=google&utm_medium=organic&utm_campaign=Google-places&sa=X&ved=2ahUKEwjOnIf6mqKYAxWiCPkAHUH-J_8QyK4DegUIAxCKBA,200,,,,,1
-ta:g1077264-d1148778,Wellness Hotel Katalin,HU,https://www.hotelkatalin.hu/,403,,,,,1
+ta:g1077264-d1148778,Wellness Hotel Katalin,HU,https://www.hotelkatalin.hu/,200,,,,,1
 ta:g274884-d26146311,Hotel Vinifera Wine & Spa,HU,https://vinifera.hu,200,,,https://book.vinifera.hu/foglalas/kereses,book.vinifera.hu,2
 ta:g274887-d276362,Hilton Budapest,HU,https://www.hilton.com/en/hotels/budhitw-hilton-budapest/,403,,,,,1
 ta:g274887-d13392862,Hotel Clark Budapest,HU,https://hotelclarkbudapest.hu/,200,synxis,synxis.com,https://be.synxis.com/?adult=2&chain=5375&currency=EUR&hotel=1892&locale=hu-HU&arrive=YYYY-MM-DD&depart=YYYY-MM-DD,be.synxis.com,1
@@ -473,9 +473,9 @@ ta:g187867-d3403423,B&B Casa Camilla,IT,http://www.casacamilla.it/?sa=X&ved=2ahU
 ta:g194760-d484859,Piazza Nova Guest House,IT,https://www.piazzanova.it/?sa=X&ved=2ahUKEwik_sT0nqKYAxV2B_kAHQhPDv0QyK4DegUIAxCQAw,200,,,https://www.piazzanova.it/appartamenti-suite-ferrara-centro/#prenotazione,piazzanova.it,2
 ta:g187796-d4022758,B&b Pigiotto,IT,http://www.pigiotto.it/?sa=X&ved=2ahUKEwj_y8D2_rOYAxXnAfkAHeDVBOUQyK4DegUIAxDxAg,200,,,,,1
 ta:g187871-d2036402,B&B Corte delle Pigne,IT,http://www.cortedellepigneverona.it/?sa=X&ved=2ahUKEwim9Z2g_7OYAxULKvkAHVvqBtYQyK4DegQIAxB8,200,,,,,1
-ta:g1405352-d610638,Castello Di Monterado,IT,http://www.castellodimonterado.it/?sa=X&ved=2ahUKEwjl9OCf5KKYAxWebX8AHc38LnsQyK4DegUIAxChBQ,200,vertical_booking,verticalbooking,,,1
+ta:g1405352-d610638,Castello Di Monterado,IT,http://www.castellodimonterado.it/?sa=X&ved=2ahUKEwjl9OCf5KKYAxWebX8AHc38LnsQyK4DegUIAxChBQ,error: timed out,,,,,1
 ta:g608900-d3200312,Alle Pendici del Conero,IT,http://www.allependicidelconero.it/?sa=X&ved=2ahUKEwiCkavX_7OYAxUoBDoGHWlNOx8QyK4DegUIAxDhAg,200,krossbooking,krossbooking,,,1
-ta:g635642-d3591472,Rooms Il Punto...,IT,https://roomsilpunto.com/?sa=X&ved=2ahUKEwiixc2P5aKYAxX4CWgBHfCNF1oQyK4DegUIAxDEAw,error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error,,,,,1
+ta:g635642-d3591472,Rooms Il Punto...,IT,https://roomsilpunto.com/?sa=X&ved=2ahUKEwiixc2P5aKYAxX4CWgBHfCNF1oQyK4DegUIAxDEAw,200,,,,,1
 ta:g664064-d2141833,B&B Gallo delle Pille,IT,http://www.gallodellepille.it/?sa=X&ved=2ahUKEwiEhbWCgLSYAxVZNvkAHW3CJYEQyK4DegUIAxDyAg,200,,,,,1
 ta:g194802-d2235843,B&B Antica Maison,IT,http://www.anticamaison.net/?sa=X&ved=2ahUKEwj69eOggLSYAxWWKPkAHZmxDZIQyK4DegUIAxDtAg,200,,,,,1
 ta:g194802-d7002486,B&B A Portata di Mare,IT,http://bed-and-breakfast-loreto.it/?sa=X&ved=2ahUKEwjB6qq2gLSYAxXLB_kAHS1lL98QyK4DegUIAxDuAg,200,,,https://booking.ireservation.it/it/marche/a-portata-di-mare-loreto/34639?utm_source=widgetBeb,booking.ireservation.it,3
@@ -507,7 +507,7 @@ ta:g187898-d2277825,Al Porto di Lucca B&B,IT,http://www.alportodilucca.com/?sa=X
 ta:g677523-d610090,Il Canto del Sole,IT,http://www.ilcantodelsole.com/?sa=X&ved=2ahUKEwjU-OeJg7SYAxX5EfkAHWH5FH8QyK4DegUIAxDzAg,200,passepartout,passepartout.cloud,https://booking.passepartout.cloud/booking?oidPortale=8611&lingua=it,booking.passepartout.cloud,1
 ta:g644280-d17424167,Residenza d’Epoca La Rosa,IT,http://residenzadepocalarosa.it/?sa=X&ved=2ahUKEwja3PjL6qKYAxWdHtQBHY2LBi4QyK4DegUIAxDuAw,403,,,,,1
 ta:g660766-d2436391,B&B Il Cuore,IT,http://www.bbilcuore.it/?sa=X&ved=2ahUKEwjk3Yfe6qKYAxWebX8AHc38LnsQyK4DegUIAxD4Ag,200,,,,,1
-ta:g187899-d1818848,B&B Guerrazzi,IT,http://www.bbguerrazzipisa.it/it/?sa=X&ved=2ahUKEwj1tqzw6qKYAxUQFtQBHbAwLFgQyK4DegUIAxCzAw,200,,,https://www.bbguerrazzipisa.it/it/prenota,bbguerrazzipisa.it,3
+ta:g187899-d1818848,B&B Guerrazzi,IT,http://www.bbguerrazzipisa.it/it/?sa=X&ved=2ahUKEwj1tqzw6qKYAxUQFtQBHbAwLFgQyK4DegUIAxCzAw,error: [Errno 101] Network is unreachable,,,,,1
 ta:g194843-d2061112,B&B Michelangeli,IT,http://www.bbmichelangeli.com/?sa=X&ved=2ahUKEwjwgeeZ66KYAxXBXX8AHcCUA18QyK4DegUIAxCIAw,200,,,,,1
 ta:g664188-d1825942,Nest on the Lake,IT,http://www.nestonthelake.com/?sa=X&ved=2ahUKEwid7OXG66KYAxV9INQBHee4CRgQyK4DegUIAxCIBA,200,smoobu,smoobu,https://nestonthelake.hbb.bz/booking.php?lang=it&ID=MTg0OC04MTU2YWE&step=1,nestonthelake.hbb.bz,1
 ta:g187849-d12231338,Moscova Luxury B&B,IT,http://moscovaluxury.com/?utm_source=gmb&sa=X&ved=2ahUKEwjIlo_Z66KYAxUfHWgBHaKxMWIQyK4DegUIAxDPBA,403,,,,,1
@@ -578,7 +578,7 @@ ta:g580246-d454998,Park Hotel Brasilia,IT,https://www.parkhotelbrasilia.com,200,
 ta:g580246-d1491197,Adriatic Palace Hotel,IT,https://www.hoteladriaticpalace.com,200,vertical_booking,verticalbooking,,,1
 ta:g580246-d6207800,Almar Jesolo Resort & Spa,IT,https://www.almarjesolo.com,200,,,https://booking.almarjesolo.com/en,booking.almarjesolo.com,2
 ta:g11962484-d20160236,J44 Lifestyle Hotel,IT,https://www.j44hoteljesolo.it/,200,,,https://book.j44hoteljesolo.it/,book.j44hoteljesolo.it,2
-ta:g580246-d662400,Hotel Gardenia,IT,https://www.hotelgardeniajesolo.it/?utm_source=googlelocal&utm_medium=organic&utm_campaign=localtab&sa=X&ved=2ahUKEwiB9_SO0LSYAxUbdqsCHaJ7GlUQyK4DegUIAxCHAw,200,vertical_booking,verticalbooking,,,1
+ta:g580246-d662400,Hotel Gardenia,IT,https://www.hotelgardeniajesolo.it/?utm_source=googlelocal&utm_medium=organic&utm_campaign=localtab&sa=X&ved=2ahUKEwiB9_SO0LSYAxUbdqsCHaJ7GlUQyK4DegUIAxCHAw,error: timed out,,,,,1
 ta:g580246-d314797,Hotel Principe Palace,IT,https://www.principepalace.it,200,passepartout,passepartout.cloud,https://principepalace.it/prenota/,principepalace.it,2
 ta:g580246-d1171946,Hotel Sirenetta,IT,https://www.hotel-sirenetta.it,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/search?hid=10161&amp;lang=IT&amp;cur=EUR,simplebooking.it,1
 ta:g580246-d1641133,Hotel Galassia,IT,https://www.hotelgalassia.it/it/,200,ericsoft,ericsoft,https://booking.ericsoft.com/BookingEngine/Book?idh=BE53232EB0856075&#038;=it&#038;cur=EUR,booking.ericsoft.com,1
@@ -665,7 +665,7 @@ ta:g194904-d1908100,Cendevaves Alpine Silence,IT,https://www.cendevaves.it/,200,
 ta:g194823-d2175614,Bellettini Hotel,IT,https://www.bellettinihotel.it/,200,simplebooking,simplebooking.it,https://my.bellettinihotel.it/it-IT/reservation/module,my.bellettinihotel.it,1
 ta:g948560-d529642,Hotel Rudolf,IT,https://www.hotel-rudolf.com/,200,,,https://www.bookingsuedtirol.com/de/bruneck/hotel-rudolf,bookingsuedtirol.com,3
 ta:g194841-d1084964,Hotel Grones,IT,http://www.grones.info/?sa=X&ved=2ahUKEwijlonhtraYAxWpLvkAHWvtFw4QyK4DegUIAxCRAw,200,,,https://www.hotelgrones.com/en/online-booking.asp,hotelgrones.com,2
-ta:g1095218-d12203648,Club Family Hotel Tintoretto,IT,https://www.clubfamilyhotelcervia.com/?sa=X&ved=2ahUKEwivrIjztraYAxUoPvkAHdO3KtYQyK4DegUIAxDaAg,200,,,https://www.clubfamilyhotelcervia.com/offerte/prenota-prima-estate-hotel-con-animazione,clubfamilyhotelcervia.com,2
+ta:g1095218-d12203648,Club Family Hotel Tintoretto,IT,https://www.clubfamilyhotelcervia.com/?sa=X&ved=2ahUKEwivrIjztraYAxUoPvkAHdO3KtYQyK4DegUIAxDaAg,error: timed out,,,,,1
 ta:g1095838-d6708917,ADLER Alpe,IT,https://www.adler-lodge.com/,error: [Errno 104] Connection reset by peer,,,,,1
 ta:g1095218-d1146392,Hotel Amarcord,IT,http://www.hotelamarcord.com/?sa=X&ved=2ahUKEwjby6GMt7aYAxVoIfkAHW8OINgQyK4DegUIAxDmAg,200,,,,,1
 ta:g15010878-d279183,Gardena Grödnerhof,IT,https://www.valgardena.it/en/accommodation/base/hotel/ortisei-val-gardena/garni-hotel-snaltnerhof/824D85C329E711D599D20050DA7125DB/,200,,,https://www.valgardena.it/en/book-directly-with-best-price-guarantee-in-val-gardena/,valgardena.it,2
@@ -677,11 +677,11 @@ ta:g1095838-d6636689,Hotel Chalet Dolomites,IT,http://www.chaletdolomites.com/?s
 ta:g1147559-d563683,Cyprianerhof Dolomit Resort,IT,https://www.cyprianerhof.com,200,seekda,seekda,https://booking.cyprianerhof.com/?skd-language-code=en,booking.cyprianerhof.com,2
 ta:g1095838-d1863488,COMO Alpina Dolomites,IT,https://www.alpinadolomites.it/,403,,,,,1
 ta:g194841-d967248,La Cort My Dollhouse - Adults Only,IT,https://www.lacort.it/?sa=X&ved=2ahUKEwj0u-mXuLaYAxUbPfkAHZudB9AQyK4DegUIAxCbAw,200,,,https://www.bookingsouthtyrol.com/ortiseivalgardenastulrichingroeden/la-cort-my-dollhouse-adults-only#_back=search,bookingsouthtyrol.com,3
-ta:g194732-d1092378,Executive Hotel Evolution,IT,https://www.clubfamilyhotel.com/,200,,,,,1
+ta:g194732-d1092378,Executive Hotel Evolution,IT,https://www.clubfamilyhotel.com/,error: timed out,,,,,1
 ta:g1182946-d314585,Bad Ratzes,IT,https://www.badratzes.it/,200,,,https://www.badratzes.it/en/booking/,badratzes.it,2
 ta:g194688-d4340521,Hotel Belsoggiorno,IT,http://www.hbelsoggiorno.com/?sa=X&ved=2ahUKEwjGquzeuLaYAxUoBDoGHWlNOx8QyK4DegUIAxDUAg,200,,,,,1
 ta:g1081261-d1876757,Hotel Kronblick,IT,https://www.kronhotels.com/,200,iperbooking,iperbooking,https://secure.iperbooking.net/be/en/kronblick/?canale=,secure.iperbooking.net,1
-ta:g194688-d2271272,Hotel Nettuno,IT,https://www.hotelnettunoigea.it/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwjejJv9uLaYAxVIFfkAHa6VDfoQyK4DegUIAxDVAg,200,,,https://hotelnettuno.s1.praenoto.it/it/booking-engine/,hotelnettuno.s1.praenoto.it,2
+ta:g194688-d2271272,Hotel Nettuno,IT,https://www.hotelnettunoigea.it/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwjejJv9uLaYAxVIFfkAHa6VDfoQyK4DegUIAxDVAg,error: timed out,,,,,1
 ta:g1081261-d2027180,Leitgam,IT,https://www.kronhotels.com/leitgam/,404,,,,,1
 ta:g187859-d2025186,Alpine Boutique Villa Gabriela,IT,http://www.villagabriela.com/?sa=X&ved=2ahUKEwjkrOyZubaYAxUOAPkAHQ4BCqMQyK4DegUIAxCDBA,200,,,https://www.villagabriela.com/it/prenotazione.asp,villagabriela.com,2
 ta:g187859-d679198,Sonus Alpis,IT,https://www.sonus-alpis.com/,200,bookingexpert,bookingexpert.it,https://booking.sonus-alpis.com/book/home/single?layout=16726&amp;lang=en&amp;currency=EUR&amp;nsid=4c7f33ba-3c73-4c05-86c2-47d1e94f6143,booking.sonus-alpis.com,2
@@ -689,7 +689,7 @@ ta:g187807-d1475950,Aqua Hotel,IT,https://www.aquahotel.it/?utm_source=google&ut
 ta:g194703-d1161956,Hotel Fischer,IT,https://www.hotel-fischer.it/,200,,,https://www.hotel-fischer.it/en/book.html,hotel-fischer.it,3
 ta:g194703-d23850786,Santre Dolomythic Home,IT,https://www.santre.it/?utm_source=GoogleMyBusiness&utm_medium=KlickWebsite&utm_campaign=GoogleMyBusiness&sa=X&ved=2ahUKEwiVt_Df16SYAxUoPvkAHdO3KtYQyK4DegUIAxDCBQ,200,,,https://www.santre.it/en/booking/,santre.it,2
 ta:g187807-d1566455,i-SUITE Hotel,IT,https://www.i-suite.it/,200,vertical_booking,verticalbooking,,,1
-ta:g187807-d1641879,Hotel Baltic,IT,https://www.baltic.it/?sa=X&ved=2ahUKEwjw4__NubaYAxUMGfkAHUr1BIsQyK4DegUIAxCbAw,200,,,https://booking.myguestcare.com/.eshop?idcliente=hotelbaltic&idvendor=1&lang=it,booking.myguestcare.com,2
+ta:g187807-d1641879,Hotel Baltic,IT,https://www.baltic.it/?sa=X&ved=2ahUKEwjw4__NubaYAxUMGfkAHUr1BIsQyK4DegUIAxCbAw,error: timed out,,,,,1
 ta:g187807-d10393197,Up Hotel,IT,http://www.uphotel.it/?sa=X&ved=2ahUKEwja086U2KSYAxUDCfkAHXD9K6IQyK4DegUIAxC8Bg,200,d_edge,secure-hotel-booking.com,,,1
 ta:g1183879-d1830966,Hotel Executive La Fiorita,IT,https://www.executivelafiorita.it/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/portal?pid=107&tid=77&lang=IT,simplebooking.it,1
 ta:g187807-d1404871,Hotel Stresa,IT,https://www.hotelstresa.com/?sa=X&ved=2ahUKEwjazO_9ubaYAxUoBDoGHWlNOx8QyK4DegUIAxCkAw,200,,,https://www.secure-reservation.cloud/booking-engine/?portal=hotelstresa-rimini&#038;lang=it,secure-reservation.cloud,3
@@ -698,21 +698,21 @@ ta:g194703-d4374747,Hotel Tourist,IT,https://www.hoteltourist.info/?sa=X&ved=2ah
 ta:g194878-d2101307,Hotel Tenerife,IT,http://www.hoteltenerife.it/?sa=X&ved=2ahUKEwjD-MuYuraYAxUuLPkAHThXBLkQyK4DegUIAxD0Ag,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/search?hid=6171&#038;lang=IT,simplebooking.it,1
 ta:g194878-d13516164,Hotel Vagabond,IT,http://www.hotelvagabondriccione.com/?sa=X&ved=2ahUKEwim6NWJ2aSYAxXFF_kAHSx7J84QyK4DegUIAxD2BA,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/4308?lang=IT&#038;cur=EUR,simplebooking.it,1
 ta:g812125-d651123,Hotel Schwarzenstein,IT,https://www.schwarzenstein.com/,200,,,https://www.schwarzenstein.com/preise-hotel-suedtirol/buchung,schwarzenstein.com,3
-ta:g194878-d12516148,Dan Hotel,IT,http://www.danhotelriccione.com/?sa=X&ved=2ahUKEwjR7oHFuraYAxWJADoGHXMDNR4QyK4DegUIAxCNAw,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/search?hid=3925&lang=it&cur=EUR,simplebooking.it,1
+ta:g194878-d12516148,Dan Hotel,IT,http://www.danhotelriccione.com/?sa=X&ved=2ahUKEwjR7oHFuraYAxWJADoGHXMDNR4QyK4DegUIAxCNAw,error: timed out,,,,,1
 ta:g194878-d17760908,The Promenade Luxury Wellness Hotel,IT,http://www.hotelpromenade.it/,200,,,,,1
-ta:g194878-d607077,Hotel Sarti,IT,https://www.hotelsarti.com/?sa=X&ved=2ahUKEwiulMznuraYAxXnAfkAHeDVBOUQyK4DegUIAxC2BA,200,vertical_booking,verticalbooking,,,1
+ta:g194878-d607077,Hotel Sarti,IT,https://www.hotelsarti.com/?sa=X&ved=2ahUKEwiulMznuraYAxXnAfkAHeDVBOUQyK4DegUIAxC2BA,error: timed out,,,,,1
 ta:g194878-d649132,Hotel Belvedere,IT,https://www.belvederericcione.com/it/hotel-riccione/1-0.html?sa=X&ved=2ahUKEwjNjMnvuraYAxUbPfkAHZudB9AQyK4DegUIAxCjAw,error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011),,,,,1
-ta:g194878-d1010838,Aparthotel England,IT,http://www.aparthotelengland.it/?sa=X&ved=2ahUKEwjbhLaBu7aYAxVOM_kAHVbPB_sQyK4DegUIAxD-Ag,200,,,,,1
+ta:g194878-d1010838,Aparthotel England,IT,http://www.aparthotelengland.it/?sa=X&ved=2ahUKEwjbhLaBu7aYAxVOM_kAHVbPB_sQyK4DegUIAxD-Ag,error: timed out,,,,,1
 ta:g194878-d7617245,Hotel Carmen,IT,https://www.hotelcarmenriccione.it/?sa=X&ved=2ahUKEwjJ2Mebu7aYAxVIFfkAHa6VDfoQyK4DegUIAxD4Ag,200,simplebooking,simplebooking.it,https://my.hotelcarmenriccione.it/forms/it-IT/reservation,my.hotelcarmenriccione.it,1
-ta:g194769-d1060440,Giovanna Regina Hotel,IT,https://www.hotelgiovannaregina.com/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwjOi56wu7aYAxV5EvkAHUarMe4QyK4DegUIAxD3Ag,200,,,,,1
+ta:g194769-d1060440,Giovanna Regina Hotel,IT,https://www.hotelgiovannaregina.com/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwjOi56wu7aYAxV5EvkAHUarMe4QyK4DegUIAxD3Ag,error: timed out,,,,,1
 ta:g194723-d631489,Hotel San Marco,IT,https://www.hotelsanmarcocattolica.com/?utm_source=google&utm_medium=mybusiness&utm_campaign=mybusiness&utm_content=gmb_site_link&sa=X&ved=2ahUKEwjw8N2en6WYAxX9IvkAHUZsJBwQyK4DegUIAxCkAw,200,scidoo,scidoo.com,https://www.scidoo.com/preventivov2/?cod=d5b41744-eac0-40f2-97c1-40f7fde41bcb&lang=1,scidoo.com,1
 ta:g194723-d284449,Luxor Cattolica Beach Hotel,IT,https://www.hotelluxorcattolica.com/,200,,,https://hotelluxorcattolica.praenoto.it/booking-engine/,hotelluxorcattolica.praenoto.it,2
 ta:g194723-d505002,EM Europa Monetti,IT,https://www.europamonetti.com/?sa=X&ved=2ahUKEwie-9XOn6WYAxU_AfkAHVVwFOgQyK4DegUIAxDFAg,200,scidoo,scidoo.com,https://booking.scidoo.com/?shop-id=d6eeeb97-9271-4f67-9c28-5ce32cd2d36a&lang=it,booking.scidoo.com,1
-ta:g194723-d1529380,Hotel Gambrinus Mare,IT,https://www.hotelgambrinusmare.com/?utm_source=googlelocal&utm_medium=organic&utm_campaign=localtab&sa=X&ved=2ahUKEwiOyY3Xu7aYAxUVFPkAHUtaAcYQyK4DegUIAxDRAg,200,,,,,1
+ta:g194723-d1529380,Hotel Gambrinus Mare,IT,https://www.hotelgambrinusmare.com/?utm_source=googlelocal&utm_medium=organic&utm_campaign=localtab&sa=X&ved=2ahUKEwiOyY3Xu7aYAxUVFPkAHUtaAcYQyK4DegUIAxDRAg,error: timed out,,,,,1
 ta:g194723-d1893084,Hotel Aurora,IT,http://www.hotelauroracattolica.info/?sa=X&ved=2ahUKEwiDraLsn6WYAxW8LPkAHWCTIw4QyK4DegUIAxDuAg,200,,,https://hotelauroracattolica.info/contatti,hotelauroracattolica.info,2
-ta:g194723-d3208395,Hotel Mirabella,IT,http://www.hotelmirabella.it/?sa=X&ved=2ahUKEwiS7N3wu7aYAxWzAfkAHd3lF88QyK4DegUIAxDWAg,200,,,,,1
+ta:g194723-d3208395,Hotel Mirabella,IT,http://www.hotelmirabella.it/?sa=X&ved=2ahUKEwiS7N3wu7aYAxWzAfkAHd3lF88QyK4DegUIAxDWAg,error: timed out,,,,,1
 ta:g635623-d1457875,Hotel Clitunno,IT,http://www.hotelclitunno.it/?sa=X&ved=2ahUKEwiRxtWGvLaYAxXVBPkAHWeUPBIQyK4DegUIAxDqAg,200,,,,,1
-ta:g194723-d1025083,Hotel Lido,IT,http://www.hotellidocattolica.com/?sa=X&ved=2ahUKEwj9076YvLaYAxVcAfkAHTASONsQyK4DegUIAxDwAg,200,,,https://www.hotellidocattolica.com/guestbook/,hotellidocattolica.com,3
+ta:g194723-d1025083,Hotel Lido,IT,http://www.hotellidocattolica.com/?sa=X&ved=2ahUKEwj9076YvLaYAxVcAfkAHTASONsQyK4DegUIAxDwAg,error: timed out,,,,,1
 ta:g670610-d17647663,ADLER Ritten,IT,https://www.adler-resorts.com/de/adler-lodge-ritten/73-0.html,error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011),,,,,1
 ta:g1182982-d1532015,Hotel Edelweiss,IT,https://www.hotel-edelweiss.it/,200,,,https://www.hotel-edelweiss.it/en/rooms/last-minute-bookings.html,hotel-edelweiss.it,3
 ta:g187796-d567588,Hotel Villa Cattani Stuart,IT,https://www.villacattani.it/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/search?hid=5184&lang=IT&cur=EUR,simplebooking.it,1
@@ -723,7 +723,7 @@ ta:g947888-d1060987,Hotel Masl,IT,https://www.hotel-masl.com/,200,,,https://www.
 ta:g946905-d1892372,Seeleiten - Lake Spa Hotel,IT,http://www.seeleiten.it/,200,,,https://www.seeleiten.it/luxushotel-suedtirol/anfragen,seeleiten.it,3
 ta:g677293-d833668,Familienhotel Huber,IT,https://www.hotelhuber.com/,200,,,https://www.hotelhuber.com/en/book.html,hotelhuber.com,2
 ta:g1185111-d2275555,Hotel Girlanerhof,IT,https://www.girlanerhof.it/,200,,,https://www.girlanerhof.it/anfragen,girlanerhof.it,3
-ta:g194889-d6375452,Casa del Pittore,IT,https://www.casadelpittore.it/?sa=X&ved=2ahUKEwjMsNqwoaWYAxXKCfkAHZteHC0QyK4DegUIAxDkAg,200,simplebooking,simplebooking.it,,,1
+ta:g194889-d6375452,Casa del Pittore,IT,https://www.casadelpittore.it/?sa=X&ved=2ahUKEwjMsNqwoaWYAxXKCfkAHZteHC0QyK4DegUIAxDkAg,error: [Errno 101] Network is unreachable,,,,,1
 ta:g3444827-d1476625,HOTEL MONTANA,IT,http://www.hotelmontana.it/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/5477?lang=IT&#038;cur=EUR,simplebooking.it,1
 ta:g664820-d1926308,Solea Dolomiti Boutique Hotel,IT,https://www.hotelsolea.com,200,,,https://www.hotelsolea.com/en/booking/,hotelsolea.com,2
 ta:g187871-d232955,Hotel Accademia,IT,https://www.hotelaccademiaverona.it/,200,synxis,travelclick,,,1
@@ -737,7 +737,7 @@ ta:g612437-d571556,Cavallino Lovely Hotel,IT,http://www.hotelcavallino.com/,200,
 ta:g612437-d1099062,Park Hotel Sport,IT,http://www.parkhotelsport.it/?sa=X&ved=2ahUKEwi9h5bMvbaYAxVCLvkAHe0zJNMQyK4DegUIAxDaAg,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/hotelbooking/search?hid=9235&amp;lang=it,simplebooking.it,1
 ta:g612437-d1114303,Corona Dolomites Hotel Andalo,IT,https://www.coronadolomiteshotel.com,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/2466?lang=IT&#038;cur=EUR,simplebooking.it,1
 ta:g612437-d1210596,Hotel Select,IT,http://www.hselect.it/?sa=X&ved=2ahUKEwiSoLPmvbaYAxWWBPkAHeRhIA4QyK4DegUIAxDUAg,200,,,https://hselect.it/booking_select/,hselect.it,3
-ta:g612437-d1520730,Hotel Ambiez,IT,http://www.hotelambiez.com/,200,,,,,1
+ta:g612437-d1520730,Hotel Ambiez,IT,http://www.hotelambiez.com/,error: timed out,,,,,1
 ta:g612437-d572375,Il Piccolo Dolomiti Resort,IT,http://www.piccolo.it/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/11965?lang=IT&cur=EUR,simplebooking.it,1
 ta:g1186291-d1802266,Hotel Muchele,IT,https://www.muchele.com/,200,,,https://booking.muchele.com/en,booking.muchele.com,2
 ta:g194935-d1140981,Aktivhotel Santalucia,IT,http://www.aktivhotel.it/?sa=X&ved=2ahUKEwi_xfaNpKWYAxVAG_kAHW_cCccQyK4DegUIAxD-BA,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/4281?lang=DE&amp;cur=EUR,simplebooking.it,1
@@ -849,7 +849,7 @@ ta:g194799-d602603,MOTA hotel,IT,https://www.hotelmota.com/,200,iperbooking,iper
 ta:g194799-d314262,Sport Hotel,IT,https://www.sporthotellivigno.it/,200,bookingexpert,bookingexpert.it,https://be.bookingexpert.it/book/simple/step2?hotel=19865&amp;lang=it&amp;currency=EUR,be.bookingexpert.it,1
 ta:g194799-d10822282,Green Rose,IT,http://www.greenroselivigno.it/?sa=X&ved=2ahUKEwjWxMHRiLeYAxVLki0JHajEBhwQyK4DegUIAxD4Ag,200,,,https://www.secure-reservation.cloud/booking-engine/?portal=greenroseecohotel-livigno&lang=it,secure-reservation.cloud,3
 ta:g187894-d13943300,Monastero di Cortona Hotel & Spa,IT,https://www.monasterodicortona.com/?utm_source=google&utm_medium=organic&utm_campaign=knowledge-graph&sa=X&ved=2ahUKEwjz9pbD9KWYAxXnl8UCHVCyOIMQyK4DegUIAxCcCA,200,blastness,blastness,https://booking.monasterodicortona.com/manage-reservation?lingua_int=ita&id_albergo=27499&dc=9188&id_stile=20676,booking.monasterodicortona.com,1
-ta:g187894-d278182,Villa Marsili,IT,http://www.villamarsili.net/?sa=X&ved=2ahUKEwir8aLa9KWYAxWIq44EHdSTF8gQyK4DegUIAxDhBQ,200,blastness,blastness,https://book.blastness.com/results?lingua_int=ita&id_albergo=5338&dc=3333&id_stile=19011&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=05&mm=12&aa=2026,book.blastness.com,1
+ta:g187894-d278182,Villa Marsili,IT,http://www.villamarsili.net/?sa=X&ved=2ahUKEwir8aLa9KWYAxWIq44EHdSTF8gQyK4DegUIAxDhBQ,200,blastness,blastness,https://book.blastness.com/results?lingua_int=ita&id_albergo=5338&dc=3333&id_stile=19011&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=06&mm=12&aa=2026,book.blastness.com,1
 ta:g187905-d1863553,Nun Assisi Relais & Spa Museum,IT,http://www.nunassisi.com/?utm_source=google_maps&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwjRj8jm9KWYAxUwr8UCHT-jHOQQyK4DegUIAxCuBg,200,,,https://booking.isidorosoftware.com/NUNASSISI?IDCOMPANY=1&amp;lang=En,booking.isidorosoftware.com,2
 ta:g580240-d618893,Villa Bordoni,IT,https://www.villabordoni.com/?sa=X&ved=2ahUKEwjxu6j99KWYAxVYqsUCHaQVNhkQyK4DegUIAxC_Aw,200,,,,,1
 ta:g616196-d247537,Castello di Spaltenna Exclusive Tuscan Resort & Spa,IT,http://www.spaltenna.it/,200,simplebooking,simplebooking.it,https://www.spaltenna.it/it/offerte/hotel/advance-booking,spaltenna.it,1
@@ -865,9 +865,9 @@ ta:g616200-d4446080,Il Borgo dell'Ulivo,IT,http://www.borgoulivo.it/?sa=X&ved=2a
 ta:g187830-d1729158,Petronilla Hotel,IT,https://www.petronillahotel.com/?sa=X&ved=2ahUKEwj-4o_ouqaYAxXGZKsCHelCNJkQyK4DegUIAxD-BA,200,,,https://www.petronillahotel.com/prenotazioni/,petronillahotel.com,3
 ta:g194775-d1121769,Hotel Baltic,IT,https://www.hotelbaltic.com/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness&sa=X&ved=2ahUKEwiMwNjSibeYAxVGVqsCHQgyNgoQyK4DegUIAxD5Ag,200,,,,,1
 ta:g194835-d1125876,Palazzo Seneca,IT,https://www.palazzoseneca.com,200,blastness,blastness,,,1
-ta:g187902-d195711,Hotel Certosa di Maggiano,IT,https://www.lacertosadimaggiano.com/?sa=X&ved=2ahUKEwjolu2nu6aYAxXldqsCHZXEM4AQyK4DegUIAxDjBQ,200,blastness,blastness,https://book.blastness.com/results?lingua_int=eng&id_albergo=21800&dc=5463&id_stile=18266&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=05&mm=12&aa=2026,book.blastness.com,1
+ta:g187902-d195711,Hotel Certosa di Maggiano,IT,https://www.lacertosadimaggiano.com/?sa=X&ved=2ahUKEwjolu2nu6aYAxXldqsCHZXEM4AQyK4DegUIAxDjBQ,200,blastness,blastness,https://book.blastness.com/results?lingua_int=eng&id_albergo=21800&dc=5463&id_stile=18266&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=06&mm=12&aa=2026,book.blastness.com,1
 ta:g187902-d585222,Campo Regio Relais,IT,http://www.camporegio.com/?sa=X&ved=2ahUKEwjm7vawu6aYAxVdaqsCHThJBasQyK4DegUIAxDtBA,200,bookingexpert,bookingexpert.it,https://be.bookingexpert.it/book/home/index?layout=16366&#038;lang=it,be.bookingexpert.it,1
-ta:g187901-d238819,Villasanpaolo Resort & Spa,IT,https://www.villasanpaolo.com/,200,,,,,1
+ta:g187901-d238819,Villasanpaolo Resort & Spa,IT,https://www.villasanpaolo.com/,error: timed out,,,,,1
 ta:g194833-d24135725,Stelle Di Monte,IT,https://stelledimonte.com/?sa=X&ved=2ahUKEwjRi-uEireYAxWujS0JHWaJPT4QyK4DegUIAxC5Aw,200,vertical_booking,verticalbooking,,,1
 ta:g668223-d8400498,Palazzo Pacini,IT,https://www.palazzopacini.it/?sa=X&ved=2ahUKEwjiz-nku6aYAxW4UKsCHYfiLHEQyK4DegUIAxDlBg,200,wubook,wubook,,,1
 ta:g194833-d4028686,Il Tosco,IT,http://www.iltosco.com/?sa=X&ved=2ahUKEwjlgtH7u6aYAxVCjC0JHeBWOHcQyK4DegUIAxDyAw,200,octorate,octorate,https://book.octorate.com/octobook/site/reservation/index.xhtml?codice=915097,book.octorate.com,1
@@ -965,7 +965,7 @@ ta:g608901-d12616403,Borgobeltrani,IT,http://www.borgobeltrani.it/?sa=X&ved=2ahU
 ta:g187785-d6686720,The Bellini House,IT,http://www.houseinnaples.it/?sa=X&ved=2ahUKEwiDmNP5iqeYAxWfBvkAHeD0CRQQyK4DegUIAxDPAw,200,krossbooking,krossbooking,,,1
 ta:g187785-d10067502,Santa Chiara Boutique Hotel,IT,https://www.santachiarahotel.com/,200,,,https://secure.visioni.info/santachiarahotel.com/book/booking/quote_request.php?lang=en,secure.visioni.info,3
 ta:g194891-d1464822,Hotel Etoile Des Neiges,IT,https://www.etoiledesneiges.it/?sa=X&ved=2ahUKEwjgzbe577iYAxUhfasCHdD0LeUQyK4DegUIAxCLAw,200,,,https://www.etoiledesneiges.it/booking-etoile-des-neiges/,etoiledesneiges.it,3
-ta:g194947-d33006787,La Tuja Relais Du Parc,IT,https://www.latujarelaisduparc.com/?sa=X&ved=2ahUKEwiJ6ce0i6eYAxVVCPkAHZxWFtoQyK4DegUIAxCbAw,200,blastness,blastness,https://book.blastness.com/results?lingua_int=ita&id_albergo=28675&dc=1443&id_stile=21484&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=05&mm=12&aa=2026,book.blastness.com,1
+ta:g194947-d33006787,La Tuja Relais Du Parc,IT,https://www.latujarelaisduparc.com/?sa=X&ved=2ahUKEwiJ6ce0i6eYAxVVCPkAHZxWFtoQyK4DegUIAxCbAw,200,blastness,blastness,https://book.blastness.com/results?lingua_int=ita&id_albergo=28675&dc=1443&id_stile=21484&notti_1=1&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=06&mm=12&aa=2026,book.blastness.com,1
 ta:g194907-d292082,Hotel Villa Garden,IT,https://www.villagardenhotel.com/?sa=X&ved=2ahUKEwip0K3Li6eYAxVGL_kAHZ0BA1cQyK4DegUIAxDOBA,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/hotelbooking/search?hid=2989&lang=EN,simplebooking.it,1
 ta:g194907-d232506,Hotel Caravel Sorrento,IT,https://www.hotelcaravel.com/,200,,,https://www.hotelcaravel.com/en/reservations,hotelcaravel.com,2
 ta:g187782-d17913144,Hotel Lorelei Londres,IT,http://www.loreleisorrento.com/?sa=X&ved=2ahUKEwi3nfLqi6eYAxUcNfkAHcrQDmQQyK4DegUIAxCWBA,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe/search?hid=5737&amp;lang=en&amp;cur=EUR,simplebooking.it,1
@@ -987,7 +987,7 @@ ta:g635621-d2557790,Monastero Santa Rosa Hotel & Spa,IT,https://www.monasterosan
 ta:g644245-d529585,Hotel Sant'Agata,IT,http://www.hotelsantagata.com/?sa=X&ved=2ahUKEwjQtcmf8LiYAxUTRqsCHZxLNx0QyK4DegUIAxCaAw,200,,,https://hospitality-guest.teamsystem.cloud/booking-engine/hotel-sant&#039;agata-massa-lubrense-2,hospitality-guest.teamsystem.cloud,3
 ta:g187780-d21512228,Borgo Santandrea,IT,https://www.borgosantandrea.it/?sa=X&ved=2ahUKEwiyiP7C8LiYAxW4UKsCHbTkMxEQyK4DegUIAxCxBA,200,synxis,synxis.com,https://be.synxis.com/?adult=2&chain=8565&child=0&config=bgsantandreaconfig&hotel=40469&level=hotel&locale=en-US&theme=bgsantandreatheme,be.synxis.com,1
 ta:g194867-d571498,Casa Angelina,IT,https://www.casangelina.com/,200,,,,,1
-ta:g194867-d276585,Hotel Tramonto D'oro,IT,https://www.tramontodoro.it/,200,simplebooking,simplebooking.it,https://www.simplebooking.it/ibe2/hotel/6972?lang=IT&#038;cur=EUR&#038;in=2027-04-19&#038;out=2027-04-20,simplebooking.it,1
+ta:g194867-d276585,Hotel Tramonto D'oro,IT,https://www.tramontodoro.it/,error: timed out,,,,,1
 ta:g194867-d276584,Hotel Margherita,IT,https://hotelmargherita.info/?sa=X&ved=2ahUKEwigs9rej6eYAxUuLPkAHThXBLkQyK4DegUIAxDoBA,200,,,https://mamapraiano.superbexperience.com/,mamapraiano.superbexperience.com,2
 ta:g670568-d1149798,Hotel Ravesi,IT,http://www.hotelravesi.it/?sa=X&ved=2ahUKEwiWosLR8LiYAxXrVasCHaOwNdcQyK4DegUIAxCIAw,200,bookingexpert,bookingexpert.it,https://be.bookingexpert.it/book/home/single?layout=15455&lang=it&currency=EUR,be.bookingexpert.it,1
 ta:g294472-d6707465,"Radisson Collection Hotel, Old Mill Belgrade",RS,https://www.radissonhotels.com/en-us/hotels/radisson-collection-old-mill-belgrade,403,,,,,1
@@ -997,7 +997,7 @@ ta:g274863-d3221974,Penzion Kaps,SI,https://www.penzion-kaps.si/?sa=X&ved=2ahUKE
 ta:g274863-d613563,Garni Hotel Berc,SI,https://www.berc-sp.si/?sa=X&ved=2ahUKEwiolo2o8biYAxX4aqsCHU1OCMUQyK4DegUIAxCjAw,200,,,,,1
 ta:g274870-d3825312,Boutique Skipass Hotel,SI,https://www.skipasshotel.si/?utm_source=mybusiness&utm_medium=organic&utm_campaign=GMB&sa=X&ved=2ahUKEwi5sfajkaeYAxWWAvkAHdKNJ9MQyK4DegUIAxC1Aw,200,,,https://reservations.cubilis.eu/boutique-hotel-skipass-kranjska-gora?Language=sl-SI,reservations.cubilis.eu,2
 ta:g274924-d276296,Hotel Marrol's,SK,https://www.hotelmarrols.sk/,200,,,https://hotelmarrols.book-onlinenow.net/index.aspx?Page=1&amp;src=1&amp;lan_id=sk-SK,hotelmarrols.book-onlinenow.net,2
-ta:g274924-d669692,Arcadia Boutique Hotel,SK,https://www.arcadia-hotel.sk/,error: Remote end closed connection without response,,,,,1
+ta:g274924-d669692,Arcadia Boutique Hotel,SK,https://www.arcadia-hotel.sk/,200,d_edge,secure-hotel-booking.com,,,1
 ta:g274924-d1592032,Sheraton Bratislava Hotel,SK,https://www.sheratonbratislava.sk/,200,,,https://www.marriott.com/hotels/travel/btssi-sheraton-bratislava-hotel/,marriott.com,3
 ta:g274924-d1435845,Hotel Danubia Gate Bratislava,SK,https://www.danubiagate.sk/,200,d_edge,secure-hotel-booking.com,https://www.danubiagate.sk/en/reservations,danubiagate.sk,1
 ta:g274940-d1189448,Wellness & Spa Hotel Kaskady,SK,http://www.hotelkaskady.sk/?sa=X&ved=2ahUKEwjLuZvPkaeYAxWQEvkAHZskOgoQyK4DegUIAxC1Aw,200,,,https://booking.hotelkaskady.sk/sk/package/3716,booking.hotelkaskady.sk,3
