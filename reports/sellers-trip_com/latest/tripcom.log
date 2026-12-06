@@ -1,10 +1,10 @@
-09:21:23 Hotel Sporting Family Hospital 2027-04-10: not in the answer ([])
-09:21:45 Hotel Sporting Family Hospital 2027-10-09: not in the answer ([])
-09:22:07 Hotel Larice 2027-03-22: not in the answer ([])
-09:42:56 Il Tosco 2027-09-08: Page.goto: Timeout 60000ms exceeded.
+13:12:11 Les Suites – Maison Bouvier 2027-07-02: not in the answer ([])
+13:12:36 Altapura Hôtel & Spa Val Thore 2027-06-11: not in the answer ([])
+13:12:58 Cerqua Rosara Residence 2027-05-29: not in the answer ([])
+13:21:21 Schweizerhof Flims, Romantik H 2027-12-01: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=329
-09:49:57 B&B Michelangeli - Private Par 2027-10-12: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=398
+13:42:55 B&B Hotel Die Barbara 2027-08-25: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=100
-09:51:47 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 36, 'available': 13, 'errors': 2, 'missing': 72, 'stored_nights': 1260, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
+13:43:00 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 132, 'priced': 63, 'available': 27, 'errors': 2, 'missing': 69, 'stored_nights': 1287, 'ids_coverage': '1269/1500'}
