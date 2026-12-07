@@ -1,21 +1,21 @@
-13:43:57 engines: 1006 watched hotels with an official website
+15:47:40 engines: 1001 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-1006 of 1500 watched hotels have an official website in OpenStreetMap; 892 answered.
+1001 of 1500 watched hotels have an official website in OpenStreetMap; 909 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 405 |
-| simplebooking | 105 |
+| (not recognised) | 417 |
+| simplebooking | 108 |
 | synxis | 70 |
 | seekda | 63 |
 | d_edge | 31 |
 | bookingexpert | 30 |
-| vertical_booking | 23 |
+| vertical_booking | 26 |
 | blastness | 18 |
-| hotelnetsolutions | 12 |
+| hotelnetsolutions | 11 |
 | wubook | 11 |
 | octorate | 10 |
 | bookassist | 9 |
@@ -45,7 +45,7 @@
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 5
+- secure-reservation.cloud: 6
 - book2.nozio.com: 4
 - booking.ireservation.it: 3
 - hospitality-guest.teamsystem.cloud: 3
@@ -62,10 +62,10 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - booking.felben.at: 1
 - hochkoenig.at: 1
 - dachsteinkoenig-familux.samera.one: 1
-- krallerhof.hotelcockpit.at: 1
 - buchen.landhof.com: 1
 - cognitoforms.com: 1
 - derpostwirt.at: 1
+- booking.laschensky.at: 1
 - buchen.hotel-muhr.at: 1
 - reservierung-vital.reduce.at: 1
 - reservierung-thermal.reduce.at: 1
@@ -86,5 +86,5 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
 
-Sites not answering 200: 403 x50, error: timed out x21, 503 x11, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, 202 x3, error: [Errno 101] Network is unreachable x3
+Sites not answering 200: 403 x49, 503 x10, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, 404 x5, error: timed out x4, 202 x3, error: [Errno -2] Name or service not known x2
 
