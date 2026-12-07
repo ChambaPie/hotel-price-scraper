@@ -1,4 +1,7 @@
-00:44:44 Romantik Hotel Oberwirt 2026-12-26: not in the answer ([])
-00:45:08 La Maiena Meran Resort 2027-03-18: not in the answer ([])
-00:45:30 La Maiena Meran Resort 2027-09-16: not in the answer ([])
-01:14:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 30, 'available': 11, 'errors': 0, 'missing': 78, 'stored_nights': 1249, 'ids_coverage': '1269/1500'}
+04:35:16 Tenne Lodges 2026-12-21: not in the answer ([])
+04:35:38 Tenne Lodges 2027-06-21: not in the answer ([])
+04:36:00 Hotel Ratschingserhof 2026-12-13: not in the answer ([])
+04:46:35 Hotel Andy 4 Sterne Superior 2027-04-23: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
+05:05:02 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 10, 'errors': 1, 'missing': 74, 'stored_nights': 1252, 'ids_coverage': '1269/1500'}
