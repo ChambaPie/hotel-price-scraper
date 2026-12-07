@@ -1,6 +1,6 @@
 """Hotel positions: a small store reused by every run; moved only on strong evidence; no hotels in the sea."""
 import csv
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 
@@ -89,7 +89,8 @@ def test_store_is_reused_and_only_changes_are_looked_at_again(cfg):
     _csv(cfg["paths"]["watchlist"], w)
     res = go(cfg, search)
     assert res["due"] == 2 and set(calls) == {"ta:none", "ta:new"}
-    assert go(cfg, search, today=date(2027, 1, 1))["due"] == 3                # listing-only hotels retried after 30 days
+    later = date.today() + timedelta(days=cfg["locations"]["retry_days"] + 1)   # (was a fixed date: failed from Dec 2026)
+    assert go(cfg, search, today=later)["due"] == 3                           # listing-only hotels retried after 30 days
 
 
 def test_photon_same_name_place_to_stay_confirms_or_two_sources_move(cfg):
