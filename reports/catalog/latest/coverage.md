@@ -1,4 +1,4 @@
-## Coverage: 3931 of 5898 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3925 of 5900 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -28,6 +28,7 @@
 | Sesto San Giovanni | IT | 6 |
 | Mostar | BA | 5 |
 | Zürich | CH | 5 |
+| Genève | CH | 5 |
 | Praha | CZ | 5 |
 | Karlovy Vary | CZ | 5 |
 | München | DE | 5 |
@@ -39,6 +40,5 @@
 | Eben am Achensee | AT | 4 |
 | Sölden | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
-| Frankfurt am Main | DE | 4 |
 | Belfort | FR | 4 |
 | Cannes | FR | 4 |
