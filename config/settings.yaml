@@ -60,6 +60,7 @@ paths:
   google_ratings: data/google_ratings.csv   # Google rating, reviews, class, amenities per watched property
   places: data/places.csv          # type of place around each watched property (old town, vineyards, ...)
   locations: data/locations.csv    # checked position of each watched hotel (the small store every run reuses)
+  photos: data/photos.csv          # a photo of each watched hotel (its address on TripAdvisor's server)
   location_fixes: config/location_fixes.csv   # positions set by hand: pid,lat,lon,note (always win)
   official_sites: data/official_sites.csv   # official website and booking engine per watched hotel (seller probe)
   hotel_vendors: data/hotel_vendors.csv   # who sells each watched hotel (Google Hotels' list of sellers; no prices)
@@ -234,6 +235,14 @@ places:                      # type of place around each watched property (filte
   refresh_days: 120
   max_minutes: 45
   elevation_points_per_run: 1000
+
+photos:                      # a photo of each watched hotel (owner, 2026-12-07), from TripAdvisor's listing (Xotelo
+                             # `list`, settings tripadvisor: pause, page size, pages per city); hotel_scraper/photos.py
+  refresh_days: 60           # a hotel with a photo is looked at again after this
+  retry_days: 14             # one without (not in its city's listing, or no photo) after this
+  max_requests_per_run: 300  # Xotelo is a free service: keep it modest (the catalog's own budget is separate)
+  max_minutes: 15
+  hosts: [tripadvisor.com]   # photo addresses accepted (TripAdvisor's photo server)
 
 locations:                   # where each watched hotel really is (owner, 2026-11-23: no hotels in the sea; reuse known ones)
   name_match_km: 3           # an OpenStreetMap hotel with the same name this close to the listed position

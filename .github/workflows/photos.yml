@@ -1,0 +1,53 @@
+name: Hotel photos
+# A photo of each watched hotel from TripAdvisor's listing (hotel_scraper/photos.py). The daily Place details run
+# keeps them up to date; this one is for a bigger fill on demand (the first fill: about 650 cities).
+on:
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: "Xotelo requests this run (empty = settings photos.max_requests_per_run)"
+        required: false
+        default: ""
+      max_minutes:
+        description: "Time budget in minutes (empty = settings)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: places          # same data files as Place details: never at the same time
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-places.txt
+      - name: Hotel photos (TripAdvisor listing)
+        env:
+          REQ: ${{ inputs.max_requests }}
+          MIN: ${{ inputs.max_minutes }}
+        run: |
+          set -o pipefail
+          mkdir -p out
+          python -m hotel_scraper.photos ${REQ:+--max-requests "$REQ"} ${MIN:+--max-minutes "$MIN"} 2>&1 | tee out/photos.log
+          cat out/photos_summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/photos.csv 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Hotel photos $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep $((i * 5)); done

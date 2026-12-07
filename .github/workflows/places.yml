@@ -2,7 +2,8 @@ name: Place details (daily)
 # Schedules run as the account that last committed this file; keep it a real GitHub account.
 
 # For every watched property: where it really is (locations.csv: checked position, reused by every run), the type of place around it (OpenStreetMap: old town, vineyards, thermal baths, major
-# city, mountain, sea, lake, ...) and its Google rating, number of reviews and amenities (Google Hotels).
+# city, mountain, sea, lake, ...), a photo (TripAdvisor's listing) and its Google rating, number of reviews and
+# amenities (Google Hotels).
 # Rolling, time-boxed: settings places.* and google_ratings.*.
 on:
   schedule:
@@ -65,6 +66,12 @@ jobs:
           set -o pipefail
           mkdir -p out
           python -m hotel_scraper.places ${MIN:+--max-minutes "$MIN"} 2>&1 | tee out/places.log
+      - name: Hotel photos (TripAdvisor listing)
+        continue-on-error: true   # photos already found stay as they are
+        run: |
+          set -o pipefail
+          mkdir -p out
+          python -m hotel_scraper.photos 2>&1 | tee out/photos.log
       - run: bash scripts/install_browser.sh
       - name: Google rating, reviews and amenities (Google Hotels)
         env:
@@ -74,13 +81,13 @@ jobs:
           python -m hotel_scraper.google_ratings ${MIN:+--max-minutes "$MIN"} 2>&1 | tee out/google_ratings.log
       - name: Summary
         if: always()
-        run: cat out/locations_summary.md out/places_summary.md out/google_ratings_summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+        run: cat out/locations_summary.md out/places_summary.md out/photos_summary.md out/google_ratings_summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
       - name: Commit
         if: always()   # keep what the first step found even if the Google step fails
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/locations.csv data/places.csv data/google_ratings.csv 2>/dev/null || true
+          git add data/locations.csv data/places.csv data/google_ratings.csv data/photos.csv 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Place details $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep $((i * 5)); done
       - name: Publish reports
