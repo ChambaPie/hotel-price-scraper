@@ -1,7 +1,7 @@
-04:35:16 Tenne Lodges 2026-12-21: not in the answer ([])
-04:35:38 Tenne Lodges 2027-06-21: not in the answer ([])
-04:36:00 Hotel Ratschingserhof 2026-12-13: not in the answer ([])
-04:46:35 Hotel Andy 4 Sterne Superior 2027-04-23: Page.goto: Timeout 60000ms exceeded.
+08:25:57 Hotel Domizil 2027-01-02: not in the answer ([])
+08:26:19 Hotel Domizil 2027-07-03: not in the answer ([])
+08:26:48 Bed & Breakfast Oasi 2026-12-19: not in the answer ([])
+08:43:32 Napoli Suite 2027-05-04: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
-05:05:02 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 10, 'errors': 1, 'missing': 74, 'stored_nights': 1252, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
+08:55:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 147, 'priced': 80, 'available': 38, 'errors': 1, 'missing': 67, 'stored_nights': 1299, 'ids_coverage': '1269/1500'}
