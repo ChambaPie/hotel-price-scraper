@@ -1,7 +1,7 @@
-12:17:10 20 searches, 14 hotel-nights priced
-12:18:18 40 searches, 166 hotel-nights priced
-12:19:19 area 40807 2027-03-31: Error: recommender.checkJobStatus HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"dat
-12:19:38 63 searches, 348 hotel-nights priced
-12:20:31 83 searches, 364 hotel-nights priced
-12:21:11 103 searches, 383 hotel-nights priced
-12:21:54 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 392, 'available': 392, 'errors': 1, 'stored_nights': 2881, 'ids_coverage': '524/1500'}
+16:08:21 20 searches, 47 hotel-nights priced
+16:09:11 40 searches, 85 hotel-nights priced
+16:09:45 60 searches, 100 hotel-nights priced
+16:10:13 80 searches, 112 hotel-nights priced
+16:10:38 100 searches, 118 hotel-nights priced
+16:11:32 120 searches, 142 hotel-nights priced
+16:11:36 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 142, 'available': 142, 'errors': 0, 'stored_nights': 2631, 'ids_coverage': '524/1500'}
