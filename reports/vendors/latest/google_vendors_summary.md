@@ -1,27 +1,27 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 507/1500; official site listed for 265, website address known for 758.
+Checked 140 of 140 due (4 with a list of sellers); coverage 511/1500; official site listed for 268, website address known for 744.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 388 |
-| Expedia | 300 |
-| Priceline | 298 |
-| Hotels.com | 292 |
+| Booking.com | 391 |
+| Expedia | 302 |
+| Priceline | 301 |
+| Hotels.com | 294 |
 | Super.com | 285 |
-| Official site | 265 |
-| Travelocity.com | 259 |
-| Orbitz.com | 231 |
-| CheapTickets.com | 230 |
-| Trip.com | 220 |
-| Agoda | 220 |
+| Official site | 268 |
+| Travelocity.com | 260 |
+| Orbitz.com | 232 |
+| CheapTickets.com | 231 |
+| Trip.com | 221 |
+| Agoda | 221 |
+| Hotel Booking Zone | 205 |
 | Etrip.net | 205 |
-| Hotel Booking Zone | 204 |
-| eDreams | 200 |
-| Bluepillow.com | 197 |
+| eDreams | 202 |
+| Bluepillow.com | 200 |
 | Vio.com | 185 |
-| Tripadvisor.com | 164 |
-| goseek.com | 159 |
+| Tripadvisor.com | 165 |
+| goseek.com | 160 |
 | dealbase.com | 151 |
 | Reserving | 135 |
 | Qantas Hotels | 135 |
@@ -33,17 +33,17 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 507/1500; official site 
 | Wego.com | 83 |
 | Clicktrip.com | 75 |
 | Closest Hotel | 68 |
+| Stayforlong | 64 |
 | KAYAK.com | 63 |
-| Stayforlong | 63 |
 | klook | 62 |
 | momondo.com | 60 |
+| Catchit.com | 55 |
 | Hotelscombined.com | 54 |
-| Catchit.com | 54 |
 | ZenHotels.com | 53 |
 | CHECK24.de | 43 |
 | Best Hotel Deals | 37 |
+| HolidayCheck.at | 33 |
 | HomeToGo | 33 |
-| HolidayCheck.at | 30 |
 | Skyscanner | 28 |
 | Reservation Day | 28 |
 | Tablet Hotels | 27 |
@@ -55,13 +55,13 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 507/1500; official site 
 | Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
 | mrandmrssmith.com | 14 |
-| CHECK24 | 11 |
+| CHECK24 | 12 |
+| Tripening Hotels | 10 |
 | upps | 9 |
 | Preferred Hotels & Resorts | 8 |
-| Tripening Hotels | 8 |
+| trivago.com | 7 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
-| trivago.com | 6 |
 | müv AI | 4 |
 | Agriturismo.farm | 4 |
 | hutchgo (Hutchison Travel Limited) | 4 |
@@ -82,10 +82,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=accommodation.edreams.net | 58 |
+| Visit site=accommodation.edreams.net | 59 |
 | Visit site=h-en.reserving.com | 36 |
 | Visit site=bluepillow.com | 35 |
-| Visit site=hotelbookingzone.com | 33 |
+| Visit site=hotelbookingzone.com | 34 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 17 |
@@ -100,12 +100,12 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=zenhotels.com | 7 |
 | Visit site=catchit.com | 6 |
 | Visit site=bed-and-breakfast.it | 5 |
+| Visit site=deals.goseek.com | 5 |
 | Visit site=reservationday.com | 4 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
 |  Condé Nast TravelerVisit site=cntraveler.com | 4 |
 | Featured in The 20 best boutique hotels in Lake Geneva / Vaud – BoutiqueHotel.meVisit site=boutiquehotel.me | 4 |
-| Visit site=deals.goseek.com | 4 |
 | Visit site=upps.at | 3 |
 | Visit site=qantas.com | 3 |
 | Featured in The 8 Best Boutique Hotels in Rome (with Prices)Visit site=jetsetter.com | 3 |
