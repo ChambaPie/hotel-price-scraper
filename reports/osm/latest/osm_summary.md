@@ -1,23 +1,23 @@
-## OpenStreetMap catalog: 44858 active properties, 5898 starred hotels
+## OpenStreetMap catalog: 44873 active properties, 5900 starred hotels
 
-Map tiles this run: 12 refreshed, 0 failed, 0 never refreshed yet (of 76); 961s querying.
+Map tiles this run: 9 refreshed, 3 failed, 0 never refreshed yet (of 76); 455s querying.
 
-Drive times: 74 routed now, 3964 from cache, 0 pending, 6 unroutable, 1965 left out (over the limit).
+Drive times: 29 routed now, 8719 from cache, 0 pending, 0 unroutable, 14 left out (over the limit).
 
 | Country | bed_and_breakfast | hotel | Watched |
 |---|---|---|---|
-| IT | 10388 | 2158 | 2158 |
-| DE | 7386 | 826 | 826 |
-| AT | 6336 | 1057 | 1057 |
+| IT | 10395 | 2159 | 2159 |
+| DE | 7388 | 826 | 826 |
+| AT | 6336 | 1058 | 1058 |
 | HU | 3211 | 201 | 201 |
 | CZ | 2995 | 299 | 299 |
 | FR | 1728 | 407 | 407 |
 | SK | 1622 | 145 | 145 |
-| HR | 1483 | 174 | 174 |
+| HR | 1486 | 174 | 174 |
 | PL | 1297 | 73 | 73 |
-| CH | 1029 | 329 | 329 |
-| SI | 678 | 71 | 71 |
-| BA | 295 | 53 | 53 |
+| CH | 1028 | 329 | 329 |
+| SI | 679 | 71 | 71 |
+| BA | 296 | 53 | 53 |
 | RS | 235 | 51 | 51 |
 | RO | 200 | 20 | 20 |
 | ME | 45 | 16 | 16 |

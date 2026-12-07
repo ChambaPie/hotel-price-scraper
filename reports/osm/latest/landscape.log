@@ -1,35 +1,67 @@
-11:48:47 tile (44.463, 7.8806, 46.463, 9.8806): 3171 properties, 26575 feature points
-11:48:54   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:49:19 tile (44.463, 17.8806, 46.463, 19.8806): 951 properties, 4251 feature points
-11:49:28   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:50:11 tile (46.463, 7.8806, 48.463, 9.8806): 3797 properties, 33395 feature points
-11:50:18   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:50:46 tile (48.463, 11.8806, 50.463, 13.8806): 1603 properties, 4031 feature points
-11:51:54 tile (48.463, 13.8806, 50.463, 15.8806): 2205 properties, 4370 feature points
-11:52:54 tile (46.463, 17.8806, 48.463, 19.8806): 1977 properties, 13432 feature points
-11:53:04   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:53:28 tile (42.463, 7.8806, 44.463, 9.8806): 1834 properties, 29985 feature points
-11:53:34   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:53:59 tile (40.463, 11.8806, 42.463, 13.8806): 2595 properties, 12539 feature points
-11:55:25 tile (42.463, 17.8806, 44.463, 19.8806): 1523 properties, 10391 feature points
-11:55:33   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:55:56 tile (40.463, 13.8806, 42.463, 15.8806): 4544 properties, 15370 feature points
-11:56:52 tile (48.463, 9.8806, 50.463, 11.8806): 1330 properties, 5794 feature points
-11:56:58   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:57:31 tile (48.463, 15.8806, 50.463, 17.8806): 1337 properties, 5180 feature points
-11:57:41   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:57:58 tile (40.463, 9.8806, 42.463, 11.8806): 295 properties, 7464 feature points
-11:58:04   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-11:58:10   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-12:00:20 tile (40.463, 15.8806, 42.463, 17.8806): 1491 properties, 10405 feature points
-12:01:21 tile (44.463, 5.8806, 46.463, 7.8806): 3760 properties, 29233 feature points
-12:01:29   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-12:01:36   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-12:04:12   overpass attempt 1 via overpass.private.coffee failed after 150s: The read operation timed out
-12:04:54 tile (44.463, 19.8806, 46.463, 21.8806): 961 properties, 2486 feature points
+11:36:47   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:37:33 tile (48.463, 7.8806, 50.463, 9.8806): 2580 properties, 13565 feature points
+11:37:43   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:37:50   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:37:56   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:38:02   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:38:36 tile (46.463, 5.8806, 48.463, 7.8806): 1939 properties, 26372 feature points
+11:38:43   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:39:20 tile (48.463, 17.8806, 50.463, 19.8806): 1263 properties, 2924 feature points
+11:39:31   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:40:00 tile (46.463, 19.8806, 48.463, 21.8806): 1055 properties, 4472 feature points
+11:40:08   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:40:42   overpass attempt 1 via maps.mail.ru failed after 27s: HTTP Error 504: Gateway Timeout
+11:40:48   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:40:55   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:41:07   overpass attempt 2 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:41:18   overpass attempt 2 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:41:29 tile (42.463, 5.8806, 44.463, 7.8806): features failed: Overpass failed after 2 rounds: Expecting value: line 1 column 1 (char 0)
+11:41:30   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:41:37   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:42:52 tile (42.463, 19.8806, 44.463, 21.8806): 656 properties, 4166 feature points
+11:43:00   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:43:07   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:43:13   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:43:20   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:43:31   overpass attempt 2 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:43:43   overpass attempt 2 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:43:54 tile (40.463, 17.8806, 42.463, 19.8806): features failed: Overpass failed after 2 rounds: Expecting value: line 1 column 1 (char 0)
+11:43:54   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:44:24 tile (50.463, 11.8806, 52.463, 13.8806): 842 properties, 27439 feature points
+11:44:32   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:45:02 tile (50.463, 13.8806, 52.463, 15.8806): 769 properties, 22143 feature points
+11:45:07   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:45:42 tile (48.463, 5.8806, 50.463, 7.8806): 442 properties, 3671 feature points
+11:45:52   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:45:58   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:46:05   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:46:12   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:46:50 tile (50.463, 9.8806, 52.463, 11.8806): 485 properties, 7304 feature points
+11:46:57   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:47:25 tile (48.463, 19.8806, 50.463, 21.8806): 762 properties, 5028 feature points
+11:47:34   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:47:56 tile (50.463, 15.8806, 52.463, 17.8806): 29 properties, 12568 feature points
+11:48:06   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:48:39 tile (44.463, 3.8806, 46.463, 5.8806): 565 properties, 6393 feature points
+11:48:45   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:49:27 tile (38.463, 13.8806, 40.463, 15.8806): 232 properties, 9357 feature points
+11:49:35   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:49:52 tile (44.463, 21.8806, 46.463, 23.8806): 9 properties, 2469 feature points
+11:50:00   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:50:07   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
+11:50:13   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:50:19   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:50:49 tile (46.463, 3.8806, 48.463, 5.8806): 39 properties, 1928 feature points
+11:50:57   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:51:22 tile (46.463, 21.8806, 48.463, 23.8806): 31 properties, 2429 feature points
+11:51:28   overpass attempt 1 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:51:59   overpass attempt 1 via maps.mail.ru failed after 25s: HTTP Error 504: Gateway Timeout
+11:52:05   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
+11:52:11   overpass attempt 2 via overpass-api.de failed after 0s: <urlopen error [Errno 101] Network is unreachable>
+11:52:33 tile (40.463, 19.8806, 42.463, 21.8806): 2 properties, 24966 feature points
 ## Landscape tags
 
-Tiles this run: 16; never processed: 48. Elevations: 97410 of 97949.
+Tiles this run: 17; never processed: 26. Elevations: 97523 of 98064.
 
-Tags:  26972, city 21185, mountain 20796, beach 19676, sea 16353, countryside 15034, ski 14533, lake 6405
+Tags: city 24912, mountain 21977, beach 21300, countryside 19981, sea 16540, ski 16443,  16286, lake 7223
 
