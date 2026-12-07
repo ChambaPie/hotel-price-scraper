@@ -1,7 +1,10 @@
-08:25:57 Hotel Domizil 2027-01-02: not in the answer ([])
-08:26:19 Hotel Domizil 2027-07-03: not in the answer ([])
-08:26:48 Bed & Breakfast Oasi 2026-12-19: not in the answer ([])
-08:43:32 Napoli Suite 2027-05-04: Page.goto: Timeout 60000ms exceeded.
+12:17:07 Bronzino House 2027-03-15: not in the answer ([])
+12:17:29 Bronzino House 2027-09-13: not in the answer ([])
+12:17:51 Home BB Milano 2027-04-16: not in the answer ([])
+12:20:02 Mandarin Oriental, Milan 2027-05-03: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
-08:55:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 147, 'priced': 80, 'available': 38, 'errors': 1, 'missing': 67, 'stored_nights': 1299, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
+12:46:49 Four Seasons Hotel Firenze 2027-03-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
+12:46:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 196, 'priced': 144, 'available': 99, 'errors': 2, 'missing': 52, 'stored_nights': 1363, 'ids_coverage': '1269/1500'}
