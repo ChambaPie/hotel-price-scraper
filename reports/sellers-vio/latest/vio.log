@@ -1,1 +1,29 @@
-12:29:45 vio: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 280, 'priced': 15772, 'available': 4946, 'errors': 0, 'stored_nights': 126274, 'ids_coverage': '1208/1500'}
+15:50:55 id Wellnessresidenz Alpenrose: ok 31703251 Wellnessresidenz Alpenrose 0.02 km
+15:50:59 id Hotel Rita: not found 1939362 Hotel Villa Rita 354.5 km
+15:51:01 id Bergergut: ok 18221228 Boutiquehotel BERGERGUT 0.03 km
+15:51:04 id Hotel Guglwald: ok 123290393 Hotel Guglwald 0.03 km
+15:51:04 id Hotel Clementin: ok 1061417 Clementin 0.0 km
+15:51:04 id NH Collection Heidelberg: ok 1052140 NH Collection Heidelberg 0.01 km
+15:51:11 id Villa Ivy: not found 2877860 Villa iVy crest 7192.79 km
+15:51:16 id B&B Borgo Antico Sappada: not found    km
+15:51:19 id B&B Le Coccole: not found 119705240 B&B Le Coccole di Galluzzo Gab 1022.61 km
+15:51:19 id La Scuola Guesthouse: ok 2320366 B&B La Scuola Guesthouse 0.03 km
+15:51:20 id Garda Life: ok 3771712 Garda Life 0.01 km
+15:51:23 id Buonenotti B&B: not found 2823890 B&B Buonanotte Venezia 250.47 km
+15:51:25 id Casale Fusco: ok 2521905 Casale Fusco 0.07 km
+15:51:26 Locanda al Colle Piano di Mommio: 'NoneType' object has no attribute 'get'
+15:51:28 id Locanda al Colle: ok 2490748 Locanda al Colle 0.11 km
+15:51:32 id Podere Del Priorato: ok 1796655 Podere del Priorato 0.02 km
+15:51:33 id Suites Trastevere: ok 9628702 Suites Trastevere 0.02 km
+15:51:35 id Pozzamanigoni: ok 1748555 Hotel Pozzamanigoni 0.29 km
+15:51:38 id Granvara Relais & Spa Hotel: ok 1787080 Granvara Relais & Spa Hotel 0.03 km
+15:51:42 id Cavallino Bianco Family Spa Grand H: not found    km
+15:51:42 id UNIVERSAL HOTEL & HOMES: ok 3863756 Universal Hotel & Homes 0.0 km
+15:51:43 id Parkhotel Holzner: ok 31488745 Parkhotel Holzner 0.02 km
+15:51:48 id Villa Enrica Feel good Hotel: not found    km
+15:51:49 id Hotel Hohenwart: ok 1566225 Hotel Hohenwart 0.0 km
+15:51:51 id Hotel Sonnbichl: ok 15420252 Hotel Sonnbichl 0.04 km
+15:51:51 id Panoramahotel Am Sonnenhang: ok 5288889 Panoramahotel Am Sonnenhang 0.02 km
+15:51:56 id Casa Museo Palazzo Valenti Gonzaga: not found    km
+15:51:58 id Hotel Helvetia Thermal SPA: ok 1133969 Hotel Helvetia Thermal SPA 4s 0.01 km
+16:21:17 vio: {'ids_due': 27, 'ids_found': 19, 'ids_missed': 8, 'calls': 272, 'priced': 29975, 'available': 11704, 'errors': 1, 'stored_nights': 134152, 'ids_coverage': '1206/1500'}
