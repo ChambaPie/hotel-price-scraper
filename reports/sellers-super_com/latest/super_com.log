@@ -1,7 +1,34 @@
-12:00:59 20 searches, 166 hotel-nights priced
-12:01:51 40 searches, 201 hotel-nights priced
-12:02:30 60 searches, 224 hotel-nights priced
-12:03:03 80 searches, 231 hotel-nights priced
-12:03:42 100 searches, 244 hotel-nights priced
-12:04:40 120 searches, 401 hotel-nights priced
-12:04:42 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 401, 'available': 401, 'errors': 0, 'stored_nights': 2887, 'ids_coverage': '550/1500'}
+15:51:13 id Wellnessresidenz Alpenrose: not found MlyDoLbW Ferienhof Kampfl 9.95 km (9 hotels in the area)
+15:51:13 id Hotel Rita: not found jKvYvVZl Appartement Thermenblick 0.17 km (13 hotels in the area)
+15:51:13 id Bergergut: ok 7GrZqZgG Hotel Bergergut Loveness & Pri 0.01 km (1 hotels in the area)
+15:51:13 id Hotel Guglwald: not found 4jAzLA5G Amenity Hotel & Resort Lipno 5.77 km (5 hotels in the area)
+15:51:26 id Hotel Clementin: ok 7lon2xW6 Hotel Clement 1.18 km (634 hotels in the area)
+15:51:26 id NH Collection Heidelberg: ok vlg867jd NH Collection Heidelberg 0.03 km (97 hotels in the area)
+15:51:26 id Villa Ivy: not found W3DyRYYl Villa Maja 0.1 km (105 hotels in the area)
+15:51:26 id B&B Borgo Antico Sappada: not found GwgzPqOG Residence Cavanis Wellness & P 0.04 km (8 hotels in the area)
+15:51:38 id B&B Le Coccole: not found G411qMrW B&B Schlossar Haus 2.01 km (8 hotels in the area)
+15:51:38 id La Scuola Guesthouse: not found jKVro2ml B&B Da Toi 4.97 km (13 hotels in the area)
+15:51:38 id Garda Life: ok LlYqkZ8l Garda Life 0.01 km (46 hotels in the area)
+15:51:38 id Buonenotti B&B: not found RG6V58Ge Hotel Arcobaleno Siena 0.21 km (106 hotels in the area)
+15:52:05 id Casale Fusco: not found jRaKnX9l Casale Del Monsignore 1.15 km (51 hotels in the area)
+15:52:05 id Locanda al Colle: not found GvZ5wZRG La Bouganville E Il Gelsomino 2.42 km (56 hotels in the area)
+15:52:05 id Podere Del Priorato: not found loXbL0mj La Posta Di Torrenova 2.69 km (22 hotels in the area)
+15:52:05 id Suites Trastevere: ok EW2wXbrl B&B Hotel Roma Trastevere 0.08 km (1822 hotels in the area)
+15:52:11 id Pozzamanigoni: not found 4jAK3MAW Villa Insam 0.18 km (14 hotels in the area)
+15:52:11 id Granvara Relais & Spa Hotel: not found 4jAK3MAW Villa Insam 0.26 km (14 hotels in the area)
+15:52:11 id Cavallino Bianco Family Spa Grand H: not found GDz4z7gl Cosmea 0.23 km (10 hotels in the area)
+15:52:11 id UNIVERSAL HOTEL & HOMES: not found klPdg65l Hotel Arena 0.12 km (17 hotels in the area)
+15:52:17 id Parkhotel Holzner: not found j1Dp7z1l Vidora Apartments 1.03 km (21 hotels in the area)
+15:52:17 id Villa Enrica Feel good Hotel: not found bjRwD7LG Residence Centro Vela 0.07 km (46 hotels in the area)
+15:52:17 id Hotel Hohenwart: not found 7lo2k1MW Hotel Tannerhof 0.32 km (15 hotels in the area)
+15:52:17 id Hotel Sonnbichl: not found lg3gNgDl Suite Seven Stadthotel 0.74 km (22 hotels in the area)
+15:52:22 id Panoramahotel Am Sonnenhang: not found rW5QoEYW Residence Winklgut 1.72 km (22 hotels in the area)
+15:52:22 id Casa Museo Palazzo Valenti Gonzaga: not found Gr62JenG Le Residenze Di Mantova 0.08 km (51 hotels in the area)
+15:52:22 id Hotel Helvetia Thermal SPA: ok EW24N7jo Hotel Helvetia Thermal Spa 4s 0.03 km (11 hotels in the area)
+15:53:02 43 searches, 12 hotel-nights priced
+15:53:34 63 searches, 31 hotel-nights priced
+15:54:11 83 searches, 48 hotel-nights priced
+15:54:46 103 searches, 60 hotel-nights priced
+15:55:18 123 searches, 72 hotel-nights priced
+15:56:04 143 searches, 85 hotel-nights priced
+15:56:17 super.com: {'ids_due': 27, 'ids_found': 6, 'ids_missed': 21, 'calls': 147, 'priced': 90, 'available': 90, 'errors': 0, 'stored_nights': 2576, 'ids_coverage': '548/1500'}
