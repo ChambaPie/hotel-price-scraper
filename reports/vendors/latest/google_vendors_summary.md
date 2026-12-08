@@ -1,32 +1,32 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 132 of 201 due (10 with a list of sellers); coverage 521/1500; official site listed for 273, website address known for 745.
+Checked 69 of 69 due (4 with a list of sellers); coverage 525/1500; official site listed for 274, website address known for 746.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 400 |
-| Expedia | 308 |
-| Priceline | 308 |
-| Hotels.com | 299 |
-| Super.com | 285 |
-| Official site | 273 |
-| Travelocity.com | 263 |
-| Orbitz.com | 234 |
-| CheapTickets.com | 233 |
+| Booking.com | 404 |
+| Priceline | 311 |
+| Expedia | 309 |
+| Hotels.com | 301 |
+| Super.com | 286 |
+| Official site | 274 |
+| Travelocity.com | 264 |
+| Orbitz.com | 235 |
+| CheapTickets.com | 234 |
 | Agoda | 225 |
 | Trip.com | 222 |
-| Hotel Booking Zone | 213 |
-| Bluepillow.com | 206 |
-| Etrip.net | 206 |
-| eDreams | 205 |
-| Vio.com | 188 |
+| Hotel Booking Zone | 214 |
+| Bluepillow.com | 208 |
+| Etrip.net | 208 |
+| eDreams | 206 |
+| Vio.com | 190 |
 | Tripadvisor.com | 170 |
-| goseek.com | 164 |
-| dealbase.com | 153 |
+| goseek.com | 166 |
+| dealbase.com | 155 |
+| Reserving | 137 |
 | Qantas Hotels | 137 |
-| Reserving | 136 |
 | trivago DEALS | 123 |
-| TravelUp | 103 |
+| TravelUp | 104 |
 | Evendo | 102 |
 | Traveluro | 93 |
 | Kiwi.com | 89 |
@@ -50,9 +50,9 @@ Checked 132 of 201 due (10 with a list of sellers); coverage 521/1500; official 
 | Bookhotel.direct | 26 |
 | Prestigia.com | 26 |
 | Michelin Guide Hotels | 22 |
+| Tripening Hotels | 18 |
 | BusinessHotels.com | 17 |
-| Tripening Hotels | 16 |
-| HolidayCheck.de | 14 |
+| HolidayCheck.de | 15 |
 | Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
 | mrandmrssmith.com | 14 |
@@ -83,7 +83,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 59 |
-| Visit site=bluepillow.com | 36 |
+| Visit site=bluepillow.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=h-en.reserving.com | 36 |
 | Visit site=cheaptickets.com | 28 |
@@ -91,14 +91,14 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=clicktrip.com | 17 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 14 |
+| Visit site=deals.etrip.net | 13 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
 | Visit site=deals.dealbase.com | 12 |
-| Visit site=deals.etrip.net | 12 |
 | Visit site=priceline.com | 9 |
+| Visit site=deals.tripening.com | 8 |
 | Visit site=zenhotels.com | 7 |
-| Visit site=deals.tripening.com | 7 |
 | Visit site=catchit.com | 6 |
 | Visit site=deals.goseek.com | 6 |
 | Visit site=bed-and-breakfast.it | 5 |
@@ -106,6 +106,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
 |  Condé Nast TravelerVisit site=cntraveler.com | 4 |
+|  Fodor's TravelVisit site=fodors.com | 4 |
 | Featured in The 20 best boutique hotels in Lake Geneva / Vaud – BoutiqueHotel.meVisit site=boutiquehotel.me | 4 |
 | Visit site=upps.at | 3 |
 | Visit site=qantas.com | 3 |
@@ -113,7 +114,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The Best Spa Hotels in MilanVisit site=theculturetrip.com | 3 |
 | Featured in Hotels on the Grand Canal, VeniceVisit site=italyheaven.co.uk | 3 |
 | Featured in Best Hotels in Venice with Grand Canal ViewsVisit site=themostperfectview.com | 3 |
-|  Fodor's TravelVisit site=fodors.com | 3 |
 | Featured in What Are the Best Hotels to Book on Lake Garda, Italy?Visit site=theculturetrip.com | 3 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 3 |
 |  Prague Tourist InformationVisit site=praguetouristinformation.com | 3 |
@@ -124,6 +124,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The 20 best boutique hotels in Strasbourg – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
 | Super.com€125 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€114€114€125=super.com | 2 |
 | Visit site=businesshotels.com | 2 |
+| HolidayCheck.deTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.de | 2 |
 | Featured in BEST GUIDE: Where to Stay on Amalfi Coast (with a map!)Visit site=misstourist.com | 2 |
 | Featured in The 20 best boutique hotels in Italy – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total wi=book.krossbooking.com | 2 |
@@ -151,6 +152,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | The following are included with your stay if you book with Tablet Hotels: €90 hotel credit to spend on sit=tablethotels.com | 2 |
 | Visit site=holidaycheck.at | 2 |
 | Featured in The Best Spa Hotels to Book in PragueVisit site=theculturetrip.com | 2 |
+| Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total=api.mews.com | 2 |
 | Featured in The 6 Best Hotels in Prague for Incredible ViewsVisit site=fodors.com | 2 |
 | Featured in Top 20 Hotel Bars in Budapest - Ingrid Holm's Guide 2022Visit site=hotelbars.guide | 2 |
 | Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
@@ -160,5 +162,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | for Agriturismo Ca' Giulietta=cagiulietta.it | 1 |
 | Official site€126 with taxes + feesNightly base priceNightly price with taxes + feesStay tot=webhooks.amenitiz.io | 1 |
 | Booking.comFree cancellation until 25 Dec, · €159 with taxes + feesNightly base priceNightly price with taxes + feesStay=booking.com | 1 |
-| for Resort Das Achental=das-achental.com | 1 |
-| Official siteFree cancellation until 31 Jan, · Total per nightNightly price with taxes + feesNight=secure-hotel-tracker.com | 1 |
