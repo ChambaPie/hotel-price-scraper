@@ -1,1 +1,26 @@
-12:27:48 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '660/1500'}
+16:19:35 id Wellnessresidenz Alpenrose: ok 179874 Wellnessresidenz Alpenrose 0.02 km
+16:19:37 id Hotel Rita: not found    km
+16:19:39 id Bergergut: not found    km
+16:19:42 id Hotel Guglwald: not found    km
+16:19:44 id Hotel Clementin: not found    km
+16:19:46 id NH Collection Heidelberg: ok 50605 NH Collection Heidelberg  km
+16:19:49 id Villa Ivy: not found    km
+16:19:52 id B&B Borgo Antico Sappada: not found    km
+16:19:54 id B&B Le Coccole: not found    km
+16:19:56 id La Scuola Guesthouse: not found    km
+16:19:59 id Garda Life: not found    km
+16:20:01 id Locanda al Colle: not found    km
+16:20:03 id Podere Del Priorato: ok 358023 Podere del Priorato  km
+16:20:05 id Suites Trastevere: ok 13827388 B&B Suites Trastevere  km
+16:20:08 id Pozzamanigoni: not found    km
+16:20:10 id Granvara Relais & Spa Hotel: not found    km
+16:20:12 id Cavallino Bianco Family Spa Grand H: not found    km
+16:20:15 id UNIVERSAL HOTEL & HOMES: not found    km
+16:20:18 id Parkhotel Holzner: not found    km
+16:20:21 id Villa Enrica Feel good Hotel: not found    km
+16:20:23 id Hotel Hohenwart: ok 229388 Hotel Hohenwart  km
+16:20:25 id Hotel Sonnbichl: not found    km
+16:20:27 id Panoramahotel Am Sonnenhang: ok 11137272 Panoramahotel Am Sonnenhang  km
+16:20:29 id Casa Museo Palazzo Valenti Gonzaga: not found    km
+16:20:31 id Hotel Helvetia Thermal SPA: not found    km
+16:20:32 agoda: {'ids_due': 25, 'ids_found': 6, 'ids_missed': 19, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 70, 'ids_coverage': '662/1500'}
