@@ -1,58 +1,22 @@
-15:51:24 id Wellnessresidenz Alpenrose: not found    km
-15:51:25 id Hotel Rita: not found 10238758 Santa Rita Suite 341.19 km
-15:51:26 id Bergergut: not found 9053425 Logis Hotel Bergeret Sport 1355.47 km
-15:51:27 id Hotel Guglwald: not found    km
-15:51:27 id Hotel Clementin: ok 768653 Clementin 0.22 km
-15:51:28 id NH Collection Heidelberg: ok 33837 NH Collection Heidelberg 0.37 km
-15:51:29 id Villa Ivy: not found 11387340 Ivy Villa 8830.49 km
-15:51:29 id B&B Borgo Antico Sappada: not found    km
-15:51:31 id B&B Le Coccole: not found 13735938 B&B Le Coccinelle 694.24 km
-15:51:32 position 11401912: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:32 position 9045524: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:32 id La Scuola Guesthouse: not found 31279372 Winmar Guesthouse 1687.23 km
-15:51:33 id Garda Life: ok 12326646 Garda Life 1.22 km
-15:51:34 position 9324560: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:34 position 10638242: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:35 id Buonenotti B&B: not found 96247 Buonanotte Rooms 86.07 km
-15:51:36 position 12273210: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:36 id Casale Fusco: not found 10433552 Agriturismo Casale Fusco 6.4 km
-15:51:37 position 10494477: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:37 id Locanda al Colle: not found 52542 Albergo Diffuso Belvedere 169.11 km
-15:51:38 id Podere Del Priorato: not found 9098485 Podere del Priorato 7.34 km
-15:51:39 id Suites Trastevere: ok 23037260 Tiber Bay Suites Trastevere 1.11 km
-15:51:40 id Pozzamanigoni: not found    km
-15:51:40 id Granvara Relais & Spa Hotel: not found    km
-15:51:41 id Cavallino Bianco Family Spa Grand H: not found    km
-15:51:42 id UNIVERSAL HOTEL & HOMES: not found    km
-15:51:43 id Parkhotel Holzner: not found 9094008 Parkhotel Holzerhof 37.11 km
-15:51:43 id Villa Enrica Feel good Hotel: not found    km
-15:51:44 id Hotel Hohenwart: ok 84447 Hotel Hohenwart 0.2 km
-15:51:44 id Hotel Sonnbichl: not found 11287837 Hotel Sonnbichl 4.57 km
-15:51:45 id Panoramahotel Am Sonnenhang: not found 9068471 Panoramahotel Am Sonnenhang 3.09 km
-15:51:46 position 152313: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-15:51:46 id Casa Museo Palazzo Valenti Gonzaga: not found    km
-15:51:47 id Hotel Helvetia Thermal SPA: ok 47882 Hotel Helvetia Thermal Spa 0.05 km
-15:52:18 20 searches, 54 hotel-nights priced
-15:52:47 40 searches, 126 hotel-nights priced
-15:53:16 60 searches, 178 hotel-nights priced
-15:53:46 80 searches, 241 hotel-nights priced
-15:54:18 100 searches, 292 hotel-nights priced
-15:54:52 120 searches, 493 hotel-nights priced
-15:55:26 140 searches, 690 hotel-nights priced
-15:56:01 160 searches, 801 hotel-nights priced
-15:56:34 180 searches, 846 hotel-nights priced
-15:57:08 200 searches, 940 hotel-nights priced
-15:57:39 220 searches, 974 hotel-nights priced
-15:58:15 240 searches, 1093 hotel-nights priced
-15:58:44 260 searches, 1139 hotel-nights priced
-15:59:19 280 searches, 1216 hotel-nights priced
-15:59:54 300 searches, 1396 hotel-nights priced
-16:00:29 320 searches, 1491 hotel-nights priced
-16:01:18 340 searches, 1715 hotel-nights priced
-16:01:57 360 searches, 1842 hotel-nights priced
-16:02:30 380 searches, 1936 hotel-nights priced
-16:03:04 400 searches, 2010 hotel-nights priced
-16:03:41 420 searches, 2115 hotel-nights priced
-16:04:14 440 searches, 2189 hotel-nights priced
-16:04:20 443 searches, 2192 hotel-nights priced
-16:04:23 edreams: {'ids_due': 27, 'ids_found': 6, 'ids_missed': 21, 'calls': 443, 'priced': 2192, 'available': 2192, 'errors': 0, 'stored_nights': 37220, 'ids_coverage': '591/1500'}
+19:42:58 20 searches, 370 hotel-nights priced
+19:43:32 40 searches, 873 hotel-nights priced
+19:44:07 60 searches, 1392 hotel-nights priced
+19:44:43 80 searches, 1891 hotel-nights priced
+19:45:15 100 searches, 2122 hotel-nights priced
+19:45:45 120 searches, 2535 hotel-nights priced
+19:46:16 140 searches, 2930 hotel-nights priced
+19:46:46 160 searches, 3334 hotel-nights priced
+19:47:15 180 searches, 3429 hotel-nights priced
+19:47:46 200 searches, 3471 hotel-nights priced
+19:48:16 220 searches, 3511 hotel-nights priced
+19:48:48 240 searches, 3594 hotel-nights priced
+19:49:27 260 searches, 3681 hotel-nights priced
+19:50:02 280 searches, 3844 hotel-nights priced
+19:50:34 300 searches, 3878 hotel-nights priced
+19:51:04 320 searches, 3915 hotel-nights priced
+19:51:34 340 searches, 3955 hotel-nights priced
+19:52:06 360 searches, 4009 hotel-nights priced
+19:52:43 380 searches, 4095 hotel-nights priced
+19:53:18 400 searches, 4182 hotel-nights priced
+19:53:49 420 searches, 4231 hotel-nights priced
+19:54:19 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 433, 'priced': 4271, 'available': 4271, 'errors': 0, 'stored_nights': 37404, 'ids_coverage': '590/1500'}
