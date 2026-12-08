@@ -1,13 +1,7 @@
-16:08:00 Kulm Hotel St. Moritz 2027-05-28: not in the answer ([])
-16:08:23 Kulm Hotel St. Moritz 2027-11-26: not in the answer ([])
-16:08:45 Giardino Mountain 2027-05-19: not in the answer ([])
-16:18:16 25Hours Hotel Zurich Langstras 2027-01-16: Page.goto: Timeout 60000ms exceeded.
+04:18:46 Mala Garden Design Hotel 2027-05-21: not in the answer ([])
+04:19:09 Mala Garden Design Hotel 2027-11-19: not in the answer ([])
+04:19:40 Danubia Gate Hotel 2027-09-14: not in the answer ([])
+04:29:15 Villa Cardak 2027-01-13: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
-16:19:53 Das-Schmidt Privathotel 2027-08-16: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=371
-16:30:33 Hotel Mioni Pezzato 2027-08-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=362
-16:38:07 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 151, 'priced': 91, 'available': 57, 'errors': 3, 'missing': 60, 'stored_nights': 1310, 'ids_coverage': '1269/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=549
+04:48:43 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 139, 'priced': 68, 'available': 35, 'errors': 1, 'missing': 71, 'stored_nights': 1283, 'ids_coverage': '1269/1500'}
