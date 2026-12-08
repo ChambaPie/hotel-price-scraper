@@ -8,77 +8,77 @@
    "error": "page cap"
   },
   "g187275": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
-   "in_radius": 2378,
+   "in_radius": 2368,
    "complete": true,
    "error": ""
   },
   "g187768": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
-   "in_radius": 2682,
+   "in_radius": 2662,
    "complete": true,
    "error": ""
   },
   "g188045": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
    "in_radius": 2971,
    "complete": false,
    "error": "page cap"
   },
   "g190410": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
    "in_radius": 2994,
    "complete": true,
    "error": ""
   },
   "g274684": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
    "in_radius": 2994,
    "complete": true,
    "error": ""
   },
   "g274862": {
-   "listed": "2026-11-08T19:29:46+00:00",
-   "items": 2367,
-   "in_radius": 2347,
+   "listed": "2026-12-08T14:53:46+00:00",
+   "items": 2366,
+   "in_radius": 2346,
    "complete": true,
    "error": ""
   },
   "g274881": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
    "in_radius": 2991,
    "complete": true,
    "error": ""
   },
   "g274922": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 2580,
    "in_radius": 2545,
    "complete": true,
    "error": ""
   },
   "g294449": {
-   "listed": "2026-11-08T19:29:46+00:00",
-   "items": 2548,
-   "in_radius": 2493,
+   "listed": "2026-12-08T14:53:46+00:00",
+   "items": 2550,
+   "in_radius": 2499,
    "complete": true,
    "error": ""
   },
   "g294453": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 3000,
-   "in_radius": 2980,
+   "in_radius": 2981,
    "complete": false,
    "error": "page cap"
   },
   "g294471": {
-   "listed": "2026-11-08T19:29:46+00:00",
+   "listed": "2026-12-08T14:53:46+00:00",
    "items": 2700,
    "in_radius": 2662,
    "complete": true,
@@ -94,6 +94,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g10045955": {
+   "from": "g294453",
+   "distance_km": 226.3,
+   "items": 4,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1005948": {
    "from": "g187070",
@@ -133,7 +142,7 @@
   },
   "g1006499": {
    "from": "g188045",
-   "distance_km": 592.8,
+   "distance_km": 591.3,
    "items": 2,
    "kept": 2,
    "complete": true,
@@ -175,6 +184,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g1007735": {
+   "from": "g187768",
+   "distance_km": 640.0
   },
   "g1007934": {
    "from": "g190410",
@@ -241,7 +254,7 @@
   },
   "g1009465": {
    "from": "g274922",
-   "distance_km": 487.3,
+   "distance_km": 463.7,
    "items": 457,
    "kept": 208,
    "complete": true,
@@ -590,6 +603,15 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g1022302": {
+   "from": "g190410",
+   "distance_km": 254.7,
+   "items": 14,
+   "kept": 7,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1022626": {
    "from": "g190410",
    "distance_km": 399.5,
@@ -625,6 +647,24 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g1023802": {
+   "from": "g294453",
+   "distance_km": 363.6,
+   "items": 15,
+   "kept": 9,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g1023803": {
+   "from": "g294453",
+   "distance_km": 306.5,
+   "items": 17,
+   "kept": 9,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1023805": {
    "from": "g294453",
@@ -934,7 +974,7 @@
   },
   "g1028537": {
    "from": "g294449",
-   "distance_km": 481.6,
+   "distance_km": 473.1,
    "items": 40,
    "kept": 21,
    "complete": true,
@@ -1067,6 +1107,10 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g1034767": {
+   "from": "g294453",
+   "distance_km": 439.0
+  },
   "g1034769": {
    "from": "g294453",
    "distance_km": 214.8,
@@ -1112,6 +1156,15 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g10414081": {
+   "from": "g274862",
+   "distance_km": 117.1,
+   "items": 6,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g10432293": {
    "from": "g190410",
    "distance_km": 176.8,
@@ -1147,6 +1200,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
+  },
+  "g1047603": {
+   "from": "g187275",
+   "distance_km": 413.9
   },
   "g1047612": {
    "from": "g187275",
@@ -1265,6 +1322,10 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g1050461": {
+   "from": "g187768",
+   "distance_km": 687.2
+  },
   "g1050569": {
    "from": "g187768",
    "distance_km": 550.3,
@@ -1273,6 +1334,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g1051510": {
+   "from": "g294453",
+   "distance_km": 309.3,
+   "items": 57,
+   "kept": 8,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1051514": {
    "from": "g294453",
@@ -1895,6 +1965,10 @@
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
   },
+  "g1055367": {
+   "from": "g187768",
+   "distance_km": 483.6
+  },
   "g1055390": {
    "from": "g294453",
    "distance_km": 319.9,
@@ -1966,6 +2040,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
+  },
+  "g1055475": {
+   "from": "g190410",
+   "distance_km": 113.1,
+   "items": 39,
+   "kept": 15,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1055478": {
    "from": "g190410",
@@ -2104,7 +2187,7 @@
   },
   "g1056049": {
    "from": "g190410",
-   "distance_km": 228.8,
+   "distance_km": 228.7,
    "items": 19,
    "kept": 14,
    "complete": true,
@@ -2185,7 +2268,7 @@
   },
   "g1056633": {
    "from": "g274881",
-   "distance_km": 366.2,
+   "distance_km": 366.1,
    "items": 21,
    "kept": 6,
    "complete": true,
@@ -2561,6 +2644,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g1062516": {
+   "from": "g188045",
+   "distance_km": 409.1,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1062574": {
    "from": "g187768",
    "distance_km": 285.3,
@@ -2903,6 +2995,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g1068948": {
+   "from": "g188045",
+   "distance_km": 458.1
+  },
   "g1068949": {
    "from": "g188045",
    "distance_km": 433.5,
@@ -2974,6 +3070,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g1068980": {
+   "from": "g188045",
+   "distance_km": 508.7
   },
   "g1068985": {
    "from": "g188045",
@@ -3346,7 +3446,7 @@
   },
   "g1077169": {
    "from": "g294453",
-   "distance_km": 94.5,
+   "distance_km": 94.3,
    "items": 121,
    "kept": 21,
    "complete": true,
@@ -3499,7 +3599,7 @@
   },
   "g1077236": {
    "from": "g274922",
-   "distance_km": 389.5,
+   "distance_km": 389.3,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -4471,7 +4571,7 @@
   },
   "g10838921": {
    "from": "g274922",
-   "distance_km": 571.0,
+   "distance_km": 570.9,
    "items": 5,
    "kept": 2,
    "complete": true,
@@ -4750,7 +4850,7 @@
   },
   "g1087363": {
    "from": "g188045",
-   "distance_km": 467.1,
+   "distance_km": 466.9,
    "items": 13,
    "kept": 6,
    "complete": true,
@@ -5011,7 +5111,7 @@
   },
   "g1096102": {
    "from": "g188045",
-   "distance_km": 339.1,
+   "distance_km": 339.0,
    "items": 15,
    "kept": 9,
    "complete": true,
@@ -5180,6 +5280,15 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g1096151": {
+   "from": "g188045",
+   "distance_km": 395.8,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1096152": {
    "from": "g188045",
    "distance_km": 376.8,
@@ -5236,7 +5345,7 @@
   },
   "g1096198": {
    "from": "g294453",
-   "distance_km": 308.9,
+   "distance_km": 308.4,
    "items": 74,
    "kept": 12,
    "complete": true,
@@ -5488,7 +5597,7 @@
   },
   "g1102816": {
    "from": "g274881",
-   "distance_km": 471.3,
+   "distance_km": 469.7,
    "items": 25,
    "kept": 16,
    "complete": true,
@@ -5557,6 +5666,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
+  },
+  "g1110529": {
+   "from": "g190410",
+   "distance_km": 327.2,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1113403": {
    "from": "g188045",
@@ -6080,6 +6198,10 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g1131860": {
+   "from": "g274881",
+   "distance_km": 456.3
+  },
   "g1131861": {
    "from": "g274881",
    "distance_km": 679.9,
@@ -6118,7 +6240,7 @@
   },
   "g1131876": {
    "from": "g274881",
-   "distance_km": 314.8,
+   "distance_km": 311.7,
    "items": 26,
    "kept": 10,
    "complete": true,
@@ -6136,7 +6258,7 @@
   },
   "g1131946": {
    "from": "g294449",
-   "distance_km": 384.7,
+   "distance_km": 384.6,
    "items": 97,
    "kept": 42,
    "complete": true,
@@ -6169,6 +6291,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g1133405": {
+   "from": "g188045",
+   "distance_km": 543.9
   },
   "g1133410": {
    "from": "g188045",
@@ -6451,7 +6577,7 @@
   },
   "g1140520": {
    "from": "g188045",
-   "distance_km": 512.2,
+   "distance_km": 512.0,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -6505,7 +6631,7 @@
   },
   "g1142667": {
    "from": "g187768",
-   "distance_km": 199.4,
+   "distance_km": 199.3,
    "items": 77,
    "kept": 70,
    "complete": true,
@@ -6656,6 +6782,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g1157701": {
+   "from": "g294453",
+   "distance_km": 69.4,
+   "items": 9,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1157721": {
    "from": "g188045",
    "distance_km": 505.3,
@@ -6745,6 +6880,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
+  },
+  "g1160999": {
+   "from": "g188045",
+   "distance_km": 402.7,
+   "items": 4,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1161001": {
    "from": "g187070",
@@ -7475,6 +7619,15 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g1175151": {
+   "from": "g294453",
+   "distance_km": 204.2,
+   "items": 3,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1175152": {
    "from": "g294453",
    "distance_km": 357.9,
@@ -8177,6 +8330,10 @@
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
   },
+  "g1183926": {
+   "from": "g187275",
+   "distance_km": 694.5
+  },
   "g1183930": {
    "from": "g187275",
    "distance_km": 698.3,
@@ -8386,7 +8543,7 @@
   },
   "g1184766": {
    "from": "g187275",
-   "distance_km": 422.7,
+   "distance_km": 422.0,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -8870,6 +9027,10 @@
    "error": "",
    "listed": "2026-11-23T16:25:13+00:00"
   },
+  "g11872814": {
+   "from": "g274881",
+   "distance_km": 414.5
+  },
   "g11872819": {
    "from": "g274881",
    "distance_km": 365.6,
@@ -8905,6 +9066,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g11888293": {
+   "from": "g274881",
+   "distance_km": 297.8,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g11888308": {
    "from": "g274881",
@@ -9076,6 +9246,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
+  },
+  "g11893398": {
+   "from": "g274881",
+   "distance_km": 650.8
   },
   "g11893457": {
    "from": "g274881",
@@ -9340,7 +9514,7 @@
   },
   "g1190139": {
    "from": "g188045",
-   "distance_km": 593.2,
+   "distance_km": 592.9,
    "items": 4,
    "kept": 4,
    "complete": true,
@@ -9554,9 +9728,18 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g1190773": {
+   "from": "g294453",
+   "distance_km": 91.0,
+   "items": 29,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1190777": {
    "from": "g294453",
-   "distance_km": 92.2,
+   "distance_km": 89.8,
    "items": 94,
    "kept": 10,
    "complete": true,
@@ -9778,6 +9961,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g1190853": {
+   "from": "g294453",
+   "distance_km": 79.7,
+   "items": 8,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g11925882": {
    "from": "g188045",
@@ -10195,7 +10387,7 @@
   },
   "g1195111": {
    "from": "g190410",
-   "distance_km": 248.0,
+   "distance_km": 247.9,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -10382,6 +10574,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g1195561": {
+   "from": "g190410",
+   "distance_km": 328.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1195631": {
    "from": "g190410",
    "distance_km": 229.4,
@@ -10516,6 +10717,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g1196654": {
+   "from": "g190410",
+   "distance_km": 141.9,
+   "items": 10,
+   "kept": 6,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1196667": {
    "from": "g190410",
@@ -10769,6 +10979,10 @@
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
   },
+  "g11997661": {
+   "from": "g294471",
+   "distance_km": 508.6
+  },
   "g11997698": {
    "from": "g294471",
    "distance_km": 728.5,
@@ -10823,6 +11037,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g12006916": {
+   "from": "g274862",
+   "distance_km": 52.2,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1201166": {
    "from": "g187768",
    "distance_km": 459.7,
@@ -10861,7 +11084,7 @@
   },
   "g1202592": {
    "from": "g294449",
-   "distance_km": 398.4,
+   "distance_km": 385.7,
    "items": 19,
    "kept": 13,
    "complete": true,
@@ -10994,6 +11217,15 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g1203125": {
+   "from": "g294453",
+   "distance_km": 229.5,
+   "items": 7,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1203129": {
    "from": "g294453",
    "distance_km": 213.9,
@@ -11039,6 +11271,15 @@
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
   },
+  "g1203165": {
+   "from": "g294453",
+   "distance_km": 266.8,
+   "items": 7,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1203167": {
    "from": "g294453",
    "distance_km": 317.3,
@@ -11059,7 +11300,7 @@
   },
   "g1204396": {
    "from": "g187768",
-   "distance_km": 671.8,
+   "distance_km": 662.3,
    "items": 143,
    "kept": 92,
    "complete": true,
@@ -11119,6 +11360,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T13:38:34+00:00"
+  },
+  "g1207724": {
+   "from": "g294453",
+   "distance_km": 284.3,
+   "items": 6,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1207773": {
    "from": "g274684",
@@ -11795,6 +12045,15 @@
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
   },
+  "g12352557": {
+   "from": "g294449",
+   "distance_km": 186.3,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g12352620": {
    "from": "g294449",
    "distance_km": 400.2,
@@ -11815,7 +12074,7 @@
   },
   "g12352779": {
    "from": "g294449",
-   "distance_km": 376.2,
+   "distance_km": 374.6,
    "items": 3,
    "kept": 1,
    "complete": true,
@@ -12335,6 +12594,10 @@
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
   },
+  "g12370488": {
+   "from": "g274922",
+   "distance_km": 490.1
+  },
   "g1237054": {
    "from": "g274684",
    "distance_km": 581.4,
@@ -12451,6 +12714,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
+  },
+  "g12371640": {
+   "from": "g274922",
+   "distance_km": 584.2
   },
   "g12371684": {
    "from": "g274922",
@@ -12641,6 +12908,10 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g12501332": {
+   "from": "g274922",
+   "distance_km": 413.4
+  },
   "g12501534": {
    "from": "g274862",
    "distance_km": 16.0,
@@ -12685,6 +12956,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g12520818": {
+   "from": "g188045",
+   "distance_km": 541.8
   },
   "g12524846": {
    "from": "g188045",
@@ -12811,6 +13086,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g12616746": {
+   "from": "g294471",
+   "distance_km": 460.5
   },
   "g12616770": {
    "from": "g274684",
@@ -12976,7 +13255,7 @@
   },
   "g12815741": {
    "from": "g274922",
-   "distance_km": 375.1,
+   "distance_km": 374.9,
    "items": 9,
    "kept": 2,
    "complete": true,
@@ -13090,6 +13369,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
+  },
+  "g12873075": {
+   "from": "g294449",
+   "distance_km": 417.3
   },
   "g12875259": {
    "from": "g294471",
@@ -13234,6 +13517,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g12946526": {
+   "from": "g294449",
+   "distance_km": 211.6,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g12946551": {
    "from": "g294449",
@@ -13399,7 +13691,7 @@
   },
   "g12956183": {
    "from": "g294471",
-   "distance_km": 470.3,
+   "distance_km": 469.9,
    "items": 3,
    "kept": 3,
    "complete": true,
@@ -13414,6 +13706,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g12956225": {
+   "from": "g294471",
+   "distance_km": 479.7
   },
   "g12956239": {
    "from": "g294471",
@@ -13522,6 +13818,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g12988258": {
+   "from": "g294449",
+   "distance_km": 468.3
   },
   "g12989105": {
    "from": "g274881",
@@ -13756,6 +14056,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g13196587": {
+   "from": "g274862",
+   "distance_km": 60.0,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g13205692": {
    "from": "g274881",
@@ -14047,7 +14356,7 @@
   },
   "g1371594": {
    "from": "g294449",
-   "distance_km": 246.2,
+   "distance_km": 245.1,
    "items": 11,
    "kept": 7,
    "complete": true,
@@ -14272,7 +14581,7 @@
   },
   "g13919021": {
    "from": "g294449",
-   "distance_km": 381.1,
+   "distance_km": 378.3,
    "items": 8,
    "kept": 6,
    "complete": true,
@@ -14540,6 +14849,10 @@
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
   },
+  "g14145241": {
+   "from": "g274922",
+   "distance_km": 503.0
+  },
   "g14147201": {
    "from": "g274922",
    "distance_km": 584.0,
@@ -14585,6 +14898,15 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g1417347": {
+   "from": "g188045",
+   "distance_km": 401.1,
+   "items": 3,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1419849": {
    "from": "g187768",
    "distance_km": 198.6,
@@ -14593,6 +14915,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g1419865": {
+   "from": "g187768",
+   "distance_km": 246.8,
+   "items": 20,
+   "kept": 10,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1419906": {
    "from": "g187768",
@@ -14692,6 +15023,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g1424553": {
+   "from": "g187275",
+   "distance_km": 454.1
   },
   "g1424566": {
    "from": "g187275",
@@ -14812,7 +15147,7 @@
   },
   "g1439517": {
    "from": "g274862",
-   "distance_km": 53.0,
+   "distance_km": 48.6,
    "items": 7,
    "kept": 6,
    "complete": true,
@@ -14846,6 +15181,15 @@
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
   },
+  "g1440400": {
+   "from": "g187768",
+   "distance_km": 132.7,
+   "items": 52,
+   "kept": 36,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1443295": {
    "from": "g294471",
    "distance_km": 517.3,
@@ -14854,6 +15198,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g1443296": {
+   "from": "g190410",
+   "distance_km": 224.4,
+   "items": 9,
+   "kept": 7,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1447464": {
    "from": "g294449",
@@ -15116,6 +15469,10 @@
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
   },
+  "g1478211": {
+   "from": "g188045",
+   "distance_km": 533.9
+  },
   "g14800107": {
    "from": "g294471",
    "distance_km": 511.4,
@@ -15253,7 +15610,7 @@
   },
   "g14968623": {
    "from": "g294449",
-   "distance_km": 370.9,
+   "distance_km": 368.1,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -15541,7 +15898,7 @@
   },
   "g15035917": {
    "from": "g294471",
-   "distance_km": 731.0,
+   "distance_km": 729.6,
    "items": 2,
    "kept": 2,
    "complete": true,
@@ -15682,6 +16039,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T16:25:13+00:00"
+  },
+  "g1520127": {
+   "from": "g188045",
+   "distance_km": 384.9,
+   "items": 10,
+   "kept": 9,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1520235": {
    "from": "g187768",
@@ -16565,6 +16931,24 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g15585035": {
+   "from": "g274862",
+   "distance_km": 57.3,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g15592027": {
+   "from": "g294449",
+   "distance_km": 304.0,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g15592120": {
    "from": "g294471",
    "distance_km": 481.9,
@@ -16582,6 +16966,24 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g15602757": {
+   "from": "g294449",
+   "distance_km": 188.2,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g15602781": {
+   "from": "g294449",
+   "distance_km": 398.6,
+   "items": 4,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g15608884": {
    "from": "g294453",
@@ -16609,6 +17011,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g15615218": {
+   "from": "g188045",
+   "distance_km": 557.2
   },
   "g15619043": {
    "from": "g274862",
@@ -16774,7 +17180,7 @@
   },
   "g1570023": {
    "from": "g190410",
-   "distance_km": 242.5,
+   "distance_km": 242.2,
    "items": 16,
    "kept": 13,
    "complete": true,
@@ -16798,6 +17204,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g15708855": {
+   "from": "g294453",
+   "distance_km": 302.0,
+   "items": 36,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g15708881": {
    "from": "g294453",
@@ -16997,6 +17412,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g1572394": {
+   "from": "g190410",
+   "distance_km": 251.4,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1572395": {
    "from": "g190410",
    "distance_km": 247.4,
@@ -17168,6 +17592,10 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g15779411": {
+   "from": "g294449",
+   "distance_km": 418.4
+  },
   "g15781087": {
    "from": "g294471",
    "distance_km": 712.2,
@@ -17276,6 +17704,15 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g1582471": {
+   "from": "g190410",
+   "distance_km": 229.4,
+   "items": 12,
+   "kept": 8,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1582541": {
    "from": "g187070",
    "distance_km": 564.5,
@@ -17356,6 +17793,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g15844747": {
+   "from": "g274922",
+   "distance_km": 438.3
   },
   "g1584564": {
    "from": "g274881",
@@ -17545,6 +17986,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
+  },
+  "g1586870": {
+   "from": "g187275",
+   "distance_km": 710.0
   },
   "g1586872": {
    "from": "g187275",
@@ -17771,6 +18216,15 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g15885668": {
+   "from": "g274862",
+   "distance_km": 74.0,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g15886145": {
    "from": "g188045",
    "distance_km": 533.8,
@@ -17842,6 +18296,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g1598511": {
+   "from": "g190410",
+   "distance_km": 339.0,
+   "items": 8,
+   "kept": 5,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1598535": {
    "from": "g274881",
@@ -18025,7 +18488,7 @@
   },
   "g1602210": {
    "from": "g274922",
-   "distance_km": 504.3,
+   "distance_km": 496.7,
    "items": 7,
    "kept": 4,
    "complete": true,
@@ -18061,7 +18524,7 @@
   },
   "g1602225": {
    "from": "g274922",
-   "distance_km": 421.9,
+   "distance_km": 420.4,
    "items": 6,
    "kept": 4,
    "complete": true,
@@ -18286,7 +18749,7 @@
   },
   "g1636020": {
    "from": "g188045",
-   "distance_km": 371.0,
+   "distance_km": 370.7,
    "items": 6,
    "kept": 5,
    "complete": true,
@@ -18356,6 +18819,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g1641647": {
+   "from": "g187275",
+   "distance_km": 464.7
+  },
   "g1643965": {
    "from": "g187768",
    "distance_km": 163.1,
@@ -18394,7 +18861,7 @@
   },
   "g1647550": {
    "from": "g294471",
-   "distance_km": 553.6,
+   "distance_km": 444.8,
    "items": 12,
    "kept": 9,
    "complete": true,
@@ -18653,6 +19120,24 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g16737088": {
+   "from": "g274862",
+   "distance_km": 98.2,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g16737171": {
+   "from": "g294449",
+   "distance_km": 404.3,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g16741987": {
    "from": "g294471",
    "distance_km": 530.9,
@@ -18734,6 +19219,15 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g16817387": {
+   "from": "g294449",
+   "distance_km": 195.2,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g16867841": {
    "from": "g294471",
    "distance_km": 529.2,
@@ -18742,6 +19236,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g16872255": {
+   "from": "g294449",
+   "distance_km": 431.1
   },
   "g16876028": {
    "from": "g190410",
@@ -18923,6 +19421,15 @@
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
   },
+  "g17379706": {
+   "from": "g274862",
+   "distance_km": 38.7,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1739172": {
    "from": "g188045",
    "distance_km": 378.9,
@@ -19094,6 +19601,10 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g1747460": {
+   "from": "g274922",
+   "distance_km": 663.1
+  },
   "g1747711": {
    "from": "g187275",
    "distance_km": 694.5,
@@ -19114,7 +19625,7 @@
   },
   "g17492704": {
    "from": "g294449",
-   "distance_km": 167.1,
+   "distance_km": 166.1,
    "items": 1000,
    "kept": 529,
    "complete": false,
@@ -19274,6 +19785,15 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g1757553": {
+   "from": "g187768",
+   "distance_km": 340.0,
+   "items": 27,
+   "kept": 6,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1757555": {
    "from": "g188045",
    "distance_km": 375.3,
@@ -19312,7 +19832,7 @@
   },
   "g17588779": {
    "from": "g274862",
-   "distance_km": 120.6,
+   "distance_km": 119.8,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -19339,7 +19859,7 @@
   },
   "g1759886": {
    "from": "g294471",
-   "distance_km": 597.3,
+   "distance_km": 583.4,
    "items": 72,
    "kept": 42,
    "complete": true,
@@ -19474,7 +19994,7 @@
   },
   "g17620707": {
    "from": "g294471",
-   "distance_km": 529.3,
+   "distance_km": 528.7,
    "items": 8,
    "kept": 5,
    "complete": true,
@@ -19778,6 +20298,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g17820138": {
+   "from": "g294471",
+   "distance_km": 768.4
+  },
   "g1784075": {
    "from": "g274684",
    "distance_km": 456.6,
@@ -19813,6 +20337,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g1784995": {
+   "from": "g274922",
+   "distance_km": 455.9
   },
   "g1784999": {
    "from": "g274922",
@@ -19861,7 +20389,7 @@
   },
   "g1785716": {
    "from": "g274922",
-   "distance_km": 575.8,
+   "distance_km": 575.7,
    "items": 18,
    "kept": 8,
    "complete": true,
@@ -19978,7 +20506,7 @@
   },
   "g1808966": {
    "from": "g188045",
-   "distance_km": 509.3,
+   "distance_km": 505.4,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -21427,7 +21955,7 @@
   },
   "g187312": {
    "from": "g187275",
-   "distance_km": 394.7,
+   "distance_km": 392.4,
    "items": 139,
    "kept": 96,
    "complete": true,
@@ -21472,7 +22000,7 @@
   },
   "g187319": {
    "from": "g187275",
-   "distance_km": 494.0,
+   "distance_km": 493.9,
    "items": 105,
    "kept": 88,
    "complete": true,
@@ -21985,7 +22513,7 @@
   },
   "g187791": {
    "from": "g187768",
-   "distance_km": 426.8,
+   "distance_km": 426.7,
    "items": 1000,
    "kept": 939,
    "complete": false,
@@ -22210,7 +22738,7 @@
   },
   "g187834": {
    "from": "g187768",
-   "distance_km": 351.9,
+   "distance_km": 351.8,
    "items": 91,
    "kept": 44,
    "complete": true,
@@ -22399,7 +22927,7 @@
   },
   "g187870": {
    "from": "g187768",
-   "distance_km": 113.8,
+   "distance_km": 113.7,
    "items": 999,
    "kept": 701,
    "complete": false,
@@ -22534,7 +23062,7 @@
   },
   "g187902": {
    "from": "g187768",
-   "distance_km": 322.4,
+   "distance_km": 320.0,
    "items": 355,
    "kept": 227,
    "complete": true,
@@ -22588,7 +23116,7 @@
   },
   "g188052": {
    "from": "g188045",
-   "distance_km": 504.9,
+   "distance_km": 502.4,
    "items": 88,
    "kept": 59,
    "complete": true,
@@ -22885,7 +23413,7 @@
   },
   "g188103": {
    "from": "g188045",
-   "distance_km": 440.3,
+   "distance_km": 439.9,
    "items": 8,
    "kept": 6,
    "complete": true,
@@ -22894,7 +23422,7 @@
   },
   "g188105": {
    "from": "g188045",
-   "distance_km": 418.2,
+   "distance_km": 417.5,
    "items": 7,
    "kept": 5,
    "complete": true,
@@ -23027,9 +23555,18 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g1887526": {
+   "from": "g274862",
+   "distance_km": 123.3,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g1887828": {
    "from": "g274862",
-   "distance_km": 32.3,
+   "distance_km": 26.4,
    "items": 9,
    "kept": 4,
    "complete": true,
@@ -23143,6 +23680,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g1899135": {
+   "from": "g188045",
+   "distance_km": 568.4
   },
   "g1899197": {
    "from": "g294453",
@@ -23279,6 +23820,10 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g1902285": {
+   "from": "g188045",
+   "distance_km": 466.1
+  },
   "g1902294": {
    "from": "g190410",
    "distance_km": 244.5,
@@ -23290,7 +23835,7 @@
   },
   "g1902347": {
    "from": "g294453",
-   "distance_km": 58.9,
+   "distance_km": 58.4,
    "items": 8,
    "kept": 4,
    "complete": true,
@@ -23567,6 +24112,15 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g19055923": {
+   "from": "g274862",
+   "distance_km": 180.5,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g19063812": {
    "from": "g294449",
    "distance_km": 495.9,
@@ -23764,6 +24318,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g19100299": {
+   "from": "g274881",
+   "distance_km": 383.6,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1910062": {
    "from": "g274862",
@@ -23990,6 +24553,10 @@
    "error": "",
    "listed": "2026-11-23T13:38:34+00:00"
   },
+  "g1916938": {
+   "from": "g188045",
+   "distance_km": 483.1
+  },
   "g1917529": {
    "from": "g274684",
    "distance_km": 528.0,
@@ -24016,6 +24583,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
+  },
+  "g1918342": {
+   "from": "g188045",
+   "distance_km": 423.7
   },
   "g1918619": {
    "from": "g274684",
@@ -24379,7 +24950,7 @@
   },
   "g1929975": {
    "from": "g274881",
-   "distance_km": 263.4,
+   "distance_km": 262.2,
    "items": 10,
    "kept": 7,
    "complete": true,
@@ -24712,7 +25283,7 @@
   },
   "g1941243": {
    "from": "g294471",
-   "distance_km": 477.3,
+   "distance_km": 477.1,
    "items": 12,
    "kept": 8,
    "complete": true,
@@ -24736,6 +25307,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
+  },
+  "g1942903": {
+   "from": "g274922",
+   "distance_km": 565.5
   },
   "g1943239": {
    "from": "g294453",
@@ -24793,7 +25368,7 @@
   },
   "g1943776": {
    "from": "g294453",
-   "distance_km": 470.5,
+   "distance_km": 470.4,
    "items": 17,
    "kept": 2,
    "complete": true,
@@ -24901,7 +25476,7 @@
   },
   "g1946485": {
    "from": "g188045",
-   "distance_km": 538.8,
+   "distance_km": 538.1,
    "items": 5,
    "kept": 4,
    "complete": true,
@@ -24910,7 +25485,7 @@
   },
   "g194659": {
    "from": "g187768",
-   "distance_km": 158.9,
+   "distance_km": 158.7,
    "items": 94,
    "kept": 79,
    "complete": true,
@@ -25061,6 +25636,15 @@
    "error": "",
    "listed": "2026-11-23T13:38:34+00:00"
   },
+  "g194702": {
+   "from": "g187768",
+   "distance_km": 277.1,
+   "items": 126,
+   "kept": 95,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g194703": {
    "from": "g187768",
    "distance_km": 199.6,
@@ -25180,7 +25764,7 @@
   },
   "g194721": {
    "from": "g187768",
-   "distance_km": 312.2,
+   "distance_km": 312.1,
    "items": 138,
    "kept": 49,
    "complete": true,
@@ -25252,7 +25836,7 @@
   },
   "g194743": {
    "from": "g187768",
-   "distance_km": 426.3,
+   "distance_km": 426.1,
    "items": 136,
    "kept": 104,
    "complete": true,
@@ -25666,7 +26250,7 @@
   },
   "g194833": {
    "from": "g187768",
-   "distance_km": 315.4,
+   "distance_km": 313.8,
    "items": 213,
    "kept": 104,
    "complete": true,
@@ -25936,7 +26520,7 @@
   },
   "g194888": {
    "from": "g187768",
-   "distance_km": 328.6,
+   "distance_km": 328.4,
    "items": 121,
    "kept": 79,
    "complete": true,
@@ -25990,7 +26574,7 @@
   },
   "g194897": {
    "from": "g187768",
-   "distance_km": 174.1,
+   "distance_km": 173.3,
    "items": 88,
    "kept": 45,
    "complete": true,
@@ -26132,6 +26716,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g19492189": {
+   "from": "g274862",
+   "distance_km": 74.0,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g194922": {
    "from": "g187768",
    "distance_km": 264.4,
@@ -26158,6 +26751,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g194926": {
+   "from": "g187768",
+   "distance_km": 476.1
   },
   "g194928": {
    "from": "g187768",
@@ -26476,7 +27073,7 @@
   },
   "g1955016": {
    "from": "g274862",
-   "distance_km": 192.2,
+   "distance_km": 190.7,
    "items": 1,
    "kept": 1,
    "complete": true,
@@ -27248,6 +27845,15 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g19717934": {
+   "from": "g274862",
+   "distance_km": 211.1,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g19722344": {
    "from": "g274684",
    "distance_km": 527.6,
@@ -27319,6 +27925,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
+  },
+  "g19736870": {
+   "from": "g274862",
+   "distance_km": 120.5,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1973956": {
    "from": "g188045",
@@ -27419,6 +28034,19 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g19750773": {
+   "from": "g294471",
+   "distance_km": 678.8
+  },
+  "g19751456": {
+   "from": "g294449",
+   "distance_km": 351.7,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g19769913": {
    "from": "g294449",
    "distance_km": 386.6,
@@ -27445,6 +28073,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g19802526": {
+   "from": "g294449",
+   "distance_km": 452.7
   },
   "g19802529": {
    "from": "g274862",
@@ -27562,6 +28194,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g198397": {
+   "from": "g187275",
+   "distance_km": 743.2
   },
   "g198398": {
    "from": "g187275",
@@ -28796,6 +29432,10 @@
    "error": "",
    "listed": "2026-11-23T16:25:13+00:00"
   },
+  "g198817": {
+   "from": "g188045",
+   "distance_km": 593.0
+  },
   "g198818": {
    "from": "g188045",
    "distance_km": 372.6,
@@ -28825,7 +29465,7 @@
   },
   "g198822": {
    "from": "g188045",
-   "distance_km": 483.5,
+   "distance_km": 482.2,
    "items": 5,
    "kept": 4,
    "complete": true,
@@ -28861,7 +29501,7 @@
   },
   "g198828": {
    "from": "g188045",
-   "distance_km": 569.2,
+   "distance_km": 569.1,
    "items": 15,
    "kept": 12,
    "complete": true,
@@ -28942,7 +29582,7 @@
   },
   "g198838": {
    "from": "g188045",
-   "distance_km": 444.7,
+   "distance_km": 444.4,
    "items": 19,
    "kept": 11,
    "complete": true,
@@ -28996,7 +29636,7 @@
   },
   "g198845": {
    "from": "g188045",
-   "distance_km": 296.0,
+   "distance_km": 295.2,
    "items": 45,
    "kept": 28,
    "complete": true,
@@ -29185,7 +29825,7 @@
   },
   "g1989118": {
    "from": "g294471",
-   "distance_km": 545.8,
+   "distance_km": 530.9,
    "items": 13,
    "kept": 5,
    "complete": true,
@@ -29227,6 +29867,19 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T13:38:34+00:00"
+  },
+  "g19899555": {
+   "from": "g294449",
+   "distance_km": 279.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g199027": {
+   "from": "g188045",
+   "distance_km": 548.0
   },
   "g199028": {
    "from": "g188045",
@@ -29335,6 +29988,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g19941210": {
+   "from": "g294449",
+   "distance_km": 303.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g1994693": {
    "from": "g294449",
@@ -29608,7 +30270,7 @@
   },
   "g20124982": {
    "from": "g294449",
-   "distance_km": 367.2,
+   "distance_km": 364.2,
    "items": 3,
    "kept": 3,
    "complete": true,
@@ -29686,6 +30348,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g20172163": {
+   "from": "g294449",
+   "distance_km": 409.9,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2017334": {
    "from": "g187275",
@@ -29822,6 +30493,10 @@
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
   },
+  "g20248242": {
+   "from": "g294471",
+   "distance_km": 623.8
+  },
   "g20248307": {
    "from": "g274862",
    "distance_km": 106.2,
@@ -29839,6 +30514,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g20258175": {
+   "from": "g294449",
+   "distance_km": 298.0,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g20260227": {
    "from": "g274862",
@@ -29894,6 +30578,10 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g2030790": {
+   "from": "g188045",
+   "distance_km": 490.2
+  },
   "g2030955": {
    "from": "g294453",
    "distance_km": 152.6,
@@ -29914,7 +30602,7 @@
   },
   "g2034419": {
    "from": "g294453",
-   "distance_km": 310.9,
+   "distance_km": 310.0,
    "items": 44,
    "kept": 10,
    "complete": true,
@@ -30020,6 +30708,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g2039682": {
+   "from": "g294453",
+   "distance_km": 94.6,
+   "items": 11,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2039690": {
    "from": "g294453",
    "distance_km": 400.1,
@@ -30037,6 +30734,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
+  },
+  "g2044784": {
+   "from": "g188045",
+   "distance_km": 497.5
   },
   "g2044830": {
    "from": "g190410",
@@ -30146,6 +30847,15 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g2054907": {
+   "from": "g187275",
+   "distance_km": 368.1,
+   "items": 13,
+   "kept": 9,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2056894": {
    "from": "g187070",
    "distance_km": 560.6,
@@ -30193,7 +30903,7 @@
   },
   "g2064416": {
    "from": "g294453",
-   "distance_km": 192.9,
+   "distance_km": 192.3,
    "items": 74,
    "kept": 9,
    "complete": true,
@@ -30218,6 +30928,10 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g2068874": {
+   "from": "g294453",
+   "distance_km": 479.9
+  },
   "g2069258": {
    "from": "g190410",
    "distance_km": 319.1,
@@ -30235,6 +30949,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g207180": {
+   "from": "g188045",
+   "distance_km": 506.1
   },
   "g207181": {
    "from": "g188045",
@@ -30355,7 +31073,7 @@
   },
   "g2090256": {
    "from": "g274922",
-   "distance_km": 621.5,
+   "distance_km": 621.1,
    "items": 66,
    "kept": 28,
    "complete": true,
@@ -30929,6 +31647,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g21507124": {
+   "from": "g294449",
+   "distance_km": 359.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2151211": {
    "from": "g188045",
    "distance_km": 353.2,
@@ -30940,7 +31667,7 @@
   },
   "g2151231": {
    "from": "g274881",
-   "distance_km": 651.1,
+   "distance_km": 650.8,
    "items": 8,
    "kept": 6,
    "complete": true,
@@ -31201,7 +31928,7 @@
   },
   "g2184520": {
    "from": "g274922",
-   "distance_km": 712.5,
+   "distance_km": 711.3,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -31559,6 +32286,10 @@
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
   },
+  "g2212899": {
+   "from": "g188045",
+   "distance_km": 503.7
+  },
   "g2213049": {
    "from": "g187275",
    "distance_km": 727.6,
@@ -31603,6 +32334,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g2213404": {
+   "from": "g188045",
+   "distance_km": 378.1,
+   "items": 4,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2213498": {
    "from": "g188045",
@@ -31732,7 +32472,7 @@
   },
   "g2227146": {
    "from": "g294449",
-   "distance_km": 333.5,
+   "distance_km": 329.2,
    "items": 25,
    "kept": 12,
    "complete": true,
@@ -31892,6 +32632,15 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g2261082": {
+   "from": "g190410",
+   "distance_km": 251.8,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2261335": {
    "from": "g187275",
    "distance_km": 516.5,
@@ -32045,6 +32794,15 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g2273704": {
+   "from": "g190410",
+   "distance_km": 250.5,
+   "items": 17,
+   "kept": 11,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2273711": {
    "from": "g190410",
    "distance_km": 129.5,
@@ -32089,6 +32847,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T13:38:34+00:00"
+  },
+  "g2273745": {
+   "from": "g190410",
+   "distance_km": 363.6,
+   "items": 3,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2273749": {
    "from": "g190410",
@@ -32702,6 +33469,10 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g2281281": {
+   "from": "g188045",
+   "distance_km": 416.7
+  },
   "g2281320": {
    "from": "g188045",
    "distance_km": 475.1,
@@ -32803,7 +33574,7 @@
   },
   "g22844422": {
    "from": "g294449",
-   "distance_km": 414.8,
+   "distance_km": 414.7,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -32884,7 +33655,7 @@
   },
   "g2290663": {
    "from": "g274922",
-   "distance_km": 613.2,
+   "distance_km": 612.1,
    "items": 13,
    "kept": 8,
    "complete": true,
@@ -32908,6 +33679,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g2292011": {
+   "from": "g187768",
+   "distance_km": 653.1
   },
   "g2292553": {
    "from": "g187275",
@@ -33325,7 +34100,7 @@
   },
   "g2305377": {
    "from": "g294449",
-   "distance_km": 247.7,
+   "distance_km": 225.2,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -33415,7 +34190,7 @@
   },
   "g2312162": {
    "from": "g188045",
-   "distance_km": 465.9,
+   "distance_km": 464.1,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -33523,7 +34298,7 @@
   },
   "g23191296": {
    "from": "g294471",
-   "distance_km": 543.6,
+   "distance_km": 541.1,
    "items": 4,
    "kept": 2,
    "complete": true,
@@ -33629,6 +34404,10 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g23226755": {
+   "from": "g294471",
+   "distance_km": 775.0
+  },
   "g23236529": {
    "from": "g188045",
    "distance_km": 297.2,
@@ -33637,6 +34416,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T16:25:13+00:00"
+  },
+  "g2324989": {
+   "from": "g188045",
+   "distance_km": 479.9
   },
   "g2325514": {
    "from": "g187275",
@@ -33655,6 +34438,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
+  },
+  "g23281436": {
+   "from": "g274922",
+   "distance_km": 489.6
   },
   "g2328821": {
    "from": "g274684",
@@ -33703,7 +34490,7 @@
   },
   "g23318752": {
    "from": "g294449",
-   "distance_km": 429.3,
+   "distance_km": 429.0,
    "items": 6,
    "kept": 3,
    "complete": true,
@@ -33782,6 +34569,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g23365127": {
+   "from": "g294471",
+   "distance_km": 652.7
+  },
   "g2337222": {
    "from": "g274922",
    "distance_km": 400.9,
@@ -33817,6 +34608,19 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g23387518": {
+   "from": "g294471",
+   "distance_km": 644.6
+  },
+  "g23394975": {
+   "from": "g274862",
+   "distance_km": 45.0,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g23400707": {
    "from": "g294453",
@@ -33899,6 +34703,15 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g23416027": {
+   "from": "g274862",
+   "distance_km": 88.9,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g23439806": {
    "from": "g274862",
    "distance_km": 89.2,
@@ -33934,6 +34747,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g23527862": {
+   "from": "g274862",
+   "distance_km": 153.5,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g23529648": {
    "from": "g294453",
@@ -34006,6 +34828,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g23583879": {
+   "from": "g274862",
+   "distance_km": 117.3,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2359649": {
    "from": "g187275",
@@ -34196,6 +35027,15 @@
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
   },
+  "g23706235": {
+   "from": "g190410",
+   "distance_km": 145.5,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2370789": {
    "from": "g187768",
    "distance_km": 657.9,
@@ -34204,6 +35044,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
+  },
+  "g2371784": {
+   "from": "g274922",
+   "distance_km": 617.5
   },
   "g2372938": {
    "from": "g274922",
@@ -34231,6 +35075,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
+  },
+  "g23840419": {
+   "from": "g188045",
+   "distance_km": 394.1,
+   "items": 3,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2386469": {
    "from": "g188045",
@@ -34549,7 +35402,7 @@
   },
   "g2435260": {
    "from": "g274922",
-   "distance_km": 621.4,
+   "distance_km": 620.0,
    "items": 19,
    "kept": 4,
    "complete": true,
@@ -34564,6 +35417,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
+  },
+  "g2437310": {
+   "from": "g187768",
+   "distance_km": 173.3,
+   "items": 4,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2440031": {
    "from": "g188045",
@@ -34853,6 +35715,15 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g2483561": {
+   "from": "g188045",
+   "distance_km": 390.2,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2483562": {
    "from": "g188045",
    "distance_km": 419.9,
@@ -35078,6 +35949,15 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g25074155": {
+   "from": "g294449",
+   "distance_km": 410.0,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g25090983": {
    "from": "g187275",
    "distance_km": 627.6,
@@ -35140,6 +36020,19 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g25203920": {
+   "from": "g294449",
+   "distance_km": 417.7
+  },
+  "g25219284": {
+   "from": "g274862",
+   "distance_km": 120.2,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g25222225": {
    "from": "g294471",
@@ -35332,7 +36225,7 @@
   },
   "g2535589": {
    "from": "g274922",
-   "distance_km": 607.1,
+   "distance_km": 606.6,
    "items": 30,
    "kept": 11,
    "complete": true,
@@ -35635,6 +36528,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
+  },
+  "g2541632": {
+   "from": "g294453",
+   "distance_km": 186.2,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2541645": {
    "from": "g188045",
@@ -36527,6 +37429,10 @@
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
   },
+  "g2554426": {
+   "from": "g274922",
+   "distance_km": 421.2
+  },
   "g2554428": {
    "from": "g274922",
    "distance_km": 387.0,
@@ -36761,6 +37667,15 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g2554462": {
+   "from": "g274862",
+   "distance_km": 198.5,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g2554463": {
    "from": "g274862",
    "distance_km": 64.8,
@@ -36842,6 +37757,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g25816790": {
+   "from": "g274862",
+   "distance_km": 187.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g25859776": {
    "from": "g274862",
    "distance_km": 135.9,
@@ -36853,7 +37777,7 @@
   },
   "g25896755": {
    "from": "g274862",
-   "distance_km": 42.3,
+   "distance_km": 42.1,
    "items": 4,
    "kept": 3,
    "complete": true,
@@ -36952,12 +37876,30 @@
   },
   "g2614390": {
    "from": "g294453",
-   "distance_km": 165.5,
+   "distance_km": 165.1,
    "items": 10,
    "kept": 4,
    "complete": true,
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
+  },
+  "g2614609": {
+   "from": "g294453",
+   "distance_km": 26.3,
+   "items": 16,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g2614612": {
+   "from": "g294453",
+   "distance_km": 141.2,
+   "items": 4,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g2614615": {
    "from": "g294453",
@@ -36995,6 +37937,10 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g2615276": {
+   "from": "g187275",
+   "distance_km": 714.0
+  },
   "g2615283": {
    "from": "g187275",
    "distance_km": 756.7,
@@ -37030,6 +37976,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g2616774": {
+   "from": "g274881",
+   "distance_km": 698.5
   },
   "g2617727": {
    "from": "g187768",
@@ -37238,6 +38188,10 @@
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
   },
+  "g2628456": {
+   "from": "g188045",
+   "distance_km": 524.1
+  },
   "g2630328": {
    "from": "g188045",
    "distance_km": 408.3,
@@ -37366,7 +38320,7 @@
   },
   "g26339710": {
    "from": "g294453",
-   "distance_km": 165.1,
+   "distance_km": 165.0,
    "items": 4,
    "kept": 2,
    "complete": true,
@@ -37507,6 +38461,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g2641325": {
+   "from": "g274881",
+   "distance_km": 422.7
   },
   "g2641329": {
    "from": "g188045",
@@ -37726,12 +38684,21 @@
   },
   "g26680169": {
    "from": "g274862",
-   "distance_km": 43.2,
+   "distance_km": 28.5,
    "items": 4,
    "kept": 3,
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g26686952": {
+   "from": "g294449",
+   "distance_km": 296.2,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g26690424": {
    "from": "g274862",
@@ -37750,6 +38717,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
+  },
+  "g26695946": {
+   "from": "g294471",
+   "distance_km": 744.2
   },
   "g26698446": {
    "from": "g294449",
@@ -37796,6 +38767,14 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g26732021": {
+   "from": "g294471",
+   "distance_km": 661.3
+  },
+  "g26779567": {
+   "from": "g294471",
+   "distance_km": 502.4
+  },
   "g26785931": {
    "from": "g274862",
    "distance_km": 22.8,
@@ -37804,6 +38783,19 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g26803938": {
+   "from": "g274862",
+   "distance_km": 101.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
+  "g26818825": {
+   "from": "g294471",
+   "distance_km": 503.7
   },
   "g26822053": {
    "from": "g294449",
@@ -37831,6 +38823,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T16:25:13+00:00"
+  },
+  "g26826373": {
+   "from": "g274862",
+   "distance_km": 7.5,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g26827677": {
    "from": "g294471",
@@ -37996,12 +38997,21 @@
   },
   "g2705942": {
    "from": "g294471",
-   "distance_km": 702.8,
+   "distance_km": 695.5,
    "items": 22,
    "kept": 13,
    "complete": true,
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
+  },
+  "g27103245": {
+   "from": "g274862",
+   "distance_km": 123.0,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g27113238": {
    "from": "g274862",
@@ -38023,7 +39033,7 @@
   },
   "g27141952": {
    "from": "g294471",
-   "distance_km": 616.6,
+   "distance_km": 613.6,
    "items": 3,
    "kept": 1,
    "complete": true,
@@ -38038,6 +39048,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g27181627": {
+   "from": "g294449",
+   "distance_km": 418.4
   },
   "g2718947": {
    "from": "g188045",
@@ -38536,7 +39550,7 @@
   },
   "g274886": {
    "from": "g274881",
-   "distance_km": 444.1,
+   "distance_km": 443.6,
    "items": 13,
    "kept": 10,
    "complete": true,
@@ -38581,7 +39595,7 @@
   },
   "g274891": {
    "from": "g274881",
-   "distance_km": 555.0,
+   "distance_km": 554.9,
    "items": 265,
    "kept": 125,
    "complete": true,
@@ -39112,7 +40126,7 @@
   },
   "g277805": {
    "from": "g274922",
-   "distance_km": 689.9,
+   "distance_km": 686.5,
    "items": 30,
    "kept": 22,
    "complete": true,
@@ -39121,7 +40135,7 @@
   },
   "g277806": {
    "from": "g274922",
-   "distance_km": 501.6,
+   "distance_km": 501.4,
    "items": 56,
    "kept": 27,
    "complete": true,
@@ -39193,7 +40207,7 @@
   },
   "g277814": {
    "from": "g274862",
-   "distance_km": 15.4,
+   "distance_km": 15.3,
    "items": 5,
    "kept": 5,
    "complete": true,
@@ -39202,7 +40216,7 @@
   },
   "g277815": {
    "from": "g274862",
-   "distance_km": 8.0,
+   "distance_km": 7.8,
    "items": 22,
    "kept": 16,
    "complete": true,
@@ -39227,6 +40241,15 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g27957449": {
+   "from": "g294453",
+   "distance_km": 142.3,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g27974259": {
    "from": "g294471",
    "distance_km": 525.8,
@@ -39235,6 +40258,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g27981663": {
+   "from": "g294449",
+   "distance_km": 186.4,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g28000498": {
    "from": "g294453",
@@ -39308,6 +40340,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g28106084": {
+   "from": "g294471",
+   "distance_km": 644.2
+  },
   "g28149223": {
    "from": "g274684",
    "distance_km": 431.3,
@@ -39328,7 +40364,7 @@
   },
   "g28295989": {
    "from": "g294449",
-   "distance_km": 191.5,
+   "distance_km": 191.2,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -39343,6 +40379,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g28400587": {
+   "from": "g274862",
+   "distance_km": 131.7,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g28402165": {
    "from": "g274862",
@@ -39481,7 +40526,7 @@
   },
   "g285717": {
    "from": "g274922",
-   "distance_km": 405.3,
+   "distance_km": 384.7,
    "items": 31,
    "kept": 20,
    "complete": true,
@@ -39523,6 +40568,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g28601964": {
+   "from": "g274862",
+   "distance_km": 74.6,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g286341": {
    "from": "g187070",
@@ -39634,7 +40688,7 @@
   },
   "g295371": {
    "from": "g294453",
-   "distance_km": 462.0,
+   "distance_km": 205.4,
    "items": 1000,
    "kept": 339,
    "complete": false,
@@ -39814,7 +40868,7 @@
   },
   "g303196": {
    "from": "g294449",
-   "distance_km": 486.1,
+   "distance_km": 478.0,
    "items": 125,
    "kept": 48,
    "complete": true,
@@ -39823,7 +40877,7 @@
   },
   "g303197": {
    "from": "g294449",
-   "distance_km": 398.2,
+   "distance_km": 363.3,
    "items": 92,
    "kept": 50,
    "complete": true,
@@ -40003,7 +41057,7 @@
   },
   "g303823": {
    "from": "g294453",
-   "distance_km": 381.1,
+   "distance_km": 380.1,
    "items": 101,
    "kept": 50,
    "complete": true,
@@ -40075,7 +41129,7 @@
   },
   "g303833": {
    "from": "g294453",
-   "distance_km": 59.7,
+   "distance_km": 32.4,
    "items": 965,
    "kept": 174,
    "complete": true,
@@ -40192,7 +41246,7 @@
   },
   "g304086": {
    "from": "g294471",
-   "distance_km": 465.3,
+   "distance_km": 465.1,
    "items": 71,
    "kept": 33,
    "complete": true,
@@ -40390,7 +41444,7 @@
   },
   "g312722": {
    "from": "g274862",
-   "distance_km": 11.0,
+   "distance_km": 8.0,
    "items": 111,
    "kept": 24,
    "complete": true,
@@ -40405,6 +41459,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g3135855": {
+   "from": "g188045",
+   "distance_km": 511.7
   },
   "g3135856": {
    "from": "g188045",
@@ -40426,7 +41484,7 @@
   },
   "g3148687": {
    "from": "g274922",
-   "distance_km": 375.1,
+   "distance_km": 373.7,
    "items": 2,
    "kept": 2,
    "complete": true,
@@ -40516,7 +41574,7 @@
   },
   "g315908": {
    "from": "g274862",
-   "distance_km": 179.7,
+   "distance_km": 179.6,
    "items": 37,
    "kept": 25,
    "complete": true,
@@ -40867,7 +41925,7 @@
   },
   "g3197906": {
    "from": "g294449",
-   "distance_km": 406.6,
+   "distance_km": 403.2,
    "items": 59,
    "kept": 35,
    "complete": true,
@@ -41243,6 +42301,15 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g3208257": {
+   "from": "g274922",
+   "distance_km": 386.2,
+   "items": 2,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g3208258": {
    "from": "g274922",
    "distance_km": 420.8,
@@ -41317,7 +42384,7 @@
   },
   "g3221411": {
    "from": "g274881",
-   "distance_km": 458.4,
+   "distance_km": 456.8,
    "items": 4,
    "kept": 4,
    "complete": true,
@@ -41567,6 +42634,15 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g33106199": {
+   "from": "g294449",
+   "distance_km": 247.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g3310652": {
    "from": "g274684",
    "distance_km": 474.5,
@@ -41747,6 +42823,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g33399972": {
+   "from": "g294471",
+   "distance_km": 533.9
+  },
   "g33404351": {
    "from": "g274862",
    "distance_km": 202.3,
@@ -41827,6 +42907,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g33732027": {
+   "from": "g274862",
+   "distance_km": 232.5,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g3373384": {
    "from": "g274922",
@@ -42271,7 +43360,7 @@
   },
   "g3443019": {
    "from": "g294471",
-   "distance_km": 618.3,
+   "distance_km": 617.4,
    "items": 35,
    "kept": 14,
    "complete": true,
@@ -42370,7 +43459,7 @@
   },
   "g3478432": {
    "from": "g274922",
-   "distance_km": 417.5,
+   "distance_km": 416.8,
    "items": 4,
    "kept": 3,
    "complete": true,
@@ -42388,7 +43477,7 @@
   },
   "g3482654": {
    "from": "g188045",
-   "distance_km": 378.8,
+   "distance_km": 378.7,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -42422,9 +43511,18 @@
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
   },
+  "g34851963": {
+   "from": "g190410",
+   "distance_km": 175.8,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g3485272": {
    "from": "g188045",
-   "distance_km": 456.1,
+   "distance_km": 455.8,
    "items": 7,
    "kept": 6,
    "complete": true,
@@ -42466,6 +43564,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g3491755": {
+   "from": "g188045",
+   "distance_km": 399.6,
+   "items": 3,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g3494224": {
    "from": "g294471",
@@ -42512,6 +43619,10 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g3524558": {
+   "from": "g188045",
+   "distance_km": 458.9
+  },
   "g3528948": {
    "from": "g187070",
    "distance_km": 583.1,
@@ -42538,6 +43649,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
+  },
+  "g3530418": {
+   "from": "g274862",
+   "distance_km": 115.4,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g3533763": {
    "from": "g274684",
@@ -42583,6 +43703,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
+  },
+  "g3554709": {
+   "from": "g274922",
+   "distance_km": 525.1
   },
   "g3561874": {
    "from": "g190410",
@@ -42656,6 +43780,15 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g3577695": {
+   "from": "g187768",
+   "distance_km": 321.6,
+   "items": 3,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g3579030": {
    "from": "g190410",
    "distance_km": 252.2,
@@ -42682,6 +43815,14 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g3580827": {
+   "from": "g187275",
+   "distance_km": 768.5
+  },
+  "g3581610": {
+   "from": "g274881",
+   "distance_km": 628.9
   },
   "g3581611": {
    "from": "g274881",
@@ -42763,6 +43904,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g3596838": {
+   "from": "g274922",
+   "distance_km": 501.1
   },
   "g3597744": {
    "from": "g190410",
@@ -42856,7 +44001,7 @@
   },
   "g3648979": {
    "from": "g294471",
-   "distance_km": 488.6,
+   "distance_km": 488.4,
    "items": 8,
    "kept": 6,
    "complete": true,
@@ -43036,7 +44181,7 @@
   },
   "g3736159": {
    "from": "g274684",
-   "distance_km": 484.8,
+   "distance_km": 484.5,
    "items": 9,
    "kept": 5,
    "complete": true,
@@ -43258,6 +44403,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g3803919": {
+   "from": "g190410",
+   "distance_km": 233.8,
+   "items": 5,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g3834929": {
    "from": "g274684",
@@ -43502,6 +44656,10 @@
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
   },
+  "g3954726": {
+   "from": "g274684",
+   "distance_km": 544.6
+  },
   "g3954753": {
    "from": "g274684",
    "distance_km": 530.5,
@@ -43567,7 +44725,7 @@
   },
   "g4009706": {
    "from": "g274862",
-   "distance_km": 56.3,
+   "distance_km": 53.5,
    "items": 7,
    "kept": 1,
    "complete": true,
@@ -43618,6 +44776,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g4037180": {
+   "from": "g274922",
+   "distance_km": 454.0
   },
   "g4046606": {
    "from": "g274684",
@@ -43699,6 +44861,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g4086545": {
+   "from": "g188045",
+   "distance_km": 518.3
   },
   "g4106356": {
    "from": "g274922",
@@ -43837,7 +45003,7 @@
   },
   "g4202773": {
    "from": "g188045",
-   "distance_km": 467.3,
+   "distance_km": 465.2,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -44069,6 +45235,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g4277993": {
+   "from": "g188045",
+   "distance_km": 485.7
+  },
   "g4278014": {
    "from": "g188045",
    "distance_km": 330.4,
@@ -44176,6 +45346,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
+  },
+  "g4352717": {
+   "from": "g188045",
+   "distance_km": 444.3
   },
   "g4352811": {
    "from": "g188045",
@@ -44347,6 +45521,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g4366280": {
+   "from": "g274684",
+   "distance_km": 572.4
   },
   "g4403710": {
    "from": "g187070",
@@ -44645,6 +45823,10 @@
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
   },
+  "g4472756": {
+   "from": "g188045",
+   "distance_km": 426.4
+  },
   "g4472758": {
    "from": "g188045",
    "distance_km": 589.9,
@@ -44701,7 +45883,7 @@
   },
   "g4481695": {
    "from": "g274862",
-   "distance_km": 81.7,
+   "distance_km": 81.5,
    "items": 6,
    "kept": 2,
    "complete": true,
@@ -44825,6 +46007,10 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g4552843": {
+   "from": "g274881",
+   "distance_km": 470.0
+  },
   "g4553481": {
    "from": "g274881",
    "distance_km": 362.9,
@@ -44861,6 +46047,10 @@
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
   },
+  "g4555752": {
+   "from": "g274922",
+   "distance_km": 641.2
+  },
   "g4555780": {
    "from": "g274922",
    "distance_km": 520.5,
@@ -44872,7 +46062,7 @@
   },
   "g4555835": {
    "from": "g274862",
-   "distance_km": 112.7,
+   "distance_km": 112.4,
    "items": 4,
    "kept": 2,
    "complete": true,
@@ -45034,7 +46224,7 @@
   },
   "g4585027": {
    "from": "g188045",
-   "distance_km": 440.5,
+   "distance_km": 440.2,
    "items": 3,
    "kept": 3,
    "complete": true,
@@ -45997,12 +47187,21 @@
   },
   "g5230939": {
    "from": "g294453",
-   "distance_km": 28.5,
+   "distance_km": 28.4,
    "items": 17,
    "kept": 6,
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g5231014": {
+   "from": "g294449",
+   "distance_km": 312.3,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g5237895": {
    "from": "g294453",
@@ -46030,6 +47229,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
+  },
+  "g5238082": {
+   "from": "g188045",
+   "distance_km": 579.4
   },
   "g5238086": {
    "from": "g188045",
@@ -46129,6 +47332,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
+  },
+  "g5240402": {
+   "from": "g188045",
+   "distance_km": 587.4
   },
   "g528747": {
    "from": "g187070",
@@ -46238,6 +47445,10 @@
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
   },
+  "g5408932": {
+   "from": "g294453",
+   "distance_km": 418.7
+  },
   "g5426697": {
    "from": "g274922",
    "distance_km": 525.7,
@@ -46294,7 +47505,7 @@
   },
   "g5495972": {
    "from": "g294449",
-   "distance_km": 368.4,
+   "distance_km": 361.3,
    "items": 5,
    "kept": 3,
    "complete": true,
@@ -46852,7 +48063,7 @@
   },
   "g562809": {
    "from": "g274881",
-   "distance_km": 614.7,
+   "distance_km": 231.3,
    "items": 407,
    "kept": 123,
    "complete": true,
@@ -47831,6 +49042,15 @@
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
   },
+  "g608684": {
+   "from": "g190410",
+   "distance_km": 341.1,
+   "items": 5,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g608685": {
    "from": "g190410",
    "distance_km": 331.0,
@@ -47869,7 +49089,7 @@
   },
   "g608695": {
    "from": "g294449",
-   "distance_km": 410.0,
+   "distance_km": 279.3,
    "items": 239,
    "kept": 172,
    "complete": true,
@@ -48569,6 +49789,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g6153855": {
+   "from": "g294449",
+   "distance_km": 399.4,
+   "items": 4,
+   "kept": 4,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g616041": {
    "from": "g190410",
    "distance_km": 227.4,
@@ -48803,6 +50032,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g616177": {
+   "from": "g187768",
+   "distance_km": 262.5,
+   "items": 65,
+   "kept": 42,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g616185": {
    "from": "g187768",
    "distance_km": 709.8,
@@ -48865,6 +50103,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
+  },
+  "g616254": {
+   "from": "g188045",
+   "distance_km": 371.9,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g6200695": {
    "from": "g274684",
@@ -48994,7 +50241,7 @@
   },
   "g6276946": {
    "from": "g188045",
-   "distance_km": 571.8,
+   "distance_km": 570.4,
    "items": 5,
    "kept": 2,
    "complete": true,
@@ -49018,6 +50265,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g6277556": {
+   "from": "g274922",
+   "distance_km": 465.5
   },
   "g6277558": {
    "from": "g294471",
@@ -49090,6 +50341,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
+  },
+  "g6309097": {
+   "from": "g274881",
+   "distance_km": 425.9
   },
   "g6317577": {
    "from": "g274684",
@@ -49306,6 +50561,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g635636": {
+   "from": "g187768",
+   "distance_km": 335.3,
+   "items": 56,
+   "kept": 20,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g635637": {
    "from": "g187768",
@@ -49606,7 +50870,7 @@
   },
   "g635866": {
    "from": "g274881",
-   "distance_km": 238.0,
+   "distance_km": 237.8,
    "items": 22,
    "kept": 12,
    "complete": true,
@@ -50065,7 +51329,7 @@
   },
   "g6417666": {
    "from": "g294471",
-   "distance_km": 629.5,
+   "distance_km": 625.1,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -50488,7 +51752,7 @@
   },
   "g642077": {
    "from": "g187275",
-   "distance_km": 778.6,
+   "distance_km": 777.9,
    "items": 70,
    "kept": 36,
    "complete": true,
@@ -50818,6 +52082,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g644076": {
+   "from": "g294453",
+   "distance_km": 313.0,
+   "items": 12,
+   "kept": 5,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g644099": {
    "from": "g187070",
@@ -51251,6 +52524,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g644345": {
+   "from": "g188045",
+   "distance_km": 535.6
+  },
   "g644346": {
    "from": "g188045",
    "distance_km": 469.4,
@@ -51412,6 +52689,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-25T13:28:47+00:00"
+  },
+  "g6487464": {
+   "from": "g188045",
+   "distance_km": 497.1
   },
   "g6487641": {
    "from": "g274881",
@@ -52331,6 +53612,15 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g652161": {
+   "from": "g188045",
+   "distance_km": 393.8,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g652162": {
    "from": "g188045",
    "distance_km": 367.2,
@@ -52592,6 +53882,15 @@
    "error": "",
    "listed": "2026-11-24T14:41:23+00:00"
   },
+  "g656937": {
+   "from": "g188045",
+   "distance_km": 374.0,
+   "items": 3,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g656941": {
    "from": "g187768",
    "distance_km": 530.2,
@@ -52726,6 +54025,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g6584525": {
+   "from": "g294449",
+   "distance_km": 438.6
   },
   "g6584527": {
    "from": "g274922",
@@ -53213,9 +54516,18 @@
    "error": "",
    "listed": "2026-12-07T14:12:10+00:00"
   },
+  "g660700": {
+   "from": "g187768",
+   "distance_km": 276.1,
+   "items": 18,
+   "kept": 15,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g660750": {
    "from": "g294449",
-   "distance_km": 426.4,
+   "distance_km": 319.6,
    "items": 178,
    "kept": 31,
    "complete": true,
@@ -53224,7 +54536,7 @@
   },
   "g660752": {
    "from": "g294449",
-   "distance_km": 404.5,
+   "distance_km": 396.8,
    "items": 8,
    "kept": 3,
    "complete": true,
@@ -53710,7 +55022,7 @@
   },
   "g664150": {
    "from": "g187768",
-   "distance_km": 242.5,
+   "distance_km": 242.4,
    "items": 69,
    "kept": 42,
    "complete": true,
@@ -54095,6 +55407,15 @@
    "error": "",
    "listed": "2026-11-23T04:58:08+00:00"
   },
+  "g666540": {
+   "from": "g187768",
+   "distance_km": 362.8,
+   "items": 47,
+   "kept": 26,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g666541": {
    "from": "g187070",
    "distance_km": 483.7,
@@ -54466,7 +55787,7 @@
   },
   "g670330": {
    "from": "g187768",
-   "distance_km": 540.0,
+   "distance_km": 537.9,
    "items": 149,
    "kept": 120,
    "complete": true,
@@ -54475,7 +55796,7 @@
   },
   "g670532": {
    "from": "g294453",
-   "distance_km": 324.2,
+   "distance_km": 323.9,
    "items": 364,
    "kept": 84,
    "complete": true,
@@ -54625,6 +55946,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-22T04:26:00+00:00"
+  },
+  "g670801": {
+   "from": "g187768",
+   "distance_km": 718.7
   },
   "g670804": {
    "from": "g187768",
@@ -54950,6 +56275,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g675052": {
+   "from": "g274922",
+   "distance_km": 666.1
+  },
   "g675068": {
    "from": "g187070",
    "distance_km": 669.7,
@@ -55051,7 +56380,7 @@
   },
   "g675753": {
    "from": "g188045",
-   "distance_km": 592.5,
+   "distance_km": 592.2,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -55075,6 +56404,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
+  },
+  "g676117": {
+   "from": "g187768",
+   "distance_km": 163.8,
+   "items": 183,
+   "kept": 109,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g676125": {
    "from": "g190410",
@@ -55339,7 +56677,7 @@
   },
   "g678214": {
    "from": "g294453",
-   "distance_km": 220.8,
+   "distance_km": 220.6,
    "items": 14,
    "kept": 6,
    "complete": true,
@@ -55589,6 +56927,15 @@
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
   },
+  "g6888675": {
+   "from": "g188045",
+   "distance_km": 374.8,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g6899481": {
    "from": "g274881",
    "distance_km": 311.5,
@@ -55670,6 +57017,15 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g6940719": {
+   "from": "g188045",
+   "distance_km": 368.2,
+   "items": 2,
+   "kept": 2,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g6952937": {
    "from": "g274922",
    "distance_km": 595.4,
@@ -55726,7 +57082,7 @@
   },
   "g7001335": {
    "from": "g188045",
-   "distance_km": 401.8,
+   "distance_km": 401.7,
    "items": 2,
    "kept": 1,
    "complete": true,
@@ -55894,6 +57250,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-24T09:53:06+00:00"
+  },
+  "g7060797": {
+   "from": "g294449",
+   "distance_km": 397.8,
+   "items": 1,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g7060847": {
    "from": "g187275",
@@ -56140,7 +57505,7 @@
   },
   "g7148777": {
    "from": "g294471",
-   "distance_km": 403.7,
+   "distance_km": 403.5,
    "items": 18,
    "kept": 5,
    "complete": true,
@@ -56437,7 +57802,7 @@
   },
   "g7300112": {
    "from": "g274862",
-   "distance_km": 151.4,
+   "distance_km": 151.2,
    "items": 5,
    "kept": 1,
    "complete": true,
@@ -56741,6 +58106,10 @@
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
   },
+  "g7377459": {
+   "from": "g274881",
+   "distance_km": 414.9
+  },
   "g7377463": {
    "from": "g274881",
    "distance_km": 490.1,
@@ -56806,7 +58175,7 @@
   },
   "g7382918": {
    "from": "g274862",
-   "distance_km": 189.5,
+   "distance_km": 189.1,
    "items": 3,
    "kept": 2,
    "complete": true,
@@ -56984,6 +58353,10 @@
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
   },
+  "g7602660": {
+   "from": "g274922",
+   "distance_km": 629.1
+  },
   "g7602661": {
    "from": "g274881",
    "distance_km": 602.8,
@@ -57013,7 +58386,7 @@
   },
   "g7606171": {
    "from": "g274922",
-   "distance_km": 712.4,
+   "distance_km": 712.2,
    "items": 7,
    "kept": 2,
    "complete": true,
@@ -57193,7 +58566,7 @@
   },
   "g7683817": {
    "from": "g294449",
-   "distance_km": 373.4,
+   "distance_km": 371.6,
    "items": 4,
    "kept": 4,
    "complete": true,
@@ -57208,6 +58581,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
+  },
+  "g7689282": {
+   "from": "g188045",
+   "distance_km": 397.9,
+   "items": 5,
+   "kept": 3,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g7697171": {
    "from": "g274881",
@@ -57299,6 +58681,10 @@
    "error": "",
    "listed": "2026-11-30T14:25:14+00:00"
   },
+  "g7710333": {
+   "from": "g274922",
+   "distance_km": 546.0
+  },
   "g7710473": {
    "from": "g274684",
    "distance_km": 460.8,
@@ -57355,7 +58741,7 @@
   },
   "g7718445": {
    "from": "g274922",
-   "distance_km": 611.1,
+   "distance_km": 611.0,
    "items": 5,
    "kept": 2,
    "complete": true,
@@ -57526,7 +58912,7 @@
   },
   "g7736796": {
    "from": "g294471",
-   "distance_km": 620.7,
+   "distance_km": 616.6,
    "items": 29,
    "kept": 8,
    "complete": true,
@@ -57598,7 +58984,7 @@
   },
   "g7739967": {
    "from": "g274922",
-   "distance_km": 588.8,
+   "distance_km": 587.5,
    "items": 11,
    "kept": 6,
    "complete": true,
@@ -58219,7 +59605,7 @@
   },
   "g7855352": {
    "from": "g294449",
-   "distance_km": 303.9,
+   "distance_km": 298.8,
    "items": 2,
    "kept": 2,
    "complete": true,
@@ -58333,6 +59719,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-21T11:45:24+00:00"
+  },
+  "g7908085": {
+   "from": "g294471",
+   "distance_km": 636.2
   },
   "g7908982": {
    "from": "g274684",
@@ -58516,7 +59906,7 @@
   },
   "g795894": {
    "from": "g190410",
-   "distance_km": 251.7,
+   "distance_km": 251.5,
    "items": 14,
    "kept": 14,
    "complete": true,
@@ -58784,6 +60174,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g8009166": {
+   "from": "g274922",
+   "distance_km": 683.4
+  },
   "g8009222": {
    "from": "g274922",
    "distance_km": 573.9,
@@ -58822,7 +60216,7 @@
   },
   "g8017081": {
    "from": "g294449",
-   "distance_km": 341.1,
+   "distance_km": 335.1,
    "items": 6,
    "kept": 4,
    "complete": true,
@@ -59227,7 +60621,7 @@
   },
   "g811457": {
    "from": "g190410",
-   "distance_km": 190.2,
+   "distance_km": 190.1,
    "items": 178,
    "kept": 70,
    "complete": true,
@@ -59873,6 +61267,10 @@
    "error": "",
    "listed": "2026-11-22T19:29:25+00:00"
   },
+  "g8513069": {
+   "from": "g274922",
+   "distance_km": 417.7
+  },
   "g8513351": {
    "from": "g274684",
    "distance_km": 538.9,
@@ -59929,7 +61327,7 @@
   },
   "g8556691": {
    "from": "g274862",
-   "distance_km": 87.5,
+   "distance_km": 82.3,
    "items": 4,
    "kept": 1,
    "complete": true,
@@ -60053,6 +61451,15 @@
    "error": "",
    "listed": "2026-12-01T21:57:05+00:00"
   },
+  "g8621980": {
+   "from": "g294453",
+   "distance_km": 266.0,
+   "items": 2,
+   "kept": 0,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g8629887": {
    "from": "g274922",
    "distance_km": 571.5,
@@ -60169,6 +61576,15 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-28T12:19:55+00:00"
+  },
+  "g8658267": {
+   "from": "g294449",
+   "distance_km": 369.2,
+   "items": 1,
+   "kept": 1,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
   },
   "g8658293": {
    "from": "g274922",
@@ -60413,6 +61829,10 @@
    "error": "",
    "listed": "2026-11-26T13:07:52+00:00"
   },
+  "g8734641": {
+   "from": "g274922",
+   "distance_km": 518.8
+  },
   "g8734685": {
    "from": "g294471",
    "distance_km": 599.3,
@@ -60602,6 +62022,10 @@
    "error": "",
    "listed": "2026-11-29T12:33:48+00:00"
   },
+  "g8858933": {
+   "from": "g188045",
+   "distance_km": 475.6
+  },
   "g8859086": {
    "from": "g274881",
    "distance_km": 465.4,
@@ -60610,6 +62034,10 @@
    "complete": true,
    "error": "",
    "listed": "2026-11-27T13:05:57+00:00"
+  },
+  "g8859285": {
+   "from": "g274922",
+   "distance_km": 435.9
   },
   "g8867474": {
    "from": "g274862",
@@ -61205,6 +62633,15 @@
    "error": "",
    "listed": "2026-11-21T19:04:28+00:00"
   },
+  "g947873": {
+   "from": "g187768",
+   "distance_km": 204.5,
+   "items": 17,
+   "kept": 16,
+   "complete": true,
+   "error": "",
+   "listed": "2026-12-08T14:53:46+00:00"
+  },
   "g947888": {
    "from": "g187768",
    "distance_km": 210.7,
@@ -61394,6 +62831,10 @@
    "error": "",
    "listed": "2026-11-22T11:58:32+00:00"
   },
+  "g9554065": {
+   "from": "g187275",
+   "distance_km": 621.8
+  },
   "g9565887": {
    "from": "g188045",
    "distance_km": 397.7,
@@ -61540,7 +62981,7 @@
   },
   "g9732852": {
    "from": "g274862",
-   "distance_km": 176.6,
+   "distance_km": 175.8,
    "items": 2,
    "kept": 1,
    "complete": true,
