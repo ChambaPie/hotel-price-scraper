@@ -1,34 +1,4 @@
-15:50:56 id Wellnessresidenz Alpenrose: ok 9859701 Wellnessresidenz Alpenrose 0.02 km
-15:50:57 id Hotel Rita: ok 5218856 Hotel Rita 0.01 km
-15:50:57 id Bergergut: ok 4394697 Boutiquehotel Bergergut 0.03 km
-15:51:01 id Hotel Guglwald: not found 116803409 Waldglück 478.41 km
-15:51:02 id Hotel Clementin: ok 748878 Clementin 0.0 km
-15:51:02 id NH Collection Heidelberg: ok 1611674 NH Collection Heidelberg 0.0 km
-15:51:06 id Villa Ivy: not found 10659616 Kiki Villa-3 Bedroom Villa wit 1600.74 km
-15:51:09 id B&B Borgo Antico Sappada: not found 5278236 Residence Borgo Al Sole 2.41 km
-15:51:13 id B&B Le Coccole: not found 10724019 B&B le Coccole 139.31 km
-15:51:16 id La Scuola Guesthouse: not found 116815553 La Casina di Luca 246.18 km
-15:51:17 id Garda Life: ok 21862010 Garda Life 0.01 km
-15:51:20 id Buonenotti B&B: not found 3448076 Bonotto Hotel Belvedere 273.13 km
-15:51:21 id Casale Fusco: ok 9476388 Casale Fusco 0.07 km
-15:51:24 id Locanda al Colle: not found 58289202 Colle Alla Luna 42.48 km
-15:51:25 id Podere Del Priorato: ok 4372973 Podere del Priorato 0.01 km
-15:51:26 id Suites Trastevere: ok 4397881 Suites Trastevere 0.01 km
-15:51:27 id Pozzamanigoni: ok 9412762 Hotel Pozzamanigoni 0.29 km
-15:51:30 id Granvara Relais & Spa Hotel: not found 9872539 La Gruba Relais 309.83 km
-15:51:34 id Cavallino Bianco Family Spa Grand H: not found 9882358 Hotel Cavallino Bianco - Weiss 49.84 km
-15:51:37 id UNIVERSAL HOTEL & HOMES: not found 132112198 2Br Harry Potter Themed Home 7 8165.7 km
-15:51:38 id Parkhotel Holzner: ok 4226340 Parkhotel Holzner 0.02 km
-15:51:39 id Villa Enrica Feel good Hotel: ok 9037856 Hotel Villa Enrica 0.0 km
-15:51:40 id Hotel Hohenwart: ok 9044207 Hotel Hohenwart 0.02 km
-15:51:42 id Hotel Sonnbichl: ok 10033924 Hotel Sonnbichl 0.04 km
-15:51:43 id Panoramahotel Am Sonnenhang: ok 54436478 Panoramahotel am Sonnenhang 0.02 km
-15:51:46 id Casa Museo Palazzo Valenti Gonzaga: not found    km
-15:51:47 id Hotel Helvetia Thermal SPA: ok 773644 Hotel Helvetia Thermal Spa 0.01 km
-15:52:09 Relais Sant'Elena 2026-12-27: not in the answer ([])
-15:52:31 Relais Sant'Elena 2027-06-27: not in the answer ([])
-15:53:17 Bio Boutique Hotel Laurino 2027-04-20: not in the answer ([])
-15:57:40 Löwen Hotel Montafon 2027-02-08: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
-16:21:31 trip.com: {'ids_due': 27, 'ids_found': 16, 'ids_missed': 11, 'calls': 111, 'priced': 40, 'available': 15, 'errors': 1, 'missing': 71, 'stored_nights': 1255, 'ids_coverage': '1262/1500'}
+19:43:06 Hotel Chesa Staila 2027-01-19: not in the answer ([])
+19:43:28 Hotel Chesa Staila 2027-07-20: not in the answer ([])
+19:43:49 Hotel Orchidea 2027-04-09: not in the answer ([])
+20:12:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 126, 'priced': 49, 'available': 35, 'errors': 0, 'missing': 77, 'stored_nights': 1261, 'ids_coverage': '1261/1500'}
