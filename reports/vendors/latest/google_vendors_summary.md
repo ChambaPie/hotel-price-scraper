@@ -1,36 +1,36 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 511/1500; official site listed for 268, website address known for 744.
+Checked 132 of 201 due (10 with a list of sellers); coverage 521/1500; official site listed for 273, website address known for 745.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 391 |
-| Expedia | 302 |
-| Priceline | 301 |
-| Hotels.com | 294 |
+| Booking.com | 400 |
+| Expedia | 308 |
+| Priceline | 308 |
+| Hotels.com | 299 |
 | Super.com | 285 |
-| Official site | 268 |
-| Travelocity.com | 260 |
-| Orbitz.com | 232 |
-| CheapTickets.com | 231 |
-| Trip.com | 221 |
-| Agoda | 221 |
-| Hotel Booking Zone | 205 |
-| Etrip.net | 205 |
-| eDreams | 202 |
-| Bluepillow.com | 200 |
-| Vio.com | 185 |
-| Tripadvisor.com | 165 |
-| goseek.com | 160 |
-| dealbase.com | 151 |
-| Reserving | 135 |
-| Qantas Hotels | 135 |
+| Official site | 273 |
+| Travelocity.com | 263 |
+| Orbitz.com | 234 |
+| CheapTickets.com | 233 |
+| Agoda | 225 |
+| Trip.com | 222 |
+| Hotel Booking Zone | 213 |
+| Bluepillow.com | 206 |
+| Etrip.net | 206 |
+| eDreams | 205 |
+| Vio.com | 188 |
+| Tripadvisor.com | 170 |
+| goseek.com | 164 |
+| dealbase.com | 153 |
+| Qantas Hotels | 137 |
+| Reserving | 136 |
 | trivago DEALS | 123 |
 | TravelUp | 103 |
 | Evendo | 102 |
 | Traveluro | 93 |
 | Kiwi.com | 89 |
-| Wego.com | 83 |
+| Wego.com | 85 |
 | Clicktrip.com | 75 |
 | Closest Hotel | 68 |
 | Stayforlong | 64 |
@@ -42,7 +42,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 511/1500; official site 
 | ZenHotels.com | 53 |
 | CHECK24.de | 43 |
 | Best Hotel Deals | 37 |
-| HolidayCheck.at | 33 |
+| HolidayCheck.at | 34 |
 | HomeToGo | 33 |
 | Skyscanner | 28 |
 | Reservation Day | 28 |
@@ -51,12 +51,12 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 511/1500; official site 
 | Prestigia.com | 26 |
 | Michelin Guide Hotels | 22 |
 | BusinessHotels.com | 17 |
+| Tripening Hotels | 16 |
 | HolidayCheck.de | 14 |
 | Bed-and-Breakfast.it | 14 |
 | Hotelsnest.com | 14 |
 | mrandmrssmith.com | 14 |
 | CHECK24 | 12 |
-| Tripening Hotels | 10 |
 | upps | 9 |
 | Preferred Hotels & Resorts | 8 |
 | trivago.com | 7 |
@@ -83,9 +83,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 59 |
+| Visit site=bluepillow.com | 36 |
+| Visit site=hotelbookingzone.com | 36 |
 | Visit site=h-en.reserving.com | 36 |
-| Visit site=bluepillow.com | 35 |
-| Visit site=hotelbookingzone.com | 34 |
 | Visit site=cheaptickets.com | 28 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 17 |
@@ -94,13 +94,14 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
+| Visit site=deals.dealbase.com | 12 |
 | Visit site=deals.etrip.net | 12 |
-| Visit site=deals.dealbase.com | 11 |
 | Visit site=priceline.com | 9 |
 | Visit site=zenhotels.com | 7 |
+| Visit site=deals.tripening.com | 7 |
 | Visit site=catchit.com | 6 |
+| Visit site=deals.goseek.com | 6 |
 | Visit site=bed-and-breakfast.it | 5 |
-| Visit site=deals.goseek.com | 5 |
 | Visit site=reservationday.com | 4 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
@@ -112,7 +113,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The Best Spa Hotels in MilanVisit site=theculturetrip.com | 3 |
 | Featured in Hotels on the Grand Canal, VeniceVisit site=italyheaven.co.uk | 3 |
 | Featured in Best Hotels in Venice with Grand Canal ViewsVisit site=themostperfectview.com | 3 |
-| Visit site=deals.tripening.com | 3 |
 |  Fodor's TravelVisit site=fodors.com | 3 |
 | Featured in What Are the Best Hotels to Book on Lake Garda, Italy?Visit site=theculturetrip.com | 3 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 3 |
