@@ -1,4 +1,4 @@
-## Coverage: 3956 of 5900 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3958 of 5900 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -38,7 +38,7 @@
 | Sölden | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
 | Zürich | CH | 4 |
+| Leipzig | DE | 4 |
 | Belfort | FR | 4 |
 | Cannes | FR | 4 |
 | Lyon | FR | 4 |
-| Punat | HR | 4 |
