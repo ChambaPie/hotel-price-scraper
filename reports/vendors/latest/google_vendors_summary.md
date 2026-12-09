@@ -1,36 +1,36 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 152 of 300 due (9 with a list of sellers); coverage 543/1500; official site listed for 284, website address known for 765.
+Checked 137 of 170 due (5 with a list of sellers); coverage 548/1500; official site listed for 285, website address known for 772.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 417 |
-| Priceline | 320 |
-| Expedia | 316 |
-| Hotels.com | 307 |
+| Booking.com | 422 |
+| Priceline | 322 |
+| Expedia | 319 |
+| Hotels.com | 309 |
 | Super.com | 292 |
-| Official site | 284 |
-| Travelocity.com | 267 |
-| Orbitz.com | 238 |
-| CheapTickets.com | 237 |
+| Official site | 285 |
+| Travelocity.com | 268 |
+| Orbitz.com | 239 |
+| CheapTickets.com | 238 |
 | Agoda | 231 |
-| Trip.com | 228 |
+| Trip.com | 229 |
+| Bluepillow.com | 218 |
 | Hotel Booking Zone | 217 |
-| Bluepillow.com | 215 |
+| eDreams | 212 |
 | Etrip.net | 211 |
-| eDreams | 210 |
 | Vio.com | 195 |
-| Tripadvisor.com | 172 |
+| Tripadvisor.com | 173 |
 | goseek.com | 170 |
 | dealbase.com | 158 |
-| Reserving | 140 |
+| Reserving | 142 |
 | Qantas Hotels | 139 |
-| trivago DEALS | 124 |
+| trivago DEALS | 125 |
 | TravelUp | 105 |
 | Evendo | 103 |
 | Traveluro | 93 |
+| Wego.com | 92 |
 | Kiwi.com | 91 |
-| Wego.com | 89 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
 | Stayforlong | 64 |
@@ -50,10 +50,10 @@ Checked 152 of 300 due (9 with a list of sellers); coverage 543/1500; official s
 | Tablet Hotels | 27 |
 | Bookhotel.direct | 26 |
 | Tripening Hotels | 25 |
-| Michelin Guide Hotels | 22 |
+| Michelin Guide Hotels | 23 |
 | BusinessHotels.com | 18 |
+| Bed-and-Breakfast.it | 16 |
 | HolidayCheck.de | 15 |
-| Bed-and-Breakfast.it | 15 |
 | Hotelsnest.com | 14 |
 | mrandmrssmith.com | 14 |
 | upps | 12 |
@@ -83,10 +83,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 59 |
-| Visit site=bluepillow.com | 39 |
+| Visit site=bluepillow.com | 42 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=h-en.reserving.com | 36 |
-| Visit site=cheaptickets.com | 30 |
+| Visit site=cheaptickets.com | 31 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
 | Visit site=hotelscombined.com | 15 |
@@ -101,10 +101,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
+| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
 | Visit site=upps.at | 4 |
 | Visit site=reservationday.com | 4 |
-| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
 |  Condé Nast TravelerVisit site=cntraveler.com | 4 |
 |  Fodor's TravelVisit site=fodors.com | 4 |
@@ -159,6 +159,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
 | Featured in The Best Spa Hotels to Book in Budapest, HungaryVisit site=theculturetrip.com | 2 |
 | Featured in The 17 best boutique hotels in High Tatras – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
-| for Locanda la Pieve B&B - Vicino a Saturnia, rigenerarsi a Ottobre; Relax, Terme e Sagre....=locandalapieve.it | 1 |
-| for Agriturismo Ca' Giulietta=cagiulietta.it | 1 |
-| Official site€126 with taxes + feesNightly base priceNightly price with taxes + feesStay tot=webhooks.amenitiz.io | 1 |
+| for Casale Sterpeti=casalesterpeti.it | 1 |
+| Michelin Guide Hotels€170 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees=guide.michelin.com | 1 |
+| Booking.com€172 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€154€154€1=booking.com | 1 |
