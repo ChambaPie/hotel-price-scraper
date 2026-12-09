@@ -1,4 +1,10 @@
-19:43:06 Hotel Chesa Staila 2027-01-19: not in the answer ([])
-19:43:28 Hotel Chesa Staila 2027-07-20: not in the answer ([])
-19:43:49 Hotel Orchidea 2027-04-09: not in the answer ([])
-20:12:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 126, 'priced': 49, 'available': 35, 'errors': 0, 'missing': 77, 'stored_nights': 1261, 'ids_coverage': '1261/1500'}
+23:32:54 Casa Angelina 2027-01-19: not in the answer ([])
+23:33:19 Auditorium Rooms 2027-01-22: not in the answer ([])
+23:33:42 Auditorium Rooms 2027-07-23: not in the answer ([])
+23:39:55 Alexandra Plaza 2027-09-20: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=696
+23:54:50 Hotel Chalet S - Dolomites Des 2027-07-19: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=333
+00:03:08 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 110, 'priced': 39, 'available': 16, 'errors': 2, 'missing': 71, 'stored_nights': 1251, 'ids_coverage': '1261/1500'}
