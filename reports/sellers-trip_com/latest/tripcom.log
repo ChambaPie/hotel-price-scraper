@@ -1,7 +1,10 @@
-11:05:18 B&B Il Pavone 2026-12-27: not in the answer ([])
-11:05:40 B&B Il Pavone 2027-06-27: not in the answer ([])
-11:06:02 Monastero Santa Rosa Hotel & S 2026-12-30: not in the answer ([])
-11:31:49 Alpeiner - Nature Resort Tirol 2027-03-24: Page.goto: Timeout 60000ms exceeded.
+14:56:28 Hotel Nesslerhof 2026-12-22: not in the answer ([])
+14:56:50 Hotel Nesslerhof 2027-06-22: not in the answer ([])
+14:57:54 Natur- Und Wellnesshotel Höfle 2027-06-24: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
-11:35:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 123, 'priced': 51, 'available': 28, 'errors': 1, 'missing': 72, 'stored_nights': 1259, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
+14:58:17 Hotel Babymio 2027-03-12: not in the answer ([])
+15:20:44 Hotel Freigold 4-Sterne-Superi 2027-03-31: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
+15:26:28 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 52, 'available': 24, 'errors': 2, 'missing': 68, 'stored_nights': 1260, 'ids_coverage': '1261/1500'}
