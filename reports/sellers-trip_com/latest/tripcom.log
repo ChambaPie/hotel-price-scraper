@@ -1,10 +1,4 @@
-14:56:28 Hotel Nesslerhof 2026-12-22: not in the answer ([])
-14:56:50 Hotel Nesslerhof 2027-06-22: not in the answer ([])
-14:57:54 Natur- Und Wellnesshotel Höfle 2027-06-24: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
-14:58:17 Hotel Babymio 2027-03-12: not in the answer ([])
-15:20:44 Hotel Freigold 4-Sterne-Superi 2027-03-31: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
-15:26:28 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 52, 'available': 24, 'errors': 2, 'missing': 68, 'stored_nights': 1260, 'ids_coverage': '1261/1500'}
+18:47:33 Castello di Monterado 2026-12-14: not in the answer ([])
+18:48:00 La Rosa Gialla Bio Apartments  2027-09-15: not in the answer ([])
+18:48:22 Hotel Waldhof 2026-12-23: not in the answer ([])
+19:17:19 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 132, 'priced': 60, 'available': 36, 'errors': 0, 'missing': 72, 'stored_nights': 1268, 'ids_coverage': '1261/1500'}
