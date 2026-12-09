@@ -1,37 +1,37 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 534/1500; official site listed for 279, website address known for 760.
+Checked 152 of 300 due (9 with a list of sellers); coverage 543/1500; official site listed for 284, website address known for 765.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 410 |
-| Priceline | 316 |
-| Expedia | 313 |
-| Hotels.com | 304 |
-| Super.com | 290 |
-| Official site | 279 |
+| Booking.com | 417 |
+| Priceline | 320 |
+| Expedia | 316 |
+| Hotels.com | 307 |
+| Super.com | 292 |
+| Official site | 284 |
 | Travelocity.com | 267 |
 | Orbitz.com | 238 |
 | CheapTickets.com | 237 |
-| Agoda | 228 |
-| Trip.com | 226 |
+| Agoda | 231 |
+| Trip.com | 228 |
 | Hotel Booking Zone | 217 |
-| Bluepillow.com | 213 |
-| Etrip.net | 210 |
-| eDreams | 208 |
-| Vio.com | 192 |
+| Bluepillow.com | 215 |
+| Etrip.net | 211 |
+| eDreams | 210 |
+| Vio.com | 195 |
 | Tripadvisor.com | 172 |
-| goseek.com | 169 |
-| dealbase.com | 156 |
-| Reserving | 138 |
-| Qantas Hotels | 138 |
-| trivago DEALS | 123 |
+| goseek.com | 170 |
+| dealbase.com | 158 |
+| Reserving | 140 |
+| Qantas Hotels | 139 |
+| trivago DEALS | 124 |
 | TravelUp | 105 |
 | Evendo | 103 |
 | Traveluro | 93 |
 | Kiwi.com | 91 |
-| Wego.com | 87 |
-| Clicktrip.com | 76 |
+| Wego.com | 89 |
+| Clicktrip.com | 77 |
 | Closest Hotel | 69 |
 | Stayforlong | 64 |
 | KAYAK.com | 63 |
@@ -44,16 +44,16 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 534/1500; official site 
 | Best Hotel Deals | 37 |
 | HolidayCheck.at | 35 |
 | HomeToGo | 33 |
+| Prestigia.com | 29 |
 | Skyscanner | 28 |
 | Reservation Day | 28 |
-| Prestigia.com | 28 |
 | Tablet Hotels | 27 |
 | Bookhotel.direct | 26 |
-| Tripening Hotels | 23 |
+| Tripening Hotels | 25 |
 | Michelin Guide Hotels | 22 |
-| BusinessHotels.com | 17 |
+| BusinessHotels.com | 18 |
 | HolidayCheck.de | 15 |
-| Bed-and-Breakfast.it | 14 |
+| Bed-and-Breakfast.it | 15 |
 | Hotelsnest.com | 14 |
 | mrandmrssmith.com | 14 |
 | upps | 12 |
@@ -62,9 +62,9 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 534/1500; official site 
 | trivago.com | 7 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
+| hutchgo (Hutchison Travel Limited) | 5 |
 | müv AI | 4 |
 | Agriturismo.farm | 4 |
-| hutchgo (Hutchison Travel Limited) | 4 |
 | Design Hotels | 4 |
 | Halalbooking.com | 3 |
 | Szallas.hu | 3 |
@@ -88,16 +88,16 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=h-en.reserving.com | 36 |
 | Visit site=cheaptickets.com | 30 |
 | Visit site=super.com | 19 |
-| Visit site=clicktrip.com | 18 |
+| Visit site=clicktrip.com | 19 |
 | Visit site=hotelscombined.com | 15 |
-| Visit site=agoda.com | 14 |
+| Visit site=agoda.com | 15 |
 | Visit site=deals.etrip.net | 13 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
 | Visit site=deals.dealbase.com | 12 |
 | Visit site=priceline.com | 10 |
-| Visit site=deals.tripening.com | 8 |
+| Visit site=deals.tripening.com | 10 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
