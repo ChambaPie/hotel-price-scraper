@@ -1,10 +1,4 @@
-03:23:55 Berg & Spa Hotel Urslauerhof 2027-03-17: not in the answer ([])
-03:24:17 Berg & Spa Hotel Urslauerhof 2027-09-15: not in the answer ([])
-03:24:40 Hotel Bergkristall 2027-04-05: not in the answer ([])
-03:41:29 Hotel Romance 2027-09-29: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=345
-03:49:08 The Mozart Prague 2027-06-19: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
-03:54:16 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 158, 'priced': 94, 'available': 66, 'errors': 2, 'missing': 64, 'stored_nights': 1302, 'ids_coverage': '1261/1500'}
+07:15:11 Hotel Supetar 2027-01-23: not in the answer ([])
+07:15:35 Villa Nora Hvar 2027-01-01: not in the answer ([])
+07:15:57 Villa Nora Hvar 2027-07-02: not in the answer ([])
+07:45:03 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 24, 'available': 10, 'errors': 0, 'missing': 78, 'stored_nights': 1232, 'ids_coverage': '1261/1500'}
