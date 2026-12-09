@@ -1,4 +1,7 @@
-07:15:11 Hotel Supetar 2027-01-23: not in the answer ([])
-07:15:35 Villa Nora Hvar 2027-01-01: not in the answer ([])
-07:15:57 Villa Nora Hvar 2027-07-02: not in the answer ([])
-07:45:03 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 24, 'available': 10, 'errors': 0, 'missing': 78, 'stored_nights': 1232, 'ids_coverage': '1261/1500'}
+11:05:18 B&B Il Pavone 2026-12-27: not in the answer ([])
+11:05:40 B&B Il Pavone 2027-06-27: not in the answer ([])
+11:06:02 Monastero Santa Rosa Hotel & S 2026-12-30: not in the answer ([])
+11:31:49 Alpeiner - Nature Resort Tirol 2027-03-24: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
+11:35:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 123, 'priced': 51, 'available': 28, 'errors': 1, 'missing': 72, 'stored_nights': 1259, 'ids_coverage': '1261/1500'}
