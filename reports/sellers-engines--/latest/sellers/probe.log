@@ -1,54 +1,56 @@
-18:05:05 engines: 1006 watched hotels with an official website
+19:55:30 engines: 1018 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-1006 of 1500 watched hotels have an official website in OpenStreetMap; 874 answered.
+1018 of 1500 watched hotels have an official website in OpenStreetMap; 922 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 406 |
-| simplebooking | 102 |
+| (not recognised) | 428 |
+| simplebooking | 110 |
+| synxis | 66 |
 | seekda | 65 |
-| synxis | 62 |
 | d_edge | 33 |
-| bookingexpert | 24 |
-| vertical_booking | 23 |
-| blastness | 17 |
+| bookingexpert | 28 |
+| vertical_booking | 25 |
+| blastness | 18 |
 | hotelnetsolutions | 12 |
-| wubook | 10 |
+| ericsoft | 12 |
+| wubook | 11 |
+| krossbooking | 10 |
 | easybooking | 9 |
-| casablanca | 9 |
 | bookassist | 9 |
-| krossbooking | 9 |
+| feratel | 8 |
+| casablanca | 8 |
 | octorate | 8 |
-| ericsoft | 8 |
-| feratel | 7 |
 | siteminder | 7 |
 | dirs21 | 7 |
 | mews | 7 |
 | reservit | 6 |
+| scidoo | 6 |
 | capcorn | 4 |
 | zimres | 4 |
 | passepartout | 4 |
 | iperbooking | 4 |
-| scidoo | 4 |
 | cloudbeds | 2 |
 | smoobu | 2 |
-| slope | 2 |
 | bedzzle | 2 |
 | mirai | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
 | apaleo | 1 |
+| slope | 1 |
 | profitroom | 1 |
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 7
+- secure-reservation.cloud: 8
+- book2.nozio.com: 4
 - booking.ireservation.it: 3
-- book2.nozio.com: 3
 - hospitality-guest.teamsystem.cloud: 3
+- secure.bookingevolution.com: 2
+- bookingsuedtirol.com: 2
 - reservations.fontanellestate.com: 2
 - vio.com: 1
 - fideliobooking.at: 1
@@ -71,6 +73,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - reservierung-thermal.reduce.at: 1
 - shop.holzleiten.at: 1
 - schlosshotel.samera.one: 1
+- booking.sonne-ischgl.at: 1
 - s003740.officialbookings.com: 1
 - booking.hotel-kristberg.at: 1
 - booking.haldenhof.at: 1
@@ -82,9 +85,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
 - booking.schluessel-beckenried.ch: 1
-- spa.parkhotel-vitznau.ch: 1
-- bookings.balances.ch: 1
-- booking.viatocrs.de: 1
 
-Sites not answering 200: 403 x51, 202 x39, 503 x10, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, 404 x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x3, error: [Errno 101] Network is unreachable x2
+Sites not answering 200: 403 x51, 503 x10, 404 x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: timed out x3, error: [Errno 101] Network is unreachable x2, error: [Errno -2] Name or service not known x2
 
