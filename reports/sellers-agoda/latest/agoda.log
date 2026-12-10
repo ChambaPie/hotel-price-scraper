@@ -1,16 +1,2 @@
-06:31:35 city 75947 2027-03-18: citySearch HTTP 500: <HTML><HEAD>
-<TITLE>Internal Server Error</TITLE>
-</HEAD><BODY>
-<H1>Internal Server Error - Read</H1>
-The server encountered an internal error or misconfiguration and was unable t
-06:31:35 city 75947 2027-06-17: citySearch HTTP 500: <HTML><HEAD>
-<TITLE>Internal Server Error</TITLE>
-</HEAD><BODY>
-<H1>Internal Server Error - Read</H1>
-The server encountered an internal error or misconfiguration and was unable t
-06:31:43 took a fresh request from Agoda's page (1)
-06:43:30 city 75881 2026-12-17: citySearch HTTP 504: <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>
-An error occurred while processing your request.<p>
-Reference&#32;&#35;221&#46;116bdc17&#46;1796884890&#46;91aa2c98
-<P>https&#58;&#47
-06:49:57 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 869, 'priced': 801, 'available': 242, 'errors': 3, 'available_by_lead': {'0-30 days': [105, 200], '91-180 days': [88, 200], '181-365 days': [49, 401]}, 'cities': '310 with mapped hotels', 'stored_nights': 11175, 'ids_coverage': '661/1500'}
+10:31:02 city 11692 2026-12-17: citySearch HTTP 500: {"errors":[{"message":"Exception in component : ShardSQL message : Future has timed out after 500 milliseconds and exceptionMessage: Future has timed out after 500 milliseconds "}
+10:38:49 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 871, 'priced': 803, 'available': 234, 'errors': 1, 'available_by_lead': {'0-30 days': [102, 200], '91-180 days': [90, 201], '181-365 days': [42, 402]}, 'cities': '310 with mapped hotels', 'stored_nights': 11177, 'ids_coverage': '661/1500'}
