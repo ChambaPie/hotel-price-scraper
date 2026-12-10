@@ -1,7 +1,7 @@
-22:01:53 {"due": 32, "done": 32, "photon_calls": 17, "photon_errors": 0, "status": {"confirmed": 847, "listing only": 647, "check": 4, "corrected": 2}, "source": {"osm": 748, "listing": 651, "photon": 101}, "coverage": "1500/1500"}
+01:02:24 {"due": 0, "done": 0, "photon_calls": 0, "photon_errors": 0, "status": {"confirmed": 847, "listing only": 647, "check": 4, "corrected": 2}, "source": {"osm": 748, "listing": 651, "photon": 101}, "coverage": "1500/1500"}
 ## Hotel positions
 
-Located 32 of 32 due; coverage 1500/1500. Status: confirmed 847, listing only 647, check 4, corrected 2. Source: osm 748, listing 651, photon 101. Photon searches 17 (0 failed).
+Located 0 of 0 due; coverage 1500/1500. Status: confirmed 847, listing only 647, check 4, corrected 2. Source: osm 748, listing 651, photon 101. Photon searches 0 (0 failed).
 
 Moved furthest from the listed position:
 

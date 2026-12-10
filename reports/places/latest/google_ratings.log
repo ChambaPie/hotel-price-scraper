@@ -1,29 +1,118 @@
-22:42:02 Wellnessresidenz Alpenrose: 4.8 (1200) sim 1.0, 21 cards
-22:42:11 Hotel Rita: 4.9 (560) sim 1.0, 17 cards
-22:42:20 Bergergut: - (-) sim 0.0, 0 cards
-22:42:29 Hotel Guglwald: 4.8 (1400) sim 1.0, 22 cards
-22:42:38 Hotel Clementin: 4.6 (379) sim 0.9, 22 cards
-22:42:47 NH Collection Heidelberg: 4.4 (2800) sim 1.0, 18 cards
-22:42:56 Villa Ivy: - (-) sim 0.588, 12 cards
-22:43:06 B&B Borgo Antico Sappada: 4.9 (153) sim 1.0, 18 cards
-22:43:15 B&B Le Coccole: 4.9 (433) sim 1.0, 21 cards
-22:43:24 La Scuola Guesthouse: 4.8 (153) sim 1.0, 20 cards
-22:43:34 Garda Life: 4.9 (819) sim 0.9, 23 cards
-22:43:43 Buonenotti B&B: - (-) sim 0.0, 0 cards
-22:43:52 Casale Fusco: 4.8 (248) sim 0.9, 21 cards
-22:44:02 Locanda al Colle: - (-) sim 0.0, 0 cards
-22:44:12 Podere Del Priorato: 4.9 (207) sim 1.0, 22 cards
-22:44:22 Suites Trastevere: 4.7 (241) sim 1.0, 17 cards
-22:44:32 Pozzamanigoni: - (-) sim 0.0, 0 cards
-22:44:43 Granvara Relais & Spa Hotel: 4.9 (315) sim 1.0, 18 cards
-22:44:52 Cavallino Bianco Family Spa Grand Hotel: 4.8 (1300) sim 1.0, 21 cards
-22:45:03 UNIVERSAL HOTEL & HOMES: 4.8 (447) sim 0.9, 22 cards
-22:45:20 Parkhotel Holzner: - (-) sim 0.0, 0 cards
-22:45:37 Villa Enrica Feel good Hotel: - (-) sim 0.0, 0 cards
-22:45:54 Hotel Hohenwart: 4.8 (392) sim 1.0, 23 cards
-22:46:03 Hotel Sonnbichl: 3.8 (25) sim 1.0, 21 cards
-22:46:12 Panoramahotel Am Sonnenhang: 4.8 (259) sim 1.0, 18 cards
-22:46:20 Casa Museo Palazzo Valenti Gonzaga: 4.5 (92) sim 1.0, 19 cards
-22:46:33 Hotel Helvetia Thermal SPA: 4.6 (1700) sim 1.0, 22 cards
-22:46:50 Hotel Miramalfi: - (-) sim 0.0, 0 cards
-22:46:52 google ratings: {'due': 28, 'checked': 28, 'found': 20, 'also_filled': 8, 'errors': 0, 'coverage': '1235/1500'}
+01:05:52 Hotel Garni Pension Hubertus: - (-) sim 0.0, 0 cards
+01:06:00 Barry Memle Lakeside Resort: 4.7 (2800) sim 0.9, 18 cards
+01:06:09 Family & Sport Resort Brennseehof: - (-) sim 0.0, 0 cards
+01:06:17 Almwellness-Resort Tuffbad: - (-) sim 0.0, 0 cards
+01:06:25 Strasserwirt - Ansitz zu Tirol: - (-) sim 0.0, 0 cards
+01:06:34 Hotel Kristall: - (-) sim 0.444, 18 cards
+01:06:42 Hotel Schutterhof: - (-) sim 0.0, 0 cards
+01:06:51 POP-UP LIVING Zell am See: 4.4 (454) sim 1.0, 17 cards
+01:07:00 Hotel Berner Zell am See: 4.4 (474) sim 1.0, 18 cards
+01:07:09 Alpinresort ValSaa - Adults Only: - (-) sim 0.0, 0 cards
+01:07:17 Rosentalerhof Hotel & Apartments: - (-) sim 0.0, 0 cards
+01:07:26 Sophie Terrace Hotel: 4.9 (433) sim 1.0, 18 cards
+01:07:36 Singer Palace Hotel Roma: 4.5 (984) sim 1.0, 18 cards
+01:07:45 Inn Urbe Colosseo B&b: 4.7 (179) sim 0.9, 18 cards
+01:07:53 Lifestyle Suites Rome: 4.7 (230) sim 1.0, 23 cards
+01:08:03 Hotel Santa Maria: 4.9 (1300) sim 1.0, 21 cards
+01:08:11 LHV Residenza San Vito: - (-) sim 0.0, 0 cards
+01:08:20 Casa Gregorio Culinary Holiday Vacations: - (-) sim 0.407, 16 cards
+01:08:29 Hotel Excelsior Planet: 4.7 (7) sim 1.0, 17 cards
+01:08:38 Les Neiges d'Antan: - (-) sim 0.0, 0 cards
+01:08:47 Be Mate Torino Centro: 4.9 (349) sim 1.0, 18 cards
+01:08:56 La Maison Du Pont Relais | B&B Hotel: - (-) sim 0.667, 17 cards
+01:09:05 Relais du Paradis Chambres d'Hotes e B&B: - (-) sim 0.0, 0 cards
+01:09:14 Gran Baita Hotel & Wellness Resort: - (-) sim 0.684, 20 cards
+01:09:23 Hotel Corallo Sorrento: 4.4 (314) sim 1.0, 18 cards
+01:09:32 Hotel Caravel Sorrento: 4.3 (36) sim 0.9, 18 cards
+01:09:41 Romantic Relais Sorrento: 4.6 (63) sim 1.0, 18 cards
+01:09:50 Divina Costiera: 4.6 (991) sim 1.0, 18 cards
+01:09:59 Holidays Fico d'India: - (-) sim 0.37, 16 cards
+01:10:08 Albadamare Boutique Hotel: 4.8 (778) sim 0.9, 17 cards
+01:10:16 L'Ariana Isole Eolie - UNA Esperienze: - (-) sim 0.0, 0 cards
+01:10:25 Boutique Hotel Townhouse 27: - (-) sim 0.0, 0 cards
+01:10:33 Hotel Mint: - (-) sim 0.0, 0 cards
+01:10:42 Barbo Palace Apartments and Rooms: - (-) sim 0.0, 0 cards
+01:10:50 Dvor Tacen Bed and Breakfast: - (-) sim 0.0, 0 cards
+01:10:59 Hotel Danubia Gate Bratislava: - (-) sim 0.615, 17 cards
+01:11:08 Kontakt Wellness Hotel: 4.0 (730) sim 1.0, 18 cards
+01:11:17 B&B A Picture of Rome: - (-) sim 0.0, 0 cards
+01:11:26 My Bed Vatican Museum: - (-) sim 0.0, 0 cards
+01:11:35 Sportpension Aichholzer: - (-) sim 0.529, 17 cards
+01:11:44 MoaAlm Mountain Retreat: - (-) sim 0.545, 17 cards
+01:11:52 Pension St. Georg: - (-) sim 0.286, 18 cards
+01:12:00 Seehotel Enzian: - (-) sim 0.0, 0 cards
+01:12:08 Genießerhotel Die Forelle: - (-) sim 0.0, 0 cards
+01:12:17 Biohotel Daberer: - (-) sim 0.444, 22 cards
+01:12:25 Hotel Hochschober: - (-) sim 0.0, 0 cards
+01:12:34 Hotel Zinnkruegl: - (-) sim 0.429, 18 cards
+01:12:44 Bliem's Familienhotel: - (-) sim 0.4, 17 cards
+01:12:53 Hotel Annelies: 4.7 (207) sim 1.0, 18 cards
+01:13:02 THERESA Wellness Geniesser Hotel: - (-) sim 0.5, 18 cards
+01:13:10 Kinder- & Gletscherhotel Hintertuxerhof: - (-) sim 0.0, 0 cards
+01:13:19 Hotel Alpin Spa Tuxerhof: - (-) sim 0.537, 18 cards
+01:13:29 Hotel Alpenjuwel Jager 4*S: - (-) sim 0.514, 17 cards
+01:13:37 Auenhotel: - (-) sim 0.0, 0 cards
+01:13:45 Sporthotel Kirchler: - (-) sim 0.0, 0 cards
+01:13:53 Das Alois: - (-) sim 0.0, 0 cards
+01:14:01 Gardenhotel Crystal: - (-) sim 0.0, 0 cards
+01:14:10 Hotel Sacher Salzburg: - (-) sim 0.0, 0 cards
+01:14:19 Hotel Muhr: - (-) sim 0.182, 18 cards
+01:14:27 Biohotel Rastbichlhof: - (-) sim 0.0, 0 cards
+01:14:36 Hotel Garni Frohnatur: - (-) sim 0.429, 18 cards
+01:14:44 Hotel Kristall - Adults Only: - (-) sim 0.0, 0 cards
+01:14:53 Alpine Resort Goies Superior: - (-) sim 0.0, 0 cards
+01:15:02 Hotel Toalstock: 4.9 (409) sim 0.9, 21 cards
+01:15:11 LARET Private Boutique Hotel: - (-) sim 0.353, 18 cards
+01:15:19 Alpinhotel Monte ***superior: - (-) sim 0.0, 0 cards
+01:15:27 Hotel der Engel: - (-) sim 0.0, 0 cards
+01:15:36 Hotel Freigold ****Superior: - (-) sim 0.0, 0 cards
+01:15:44 Romantik Hotel Verwall: - (-) sim 0.0, 0 cards
+01:15:53 Hotel Garni Schneider: - (-) sim 0.643, 21 cards
+01:16:02 Hotel Theodul: - (-) sim 0.4, 17 cards
+01:16:11 Hotel Auenhof: 4.7 (85) sim 1.0, 20 cards
+01:16:19 Hotel Mohnenfluh: 4.6 (626) sim 1.0, 20 cards
+01:16:28 Alpenhotel Heimspitze: - (-) sim 0.524, 17 cards
+01:16:36 Das Naturhotel Chesa Valisa: - (-) sim 0.0, 0 cards
+01:16:45 Hotel Kaiserhof Wien: 4.8 (1500) sim 1.0, 22 cards
+01:16:54 Boutiquehotel Das Tyrol: - (-) sim 0.526, 18 cards
+01:17:03 Krone In Au: - (-) sim 0.5, 18 cards
+01:17:12 Park Hyatt Vienna: 4.7 (2900) sim 1.0, 21 cards
+01:17:21 Buxbaum Boutique Hotel: 4.1 (320) sim 0.741, 18 cards
+01:17:31 Hotel Capricorno: 4.7 (675) sim 1.0, 22 cards
+01:17:40 Villa Cardak: 4.8 (249) sim 1.0, 22 cards
+01:17:48 Hotel Garni Chesa Mulin: 4.8 (128) sim 1.0, 21 cards
+01:17:57 Hotel Chesa Rosatsch - Home of Food: - (-) sim 0.0, 0 cards
+01:18:06 Carlton Hotel St. Moritz: 4.3 (2000) sim 1.0, 18 cards
+01:18:14 Romantik Hotel Schweizerhof & Spa: - (-) sim 0.533, 22 cards
+01:18:22 Märchenhotel: - (-) sim 0.0, 0 cards
+01:18:32 25hours Hotel Zurich Langstrasse: 4.5 (3600) sim 1.0, 22 cards
+01:18:41 Art Deco Hotel Montana: 4.7 (2300) sim 1.0, 21 cards
+01:18:50 Hotel Bettmerhof: - (-) sim 0.516, 16 cards
+01:18:58 Hotel Slalom: - (-) sim 0.0, 0 cards
+01:19:07 Hotel Waldhaus: - (-) sim 0.625, 17 cards
+01:19:15 Wellness & Spa Pirmin Zurbriggen: - (-) sim 0.0, 0 cards
+01:19:24 Eiger Murren Swiss Quality Hotel: - (-) sim 0.629, 18 cards
+01:19:33 Panorama Ski Lodge: - (-) sim 0.516, 17 cards
+01:19:42 Silvana Mountain Hotel: 4.7 (291) sim 1.0, 20 cards
+01:19:52 LeCrans Hotel & Spa: - (-) sim 0.5, 18 cards
+01:20:00 La Reserve - Hotel, Spa And Villa: - (-) sim 0.69, 19 cards
+01:20:10 HOLIDAY HOME - Pension: - (-) sim 0.4, 18 cards
+01:20:18 Revelton Studios Prague: - (-) sim 0.0, 0 cards
+01:20:27 Mosaic House Design Hotel: - (-) sim 0.0, 0 cards
+01:20:36 Fleur De Lis Hotel: - (-) sim 0.0, 0 cards
+01:20:44 Hotel Cube: - (-) sim 0.0, 0 cards
+01:20:52 Residence Karolina - Prague City Apartme: - (-) sim 0.0, 0 cards
+01:21:01 BoHo Prague Hotel - Small Luxury Hotels : - (-) sim 0.0, 0 cards
+01:21:09 Kings Court Prague Deluxe Hotel: - (-) sim 0.0, 0 cards
+01:21:19 Innside Prague: - (-) sim 0.65, 23 cards
+01:21:28 Hotel Schwaiger: - (-) sim 0.37, 18 cards
+01:21:37 Bed and Breakfast Zeevat: - (-) sim 0.286, 18 cards
+01:21:45 Panorama Allgäu Spa Resort: - (-) sim 0.533, 18 cards
+01:21:54 Alpenhotel Zechmeisterlehen: - (-) sim 0.0, 0 cards
+01:22:03 Das König Ludwig: 4.7 (1800) sim 1.0, 21 cards
+01:22:11 Wellness & Naturresort Reischlhof: - (-) sim 0.0, 0 cards
+01:22:20 Hotel Restaurant VILLINO: - (-) sim 0.686, 18 cards
+01:22:29 Hotel Drei Raben: - (-) sim 0.0, 0 cards
+01:22:37 Historikhotel Gotisches Haus: - (-) sim 0.0, 0 cards
+01:22:46 Neumühle Resort & Spa: - (-) sim 0.364, 18 cards
+01:22:48 google ratings: {'due': 119, 'checked': 117, 'found': 31, 'also_filled': 46, 'errors': 0, 'coverage': '1268/1500'}
