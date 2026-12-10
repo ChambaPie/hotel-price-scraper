@@ -1,55 +1,55 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 548/1500; official site listed for 285, website address known for 761.
+Checked 127 of 282 due (6 with a list of sellers); coverage 554/1500; official site listed for 288, website address known for 766.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 422 |
-| Priceline | 322 |
-| Expedia | 319 |
-| Hotels.com | 309 |
-| Super.com | 292 |
-| Official site | 285 |
-| Travelocity.com | 268 |
-| Orbitz.com | 239 |
-| CheapTickets.com | 238 |
-| Agoda | 231 |
-| Trip.com | 229 |
-| Bluepillow.com | 218 |
-| Hotel Booking Zone | 217 |
-| eDreams | 212 |
+| Booking.com | 426 |
+| Priceline | 327 |
+| Expedia | 321 |
+| Hotels.com | 311 |
+| Super.com | 293 |
+| Official site | 288 |
+| Travelocity.com | 270 |
+| Orbitz.com | 241 |
+| CheapTickets.com | 240 |
+| Agoda | 234 |
+| Trip.com | 231 |
+| Bluepillow.com | 222 |
+| Hotel Booking Zone | 220 |
+| eDreams | 214 |
 | Etrip.net | 211 |
 | Vio.com | 195 |
-| Tripadvisor.com | 173 |
+| Tripadvisor.com | 175 |
 | goseek.com | 170 |
-| dealbase.com | 158 |
-| Reserving | 142 |
-| Qantas Hotels | 139 |
+| dealbase.com | 160 |
+| Reserving | 143 |
+| Qantas Hotels | 141 |
 | trivago DEALS | 125 |
 | TravelUp | 105 |
 | Evendo | 103 |
+| Wego.com | 93 |
 | Traveluro | 93 |
-| Wego.com | 92 |
 | Kiwi.com | 91 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
+| KAYAK.com | 64 |
 | Stayforlong | 64 |
-| KAYAK.com | 63 |
 | klook | 62 |
-| momondo.com | 60 |
+| momondo.com | 61 |
 | Catchit.com | 56 |
 | Hotelscombined.com | 54 |
-| ZenHotels.com | 53 |
+| ZenHotels.com | 54 |
 | CHECK24.de | 43 |
-| Best Hotel Deals | 37 |
+| Best Hotel Deals | 38 |
 | HolidayCheck.at | 35 |
 | HomeToGo | 33 |
+| Skyscanner | 29 |
 | Prestigia.com | 29 |
-| Skyscanner | 28 |
+| Tripening Hotels | 28 |
 | Reservation Day | 28 |
 | Tablet Hotels | 27 |
 | Bookhotel.direct | 26 |
-| Tripening Hotels | 25 |
 | Michelin Guide Hotels | 23 |
 | BusinessHotels.com | 18 |
 | Bed-and-Breakfast.it | 16 |
@@ -91,13 +91,13 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=clicktrip.com | 19 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
+| Visit site=deals.dealbase.com | 13 |
 | Visit site=deals.etrip.net | 13 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
-| Visit site=deals.dealbase.com | 12 |
-| Visit site=priceline.com | 10 |
-| Visit site=deals.tripening.com | 10 |
+| Visit site=deals.tripening.com | 12 |
+| Visit site=priceline.com | 11 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
@@ -120,6 +120,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=ibe.seekda.com | 3 |
 | uppsFree cancellation until 19 Dec, · Total per nightNightly price with taxes + feesNightly price with taxes + feesStay=upps.at | 2 |
 | Visit site=always.bookhotel.direct | 2 |
+| Featured in Top 20 Luxury Hotels in Dolomites - Sara Lind's Guide 2022Visit site=luxuryhotel.guru | 2 |
 | Super.com€110 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€100€100€110=super.com | 2 |
 | Featured in The 20 best boutique hotels in Strasbourg – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
 | Super.com€125 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€114€114€125=super.com | 2 |
@@ -161,4 +162,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The 17 best boutique hotels in High Tatras – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
 | for Casale Sterpeti=casalesterpeti.it | 1 |
 | Michelin Guide Hotels€170 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees=guide.michelin.com | 1 |
-| Booking.com€172 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€154€154€1=booking.com | 1 |
