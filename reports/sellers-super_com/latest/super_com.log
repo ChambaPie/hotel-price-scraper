@@ -1,7 +1,8 @@
-22:39:19 20 searches, 21 hotel-nights priced
-22:40:04 40 searches, 59 hotel-nights priced
-22:41:02 60 searches, 207 hotel-nights priced
-22:42:01 80 searches, 250 hotel-nights priced
-22:42:48 100 searches, 280 hotel-nights priced
-22:43:22 120 searches, 287 hotel-nights priced
-22:43:26 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 287, 'available': 287, 'errors': 0, 'stored_nights': 2773, 'ids_coverage': '596/1500'}
+02:29:49 id Villa Paganini B&B: not found RjbJZA9j Palm Gallery Hotel 0.07 km (2664 hotels in the area)
+02:30:34 21 searches, 8 hotel-nights priced
+02:31:24 41 searches, 120 hotel-nights priced
+02:33:00 61 searches, 405 hotel-nights priced
+02:33:50 81 searches, 418 hotel-nights priced
+02:34:21 101 searches, 434 hotel-nights priced
+02:35:04 121 searches, 451 hotel-nights priced
+02:35:06 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 121, 'priced': 451, 'available': 451, 'errors': 0, 'stored_nights': 2934, 'ids_coverage': '596/1500'}
