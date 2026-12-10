@@ -1,61 +1,61 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 127 of 282 due (6 with a list of sellers); coverage 554/1500; official site listed for 288, website address known for 766.
+Checked 147 of 155 due (7 with a list of sellers); coverage 561/1500; official site listed for 292, website address known for 776.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 426 |
-| Priceline | 327 |
-| Expedia | 321 |
-| Hotels.com | 311 |
+| Booking.com | 432 |
+| Priceline | 330 |
+| Expedia | 324 |
+| Hotels.com | 315 |
 | Super.com | 293 |
-| Official site | 288 |
-| Travelocity.com | 270 |
+| Official site | 292 |
+| Travelocity.com | 274 |
 | Orbitz.com | 241 |
 | CheapTickets.com | 240 |
-| Agoda | 234 |
-| Trip.com | 231 |
-| Bluepillow.com | 222 |
-| Hotel Booking Zone | 220 |
-| eDreams | 214 |
-| Etrip.net | 211 |
-| Vio.com | 195 |
-| Tripadvisor.com | 175 |
+| Agoda | 237 |
+| Trip.com | 233 |
+| Bluepillow.com | 225 |
+| Hotel Booking Zone | 221 |
+| eDreams | 216 |
+| Etrip.net | 212 |
+| Vio.com | 196 |
+| Tripadvisor.com | 178 |
 | goseek.com | 170 |
-| dealbase.com | 160 |
-| Reserving | 143 |
-| Qantas Hotels | 141 |
+| dealbase.com | 161 |
+| Reserving | 144 |
+| Qantas Hotels | 142 |
 | trivago DEALS | 125 |
-| TravelUp | 105 |
+| TravelUp | 106 |
 | Evendo | 103 |
-| Wego.com | 93 |
+| Wego.com | 94 |
 | Traveluro | 93 |
-| Kiwi.com | 91 |
+| Kiwi.com | 92 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
 | KAYAK.com | 64 |
 | Stayforlong | 64 |
-| klook | 62 |
+| klook | 63 |
 | momondo.com | 61 |
 | Catchit.com | 56 |
 | Hotelscombined.com | 54 |
 | ZenHotels.com | 54 |
-| CHECK24.de | 43 |
+| CHECK24.de | 44 |
 | Best Hotel Deals | 38 |
 | HolidayCheck.at | 35 |
 | HomeToGo | 33 |
+| Tripening Hotels | 31 |
 | Skyscanner | 29 |
+| Reservation Day | 29 |
 | Prestigia.com | 29 |
-| Tripening Hotels | 28 |
-| Reservation Day | 28 |
-| Tablet Hotels | 27 |
+| Tablet Hotels | 28 |
 | Bookhotel.direct | 26 |
 | Michelin Guide Hotels | 23 |
-| BusinessHotels.com | 18 |
+| BusinessHotels.com | 19 |
 | Bed-and-Breakfast.it | 16 |
 | HolidayCheck.de | 15 |
+| mrandmrssmith.com | 15 |
 | Hotelsnest.com | 14 |
-| mrandmrssmith.com | 14 |
 | upps | 12 |
 | CHECK24 | 12 |
 | Preferred Hotels & Resorts | 8 |
@@ -82,8 +82,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=accommodation.edreams.net | 59 |
-| Visit site=bluepillow.com | 42 |
+| Visit site=accommodation.edreams.net | 60 |
+| Visit site=bluepillow.com | 43 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=h-en.reserving.com | 36 |
 | Visit site=cheaptickets.com | 31 |
@@ -91,8 +91,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=clicktrip.com | 19 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
+| Visit site=deals.etrip.net | 14 |
 | Visit site=deals.dealbase.com | 13 |
-| Visit site=deals.etrip.net | 13 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
@@ -109,6 +109,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |  Condé Nast TravelerVisit site=cntraveler.com | 4 |
 |  Fodor's TravelVisit site=fodors.com | 4 |
 | Featured in The 20 best boutique hotels in Lake Geneva / Vaud – BoutiqueHotel.meVisit site=boutiquehotel.me | 4 |
+| Visit site=businesshotels.com | 3 |
 | Visit site=qantas.com | 3 |
 | Featured in The 8 Best Boutique Hotels in Rome (with Prices)Visit site=jetsetter.com | 3 |
 | Featured in The Best Spa Hotels in MilanVisit site=theculturetrip.com | 3 |
@@ -124,10 +125,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Super.com€110 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€100€100€110=super.com | 2 |
 | Featured in The 20 best boutique hotels in Strasbourg – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
 | Super.com€125 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€114€114€125=super.com | 2 |
-| Visit site=businesshotels.com | 2 |
 | HolidayCheck.deTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.de | 2 |
 | Featured in BEST GUIDE: Where to Stay on Amalfi Coast (with a map!)Visit site=misstourist.com | 2 |
 | Featured in The 20 best boutique hotels in Italy – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
+| Featured in 11 top hotels near the Pantheon, RomeVisit site=untolditaly.com | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total wi=book.krossbooking.com | 2 |
 | Super.com€192 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€176€176€192=super.com | 2 |
 | Featured in Rome Hotels near the Pantheon you will loveVisit site=mamalovesrome.com | 2 |
@@ -137,6 +138,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=agriturismo.farm | 2 |
 | Visit site=closesthotel.com | 2 |
 | Visit site=hotels-tracker.kiwi.com | 2 |
+| Featured in The Best Boutique Hotels to Book in MilanVisit site=theculturetrip.com | 2 |
 | Visit site=hometogo.com | 2 |
 | Visit site=hotels.com | 2 |
 | Visit site=api.cloudbeds.com | 2 |
@@ -160,5 +162,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
 | Featured in The Best Spa Hotels to Book in Budapest, HungaryVisit site=theculturetrip.com | 2 |
 | Featured in The 17 best boutique hotels in High Tatras – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
-| for Casale Sterpeti=casalesterpeti.it | 1 |
-| Michelin Guide Hotels€170 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees=guide.michelin.com | 1 |
