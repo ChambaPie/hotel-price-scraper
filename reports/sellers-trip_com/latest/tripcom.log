@@ -1,7 +1,10 @@
-13:07:53 Residenza Corte Antica B&B 2027-03-15: not in the answer ([])
-13:08:15 Residenza Corte Antica B&B 2027-09-13: not in the answer ([])
-13:08:37 B&B Fortuny 2027-04-20: not in the answer ([])
-13:11:52 Hotel Milu Florence 2027-08-03: Page.goto: Timeout 60000ms exceeded.
+16:58:06 Hotel Tritone Terme 2027-05-17: not in the answer ([])
+16:58:28 Hotel Tritone Terme 2027-11-15: not in the answer ([])
+16:59:04 Cascina Giardini 2027-03-12: not in the answer ([])
+17:07:12 Life Hotel 4 Superior 2027-10-10: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-13:37:40 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 209, 'priced': 151, 'available': 103, 'errors': 1, 'missing': 58, 'stored_nights': 1357, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=497
+17:12:27 Tourist Hotel 2027-09-14: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
+17:28:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 106, 'priced': 33, 'available': 14, 'errors': 2, 'missing': 73, 'stored_nights': 1239, 'ids_coverage': '1261/1500'}
