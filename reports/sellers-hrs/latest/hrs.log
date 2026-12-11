@@ -1,2 +1,4 @@
-16:57:34 took HRS's own hotel search from its results page
-17:07:18 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6006, 'available': 1283, 'errors': 0, 'stored_nights': 93769, 'ids_coverage': '935/1500'}
+20:48:43 id Une Campagne En Provence: not found 2573152 Campagne Carbonel 46.13 km
+20:48:47 id Hôtel Des Berges: not found 396929 Hotel Des Berges 280.04 km
+20:48:48 took HRS's own hotel search from its results page
+20:58:00 hrs: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 246, 'priced': 6006, 'available': 1286, 'errors': 0, 'stored_nights': 93209, 'ids_coverage': '934/1500'}
