@@ -1,16 +1,19 @@
-01:34:47 Hotel de l’Ours Preles 2027-10-04: not in the answer ([])
-01:35:10 Brunet - The Dolomites Resort 2027-04-12: not in the answer ([])
-01:35:40 Hotel Mirabello - Slow Hotel B 2027-07-07: not in the answer ([])
-01:42:23 Grand Hotel Kempinski High Tat 2027-04-22: Page.goto: Timeout 60000ms exceeded.
+05:26:14 Bellafiora Affittacamere 2027-04-06: not in the answer ([])
+05:26:36 Bellafiora Affittacamere 2027-10-05: not in the answer ([])
+05:26:58 Sonne Mellau - Feel Good Hotel 2027-04-23: not in the answer ([])
+05:29:10 Da Nonna Li Rooms and Breakfas 2027-06-07: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=403
-01:52:45 Das Achental Resort 2027-04-27: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=337
+05:38:20 Agriturismo Albafiorita 2027-03-10: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=966
-01:57:37 Hotel Freigold 4-Sterne-Superi 2027-04-11: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=696
+05:39:27 hotel bomonti Nürnberg West 2027-03-17: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
-02:03:14 Niedermair Nature Retreat 2027-06-10: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=311
+05:52:20 Le Hameau Albert 1er 2027-04-05: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=420
-02:04:33 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 39, 'available': 15, 'errors': 4, 'missing': 63, 'stored_nights': 1245, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=253
+05:56:09 Hotel Bareiss 2027-01-23: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=299
+05:56:17 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 123, 'priced': 65, 'available': 36, 'errors': 5, 'missing': 58, 'stored_nights': 1271, 'ids_coverage': '1261/1500'}
