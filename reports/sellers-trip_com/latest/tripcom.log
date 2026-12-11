@@ -1,19 +1,19 @@
-05:26:14 Bellafiora Affittacamere 2027-04-06: not in the answer ([])
-05:26:36 Bellafiora Affittacamere 2027-10-05: not in the answer ([])
-05:26:58 Sonne Mellau - Feel Good Hotel 2027-04-23: not in the answer ([])
-05:29:10 Da Nonna Li Rooms and Breakfas 2027-06-07: Page.goto: Timeout 60000ms exceeded.
+09:16:55 Alloggio Per Uso Turistico d'A 2027-03-15: not in the answer ([])
+09:17:17 Alloggio Per Uso Turistico d'A 2027-09-13: not in the answer ([])
+09:17:43 B&B A Picture of Rome 2027-08-31: not in the answer ([])
+09:20:12 Rome Armony Suites 2027-03-11: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=337
-05:38:20 Agriturismo Albafiorita 2027-03-10: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:21:58 A Peace of Rome B&B 2027-07-06: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=696
-05:39:27 hotel bomonti Nürnberg West 2027-03-17: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:31:39 The Inn at the Roman Forum Lux 2027-02-13: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=311
-05:52:20 Le Hameau Albert 1er 2027-04-05: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:35:09 A.Roma Lifestyle Hotel 2027-08-27: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=253
-05:56:09 Hotel Bareiss 2027-01-23: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:44:10 Cinqueterre Residence 2027-05-27: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=299
-05:56:17 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 123, 'priced': 65, 'available': 36, 'errors': 5, 'missing': 58, 'stored_nights': 1271, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=327
+09:46:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 145, 'priced': 91, 'available': 54, 'errors': 5, 'missing': 54, 'stored_nights': 1297, 'ids_coverage': '1261/1500'}
