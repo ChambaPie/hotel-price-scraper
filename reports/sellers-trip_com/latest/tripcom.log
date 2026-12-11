@@ -1,10 +1,12 @@
-16:58:06 Hotel Tritone Terme 2027-05-17: not in the answer ([])
-16:58:28 Hotel Tritone Terme 2027-11-15: not in the answer ([])
-16:59:04 Cascina Giardini 2027-03-12: not in the answer ([])
-17:07:12 Life Hotel 4 Superior 2027-10-10: Page.goto: Timeout 60000ms exceeded.
+20:48:40 id Une Campagne En Provence: ok 9710450 Une Campagne En Provence 0.01 km
+20:48:41 id Hôtel Des Berges: ok 10182774 Hotel des Berges, Restaurant G 0.02 km
+20:49:04 Milton Boutique Hotel - Adults 2026-12-31: not in the answer ([])
+20:49:26 Milton Boutique Hotel - Adults 2027-07-01: not in the answer ([])
+20:49:48 Hotel Sirenetta 2027-01-05: not in the answer ([])
+21:09:17 Hotel Saalbacher Hof 2026-12-17: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=497
-17:12:27 Tourist Hotel 2027-09-14: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
+21:10:40 Hotel Das Zwölferhaus 2027-06-02: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
-17:28:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 106, 'priced': 33, 'available': 14, 'errors': 2, 'missing': 73, 'stored_nights': 1239, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
+21:19:24 trip.com: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 100, 'priced': 26, 'available': 11, 'errors': 2, 'missing': 74, 'stored_nights': 1232, 'ids_coverage': '1261/1500'}
