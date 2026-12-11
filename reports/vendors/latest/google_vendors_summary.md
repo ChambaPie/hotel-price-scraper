@@ -1,40 +1,40 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 561/1500; official site listed for 292, website address known for 777.
+Checked 46 of 46 due (5 with a list of sellers); coverage 566/1500; official site listed for 297, website address known for 782.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 432 |
-| Priceline | 330 |
-| Expedia | 324 |
-| Hotels.com | 315 |
-| Super.com | 293 |
-| Official site | 292 |
-| Travelocity.com | 274 |
-| Orbitz.com | 241 |
-| CheapTickets.com | 240 |
+| Booking.com | 436 |
+| Priceline | 334 |
+| Expedia | 328 |
+| Hotels.com | 319 |
+| Official site | 297 |
+| Super.com | 296 |
+| Travelocity.com | 277 |
+| Orbitz.com | 244 |
+| CheapTickets.com | 243 |
 | Agoda | 237 |
-| Trip.com | 233 |
-| Bluepillow.com | 225 |
-| Hotel Booking Zone | 221 |
-| eDreams | 216 |
-| Etrip.net | 212 |
-| Vio.com | 196 |
-| Tripadvisor.com | 178 |
-| goseek.com | 170 |
-| dealbase.com | 161 |
-| Reserving | 144 |
+| Trip.com | 234 |
+| Bluepillow.com | 228 |
+| Hotel Booking Zone | 222 |
+| eDreams | 218 |
+| Etrip.net | 215 |
+| Vio.com | 199 |
+| Tripadvisor.com | 179 |
+| goseek.com | 173 |
+| dealbase.com | 164 |
+| Reserving | 146 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 106 |
 | Evendo | 103 |
 | Wego.com | 94 |
+| Kiwi.com | 94 |
 | Traveluro | 93 |
-| Kiwi.com | 92 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
+| Stayforlong | 65 |
 | KAYAK.com | 64 |
-| Stayforlong | 64 |
 | klook | 63 |
 | momondo.com | 61 |
 | Catchit.com | 56 |
@@ -43,27 +43,27 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 561/1500; official site 
 | CHECK24.de | 44 |
 | Best Hotel Deals | 38 |
 | HolidayCheck.at | 35 |
+| Tripening Hotels | 35 |
 | HomeToGo | 33 |
-| Tripening Hotels | 31 |
 | Skyscanner | 29 |
 | Reservation Day | 29 |
 | Prestigia.com | 29 |
 | Tablet Hotels | 28 |
 | Bookhotel.direct | 26 |
-| Michelin Guide Hotels | 23 |
+| Michelin Guide Hotels | 24 |
 | BusinessHotels.com | 19 |
 | Bed-and-Breakfast.it | 16 |
+| mrandmrssmith.com | 16 |
 | HolidayCheck.de | 15 |
-| mrandmrssmith.com | 15 |
 | Hotelsnest.com | 14 |
 | upps | 12 |
 | CHECK24 | 12 |
 | Preferred Hotels & Resorts | 8 |
-| trivago.com | 7 |
+| trivago.com | 8 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
+| müv AI | 5 |
 | hutchgo (Hutchison Travel Limited) | 5 |
-| müv AI | 4 |
 | Agriturismo.farm | 4 |
 | Design Hotels | 4 |
 | Halalbooking.com | 3 |
@@ -91,12 +91,12 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=clicktrip.com | 19 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
+| Visit site=deals.tripening.com | 15 |
 | Visit site=deals.etrip.net | 14 |
 | Visit site=deals.dealbase.com | 13 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
-| Visit site=deals.tripening.com | 12 |
 | Visit site=priceline.com | 11 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
@@ -121,6 +121,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=ibe.seekda.com | 3 |
 | uppsFree cancellation until 19 Dec, · Total per nightNightly price with taxes + feesNightly price with taxes + feesStay=upps.at | 2 |
 | Visit site=always.bookhotel.direct | 2 |
+| Featured in The Best Ski Resorts in Europe: 2021 Readers’ Choice AwardsVisit site=cntraveler.com | 2 |
+| Visit site=muvtravel.com | 2 |
 | Featured in Top 20 Luxury Hotels in Dolomites - Sara Lind's Guide 2022Visit site=luxuryhotel.guru | 2 |
 | Super.com€110 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€100€100€110=super.com | 2 |
 | Featured in The 20 best boutique hotels in Strasbourg – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
@@ -160,5 +162,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in The 6 Best Hotels in Prague for Incredible ViewsVisit site=fodors.com | 2 |
 | Featured in Top 20 Hotel Bars in Budapest - Ingrid Holm's Guide 2022Visit site=hotelbars.guide | 2 |
 | Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
-| Featured in The Best Spa Hotels to Book in Budapest, HungaryVisit site=theculturetrip.com | 2 |
-| Featured in The 17 best boutique hotels in High Tatras – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
