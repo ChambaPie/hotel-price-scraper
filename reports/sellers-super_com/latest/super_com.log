@@ -1,7 +1,10 @@
-16:58:46 20 searches, 7 hotel-nights priced
-16:59:23 40 searches, 22 hotel-nights priced
-17:00:17 60 searches, 42 hotel-nights priced
-17:01:01 80 searches, 63 hotel-nights priced
-17:01:42 100 searches, 79 hotel-nights priced
-17:02:29 120 searches, 90 hotel-nights priced
-17:02:32 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 90, 'available': 90, 'errors': 0, 'stored_nights': 2566, 'ids_coverage': '596/1500'}
+20:49:03 id Une Campagne En Provence: not found jbg62o1G Ecolodges En Provence 3.72 km (3 hotels in the area)
+20:49:03 id Hôtel Des Berges: not found    km (0 hotels in the area)
+20:49:58 22 searches, 23 hotel-nights priced
+20:50:31 42 searches, 31 hotel-nights priced
+20:51:20 62 searches, 42 hotel-nights priced
+20:51:56 area 84825 2027-09-11: search failed
+20:52:07 81 searches, 56 hotel-nights priced
+20:52:55 101 searches, 70 hotel-nights priced
+20:53:56 121 searches, 83 hotel-nights priced
+20:54:00 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 121, 'priced': 83, 'available': 83, 'errors': 1, 'stored_nights': 2558, 'ids_coverage': '595/1500'}
