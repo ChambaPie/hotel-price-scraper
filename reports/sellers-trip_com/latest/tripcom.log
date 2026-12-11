@@ -1,4 +1,16 @@
-21:44:07 Massoni Wine Relais 2027-04-09: not in the answer ([])
-21:44:29 Massoni Wine Relais 2027-10-08: not in the answer ([])
-21:44:51 Palazzo Ai Capitani 2027-04-05: not in the answer ([])
-22:14:23 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 126, 'priced': 50, 'available': 21, 'errors': 0, 'missing': 76, 'stored_nights': 1257, 'ids_coverage': '1261/1500'}
+01:34:47 Hotel de l’Ours Preles 2027-10-04: not in the answer ([])
+01:35:10 Brunet - The Dolomites Resort 2027-04-12: not in the answer ([])
+01:35:40 Hotel Mirabello - Slow Hotel B 2027-07-07: not in the answer ([])
+01:42:23 Grand Hotel Kempinski High Tat 2027-04-22: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=403
+01:52:45 Das Achental Resort 2027-04-27: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=966
+01:57:37 Hotel Freigold 4-Sterne-Superi 2027-04-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=370
+02:03:14 Niedermair Nature Retreat 2027-06-10: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=420
+02:04:33 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 39, 'available': 15, 'errors': 4, 'missing': 63, 'stored_nights': 1245, 'ids_coverage': '1261/1500'}
