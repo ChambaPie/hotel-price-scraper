@@ -1,7 +1,10 @@
-08:21:40 Ilot du Golf, BW Premier Colle 2027-08-10: not in the answer ([])
-08:22:12 Palais Saleya Boutique hôtel 2027-12-05: not in the answer ([])
-08:23:01 Les Aurochs 2027-04-21: not in the answer ([])
-08:32:21 NH Collection Heidelberg 2027-05-16: Page.goto: Timeout 60000ms exceeded.
+12:12:37 Beside the Vatican 2027-04-19: not in the answer ([])
+12:13:00 Beside the Vatican 2027-10-18: not in the answer ([])
+12:13:31 Assunta Domus 2027-09-29: not in the answer ([])
+12:15:39 Casa Arpinelli 2027-11-11: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=333
-08:51:14 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 165, 'priced': 102, 'available': 52, 'errors': 1, 'missing': 63, 'stored_nights': 1305, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+12:30:15 The Street Milano Duomo | a De 2027-02-07: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
+12:42:10 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 170, 'priced': 112, 'available': 80, 'errors': 2, 'missing': 58, 'stored_nights': 1315, 'ids_coverage': '1261/1500'}
