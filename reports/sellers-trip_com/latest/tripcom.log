@@ -1,19 +1,4 @@
-16:03:54 Al Porto di Lucca B&B 2027-07-14: not in the answer ([])
-16:04:22 B&B Guerrazzi 2027-01-05: not in the answer ([])
-16:04:45 B&B Guerrazzi 2027-07-06: not in the answer ([])
-16:07:01 Park Hotel Ai Cappuccini 2027-05-15: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=967
-16:10:02 Hôtel Bristol Genève 2027-08-18: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
-16:14:03 Hotel Gletschergarten 2027-10-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=314
-16:23:16 The Christiania Mountain Spa R 2027-09-03: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
-16:32:25 25Hours Hotel Zurich Langstras 2027-08-21: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
-16:33:26 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 159, 'priced': 107, 'available': 74, 'errors': 5, 'missing': 52, 'stored_nights': 1310, 'ids_coverage': '1261/1500'}
+19:54:30 Al Porto di Lucca B&B 2027-07-14: not in the answer ([])
+19:54:57 B&B Guerrazzi 2027-01-05: not in the answer ([])
+19:55:19 B&B Guerrazzi 2027-07-06: not in the answer ([])
+20:23:43 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 224, 'priced': 161, 'available': 123, 'errors': 0, 'missing': 63, 'stored_nights': 1364, 'ids_coverage': '1261/1500'}
