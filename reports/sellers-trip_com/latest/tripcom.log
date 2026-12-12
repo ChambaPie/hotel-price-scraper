@@ -1,10 +1,19 @@
-12:12:37 Beside the Vatican 2027-04-19: not in the answer ([])
-12:13:00 Beside the Vatican 2027-10-18: not in the answer ([])
-12:13:31 Assunta Domus 2027-09-29: not in the answer ([])
-12:15:39 Casa Arpinelli 2027-11-11: Page.goto: Timeout 60000ms exceeded.
+16:03:54 Al Porto di Lucca B&B 2027-07-14: not in the answer ([])
+16:04:22 B&B Guerrazzi 2027-01-05: not in the answer ([])
+16:04:45 B&B Guerrazzi 2027-07-06: not in the answer ([])
+16:07:01 Park Hotel Ai Cappuccini 2027-05-15: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-12:30:15 The Street Milano Duomo | a De 2027-02-07: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=967
+16:10:02 Hôtel Bristol Genève 2027-08-18: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
-12:42:10 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 170, 'priced': 112, 'available': 80, 'errors': 2, 'missing': 58, 'stored_nights': 1315, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
+16:14:03 Hotel Gletschergarten 2027-10-22: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=314
+16:23:16 The Christiania Mountain Spa R 2027-09-03: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
+16:32:25 25Hours Hotel Zurich Langstras 2027-08-21: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
+16:33:26 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 159, 'priced': 107, 'available': 74, 'errors': 5, 'missing': 52, 'stored_nights': 1310, 'ids_coverage': '1261/1500'}
