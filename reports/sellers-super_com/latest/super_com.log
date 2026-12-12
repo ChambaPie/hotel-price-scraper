@@ -1,8 +1,8 @@
-16:03:47 20 searches, 19 hotel-nights priced
-16:04:29 40 searches, 39 hotel-nights priced
-16:05:08 60 searches, 53 hotel-nights priced
-16:05:14 area 64662 2027-03-23: Error: recommender.checkJobStatus HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"dat
-16:05:14 63 searches, 60 hotel-nights priced
-16:05:53 83 searches, 74 hotel-nights priced
-16:06:30 103 searches, 88 hotel-nights priced
-16:07:01 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 98, 'available': 98, 'errors': 1, 'stored_nights': 2565, 'ids_coverage': '595/1500'}
+19:53:50 id Palazzo San Lorenzo: ok 1G4wyLrj Palazzo San Lorenzo 0.02 km (670 hotels in the area)
+19:54:45 21 searches, 19 hotel-nights priced
+19:55:45 41 searches, 39 hotel-nights priced
+19:56:28 61 searches, 53 hotel-nights priced
+19:57:25 81 searches, 71 hotel-nights priced
+19:58:13 101 searches, 85 hotel-nights priced
+19:58:44 121 searches, 98 hotel-nights priced
+19:58:48 super.com: {'ids_due': 1, 'ids_found': 1, 'ids_missed': 0, 'calls': 121, 'priced': 98, 'available': 98, 'errors': 0, 'stored_nights': 2565, 'ids_coverage': '595/1500'}
