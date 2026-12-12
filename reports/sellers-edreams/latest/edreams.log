@@ -1,25 +1,22 @@
-20:48:42 id Une Campagne En Provence: ok 10296647 Une Campagne en Provence 2.41 km
-20:48:43 id Hôtel Des Berges: ok 11604003 Hôtel des Berges 0.18 km
-20:49:18 20 searches, 222 hotel-nights priced
-20:49:50 40 searches, 335 hotel-nights priced
-20:50:25 60 searches, 413 hotel-nights priced
-20:50:58 80 searches, 504 hotel-nights priced
-20:51:30 100 searches, 555 hotel-nights priced
-20:52:03 120 searches, 644 hotel-nights priced
-20:52:33 140 searches, 705 hotel-nights priced
-20:53:09 160 searches, 801 hotel-nights priced
-20:53:44 180 searches, 948 hotel-nights priced
-20:54:15 200 searches, 1000 hotel-nights priced
-20:55:03 220 searches, 1221 hotel-nights priced
-20:55:49 240 searches, 1400 hotel-nights priced
-20:56:21 260 searches, 1490 hotel-nights priced
-20:56:55 280 searches, 1570 hotel-nights priced
-20:57:29 300 searches, 1667 hotel-nights priced
-20:58:03 320 searches, 1732 hotel-nights priced
-20:58:35 340 searches, 1772 hotel-nights priced
-20:59:04 360 searches, 1828 hotel-nights priced
-20:59:36 380 searches, 1865 hotel-nights priced
-21:00:10 400 searches, 1942 hotel-nights priced
-21:00:38 420 searches, 1969 hotel-nights priced
-21:01:12 440 searches, 2385 hotel-nights priced
-21:01:28 edreams: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 445, 'priced': 2511, 'available': 2511, 'errors': 0, 'stored_nights': 36869, 'ids_coverage': '591/1500'}
+00:40:17 20 searches, 516 hotel-nights priced
+00:40:52 40 searches, 1047 hotel-nights priced
+00:41:26 60 searches, 1520 hotel-nights priced
+00:41:59 80 searches, 1809 hotel-nights priced
+00:42:30 100 searches, 2242 hotel-nights priced
+00:43:02 120 searches, 2676 hotel-nights priced
+00:43:32 140 searches, 3087 hotel-nights priced
+00:43:59 160 searches, 3149 hotel-nights priced
+00:44:33 180 searches, 3242 hotel-nights priced
+00:45:05 200 searches, 3304 hotel-nights priced
+00:45:37 220 searches, 3411 hotel-nights priced
+00:46:18 240 searches, 3556 hotel-nights priced
+00:46:58 260 searches, 3820 hotel-nights priced
+00:47:29 280 searches, 3891 hotel-nights priced
+00:48:02 300 searches, 3975 hotel-nights priced
+00:48:31 320 searches, 4047 hotel-nights priced
+00:49:04 340 searches, 4113 hotel-nights priced
+00:49:43 360 searches, 4241 hotel-nights priced
+00:50:20 380 searches, 4348 hotel-nights priced
+00:50:52 400 searches, 4444 hotel-nights priced
+00:51:31 420 searches, 4589 hotel-nights priced
+00:52:09 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 436, 'priced': 4713, 'available': 4713, 'errors': 0, 'stored_nights': 37533, 'ids_coverage': '591/1500'}
