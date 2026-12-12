@@ -1,6 +1,1 @@
-21:18:48 Une Campagne En Provence Bras: Locator.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("[data-selenium='autosugg
-21:19:08 id Une Campagne En Provence: ok 562612 Une Campagne En Provence 0.03 km
-21:19:11 id Hôtel Des Berges: not found    km
-21:19:13 agoda: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 7, 'ids_coverage': '660/1500'}
+01:07:57 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '660/1500'}
