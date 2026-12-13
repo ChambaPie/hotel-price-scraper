@@ -1,7 +1,9 @@
-23:44:54 20 searches, 6 hotel-nights priced
-23:45:23 40 searches, 23 hotel-nights priced
-23:46:08 60 searches, 50 hotel-nights priced
-23:46:50 80 searches, 70 hotel-nights priced
-23:47:25 100 searches, 89 hotel-nights priced
-23:48:01 120 searches, 99 hotel-nights priced
-23:48:04 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 99, 'available': 99, 'errors': 0, 'stored_nights': 2572, 'ids_coverage': '595/1500'}
+03:35:21 id Chalet Blanche: not found j1D2mq8l Appart'hotel Bellamy Chamonix 0.28 km (65 hotels in the area)
+03:35:46 area 79678 2027-10-20: Error: recommender.checkJobStatus HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"dat
+03:36:02 20 searches, 21 hotel-nights priced
+03:36:48 40 searches, 33 hotel-nights priced
+03:37:30 60 searches, 46 hotel-nights priced
+03:38:10 80 searches, 59 hotel-nights priced
+03:38:55 100 searches, 78 hotel-nights priced
+03:39:28 120 searches, 90 hotel-nights priced
+03:39:32 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 120, 'priced': 90, 'available': 90, 'errors': 1, 'stored_nights': 2561, 'ids_coverage': '595/1500'}
