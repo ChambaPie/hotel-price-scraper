@@ -2,14 +2,14 @@
 
 ## Official websites: booking engines
 
-1021 of 1500 watched hotels have an official website in OpenStreetMap; 920 answered.
+1021 of 1500 watched hotels have an official website in OpenStreetMap; 927 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 428 |
-| simplebooking | 110 |
-| synxis | 65 |
-| seekda | 62 |
+| (not recognised) | 430 |
+| simplebooking | 112 |
+| seekda | 65 |
+| synxis | 64 |
 | d_edge | 34 |
 | bookingexpert | 28 |
 | vertical_booking | 25 |
@@ -20,9 +20,9 @@
 | krossbooking | 10 |
 | easybooking | 9 |
 | bookassist | 9 |
+| feratel | 8 |
 | casablanca | 8 |
 | octorate | 8 |
-| feratel | 7 |
 | siteminder | 7 |
 | dirs21 | 7 |
 | mews | 7 |
@@ -63,7 +63,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - booking.felben.at: 1
 - hochkoenig.at: 1
 - dachsteinkoenig-familux.samera.one: 1
-- booking.salzburgerhof.eu: 1
 - cognitoforms.com: 1
 - derpostwirt.at: 1
 - booking.laschensky.at: 1
@@ -84,5 +83,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
 - tbooking.toubiz.de: 1
+- booking.schluessel-beckenried.ch: 1
 
-Sites not answering 200: 403 x50, 503 x11, error: timed out x9, 404 x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, 202 x3, error: [Errno -2] Name or service not known x3
+Sites not answering 200: 403 x49, 503 x11, 404 x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x4, 202 x3, error: [Errno -2] Name or service not known x2
