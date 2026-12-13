@@ -1,1 +1,6 @@
-15:36:36 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '661/1500'}
+19:27:52 Quisisana Hotel Terme Abano Terme: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-selenium='autosugg
+19:28:13 id Quisisana Hotel Terme: ok 309700 Hotel Quisisana Terme 0.04 km
+19:28:15 id ArtHotel Anterleghes: ok 401777 ArtHotel Anterleghes - Gardena 0.01 km
+19:28:16 agoda: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '662/1500'}
