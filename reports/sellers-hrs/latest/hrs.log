@@ -1,4 +1,2 @@
-18:58:12 id Quisisana Hotel Terme: ok 55993 Hotel Quisisana 0.02 km
-18:58:16 id ArtHotel Anterleghes: ok 571517 Anterleghes Arthotel 0.08 km
-18:58:18 took HRS's own hotel search from its results page
-19:08:07 hrs: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 246, 'priced': 6018, 'available': 1270, 'errors': 0, 'stored_nights': 89241, 'ids_coverage': '934/1500'}
+22:49:04 took HRS's own hotel search from its results page
+22:58:44 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6012, 'available': 1290, 'errors': 0, 'stored_nights': 89151, 'ids_coverage': '933/1500'}
