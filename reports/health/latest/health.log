@@ -1,12 +1,12 @@
 ## Health check
 
-- `booking.yml`: last success 2026-12-12T23:19:44Z
-- `clock.yml`: last success 2026-12-12T20:43:02Z
-- `catalog.yml`: last success 2026-12-12T19:20:29Z
+- `booking.yml`: last success 2026-12-13T23:08:33Z
+- `clock.yml`: last success 2026-12-13T18:07:11Z
+- `catalog.yml`: last success 2026-12-13T18:53:03Z
 - `osm.yml`: last success 2026-12-07T11:52:59Z
-- `places.yml`: last success 2026-12-12T03:49:29Z
+- `places.yml`: last success 2026-12-13T02:16:25Z
 - `sellers.yml`: last success 2026-12-04T11:43:15Z
-- `vendors.yml`: last success 2026-12-12T19:33:27Z
+- `vendors.yml`: last success 2026-12-13T18:58:31Z
 
 PROBLEMS:
-`sellers.yml` last succeeded 204 h ago (limit 8 h)
+`sellers.yml` last succeeded 227 h ago (limit 8 h)
