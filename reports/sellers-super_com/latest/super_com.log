@@ -1,9 +1,7 @@
-18:58:38 id Quisisana Hotel Terme: not found 1WpLNxoW Hotel Terme Patria 0.11 km (48 hotels in the area)
-18:58:38 id ArtHotel Anterleghes: not found AGvbe0eG Hotel Chalet Dlaces 0.57 km (21 hotels in the area)
-18:59:22 22 searches, 28 hotel-nights priced
-19:00:17 42 searches, 63 hotel-nights priced
-19:00:49 62 searches, 76 hotel-nights priced
-19:01:27 82 searches, 89 hotel-nights priced
-19:01:52 102 searches, 94 hotel-nights priced
-19:02:29 122 searches, 105 hotel-nights priced
-19:02:32 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 105, 'available': 105, 'errors': 0, 'stored_nights': 2576, 'ids_coverage': '594/1500'}
+22:49:39 20 searches, 25 hotel-nights priced
+22:50:12 40 searches, 40 hotel-nights priced
+22:50:53 60 searches, 59 hotel-nights priced
+22:51:41 80 searches, 75 hotel-nights priced
+22:52:28 100 searches, 89 hotel-nights priced
+22:53:12 120 searches, 96 hotel-nights priced
+22:53:16 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 96, 'available': 96, 'errors': 0, 'stored_nights': 2567, 'ids_coverage': '594/1500'}
