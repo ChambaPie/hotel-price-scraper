@@ -1,4 +1,7 @@
-19:54:30 Al Porto di Lucca B&B 2027-07-14: not in the answer ([])
-19:54:57 B&B Guerrazzi 2027-01-05: not in the answer ([])
-19:55:19 B&B Guerrazzi 2027-07-06: not in the answer ([])
-20:23:43 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 224, 'priced': 161, 'available': 123, 'errors': 0, 'missing': 63, 'stored_nights': 1364, 'ids_coverage': '1261/1500'}
+23:44:56 Luxor Cattolica Beach Hotel 2027-02-02: not in the answer ([])
+23:45:26 Hotel San Marco 2027-01-24: not in the answer ([])
+23:45:48 Hotel San Marco 2027-07-25: not in the answer ([])
+00:14:20 Hotel Spinale 2027-02-01: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=330
+00:15:10 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 99, 'priced': 21, 'available': 10, 'errors': 1, 'missing': 78, 'stored_nights': 1224, 'ids_coverage': '1261/1500'}
