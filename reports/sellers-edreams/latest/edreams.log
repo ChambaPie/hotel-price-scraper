@@ -1,26 +1,22 @@
-18:58:18 id Quisisana Hotel Terme: ok 12326106 Hotel Quisisana 0.55 km
-18:58:19 id ArtHotel Anterleghes: not found    km
-18:58:53 20 searches, 218 hotel-nights priced
-18:59:28 40 searches, 415 hotel-nights priced
-19:00:04 60 searches, 527 hotel-nights priced
-19:00:37 80 searches, 575 hotel-nights priced
-19:01:13 100 searches, 691 hotel-nights priced
-19:01:46 120 searches, 730 hotel-nights priced
-19:02:22 140 searches, 849 hotel-nights priced
-19:02:53 160 searches, 888 hotel-nights priced
-19:03:31 180 searches, 974 hotel-nights priced
-19:04:10 200 searches, 1151 hotel-nights priced
-19:04:45 220 searches, 1243 hotel-nights priced
-19:05:37 240 searches, 1482 hotel-nights priced
-19:06:18 260 searches, 1616 hotel-nights priced
-19:06:50 280 searches, 1696 hotel-nights priced
-19:07:26 300 searches, 1770 hotel-nights priced
-19:08:04 320 searches, 1873 hotel-nights priced
-19:08:38 340 searches, 1947 hotel-nights priced
-19:09:10 360 searches, 1970 hotel-nights priced
-19:09:42 380 searches, 2041 hotel-nights priced
-19:10:16 400 searches, 2105 hotel-nights priced
-19:10:47 420 searches, 2149 hotel-nights priced
-19:11:18 440 searches, 2248 hotel-nights priced
-19:11:25 443 searches, 2327 hotel-nights priced
-19:11:29 edreams: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 443, 'priced': 2327, 'available': 2327, 'errors': 0, 'stored_nights': 36455, 'ids_coverage': '591/1500'}
+22:49:43 20 searches, 493 hotel-nights priced
+22:50:16 40 searches, 982 hotel-nights priced
+22:50:49 60 searches, 1499 hotel-nights priced
+22:51:21 80 searches, 1907 hotel-nights priced
+22:51:51 100 searches, 2180 hotel-nights priced
+22:52:21 120 searches, 2595 hotel-nights priced
+22:52:51 140 searches, 2988 hotel-nights priced
+22:53:19 160 searches, 3255 hotel-nights priced
+22:53:49 180 searches, 3288 hotel-nights priced
+22:54:18 200 searches, 3322 hotel-nights priced
+22:54:48 220 searches, 3398 hotel-nights priced
+22:55:21 240 searches, 3456 hotel-nights priced
+22:55:57 260 searches, 3619 hotel-nights priced
+22:56:28 280 searches, 3713 hotel-nights priced
+22:56:58 300 searches, 3752 hotel-nights priced
+22:57:27 320 searches, 3794 hotel-nights priced
+22:57:57 340 searches, 3839 hotel-nights priced
+22:58:32 360 searches, 3952 hotel-nights priced
+22:59:06 380 searches, 4032 hotel-nights priced
+22:59:37 400 searches, 4094 hotel-nights priced
+23:00:10 420 searches, 4155 hotel-nights priced
+23:00:33 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 4257, 'available': 4257, 'errors': 0, 'stored_nights': 36690, 'ids_coverage': '591/1500'}
