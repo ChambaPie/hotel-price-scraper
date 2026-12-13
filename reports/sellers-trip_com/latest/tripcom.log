@@ -1,7 +1,7 @@
-23:44:56 Luxor Cattolica Beach Hotel 2027-02-02: not in the answer ([])
-23:45:26 Hotel San Marco 2027-01-24: not in the answer ([])
-23:45:48 Hotel San Marco 2027-07-25: not in the answer ([])
-00:14:20 Hotel Spinale 2027-02-01: Page.goto: Timeout 60000ms exceeded.
+03:35:35 Hotel Alpenroyal - The Leading 2027-01-04: not in the answer ([])
+03:36:06 Hotel Granbaita Dolomites 2027-02-01: not in the answer ([])
+03:36:37 Hotel Monika 2027-08-20: not in the answer ([])
+03:55:07 Au Coeur du Village 2027-08-09: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=330
-00:15:10 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 99, 'priced': 21, 'available': 10, 'errors': 1, 'missing': 78, 'stored_nights': 1224, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=243
+04:05:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 125, 'priced': 54, 'available': 27, 'errors': 1, 'missing': 71, 'stored_nights': 1253, 'ids_coverage': '1261/1500'}
