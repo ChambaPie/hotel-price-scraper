@@ -1,7 +1,28 @@
-03:35:35 Hotel Alpenroyal - The Leading 2027-01-04: not in the answer ([])
-03:36:06 Hotel Granbaita Dolomites 2027-02-01: not in the answer ([])
-03:36:37 Hotel Monika 2027-08-20: not in the answer ([])
-03:55:07 Au Coeur du Village 2027-08-09: Page.goto: Timeout 60000ms exceeded.
+07:26:20 Bishop's House 2027-12-05: not in the answer ([])
+07:27:14 Fleur de LIS Hotel 2027-06-24: not in the answer ([])
+07:28:48 Aria Hotel Prague 2027-11-21: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=243
-04:05:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 125, 'priced': 54, 'available': 27, 'errors': 1, 'missing': 71, 'stored_nights': 1253, 'ids_coverage': '1261/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
+07:30:45 Aparthotel City 5 2027-03-19: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
+07:31:08 Aparthotel City 5 2027-09-17: not in the answer ([])
+07:32:24 Hotel Residence Agnes 2027-02-23: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
+07:39:37 Up Hotel Budapest 2027-05-14: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
+07:41:31 EST Grand Hotel Savoy 2027-10-13: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
+07:42:38 Hilton Budapest 2027-05-13: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
+07:50:21 Selection Rooms 2027-06-01: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=102
+07:52:04 Judita Palace Heritage Hotel 2026-12-18: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=326
+07:56:00 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 188, 'priced': 152, 'available': 116, 'errors': 8, 'missing': 36, 'stored_nights': 1351, 'ids_coverage': '1261/1500'}
