@@ -1,4 +1,10 @@
-11:16:43 Hotel Orient & Pacific 2027-04-06: not in the answer ([])
-11:17:10 Hotel Cavalieri Palace 2027-12-07: not in the answer ([])
-11:17:33 Hotel Bristol 2027-01-07: not in the answer ([])
-11:46:42 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 24, 'available': 9, 'errors': 0, 'missing': 78, 'stored_nights': 1223, 'ids_coverage': '1261/1500'}
+15:07:53 Casa Fabbrini Agriturismo 2027-04-19: not in the answer ([])
+15:08:16 Casa Fabbrini Agriturismo 2027-10-18: not in the answer ([])
+15:08:38 Alpenhotel Tirolerhof 2027-04-27: not in the answer ([])
+15:27:54 Hotel Madonnina Wellness & Fam 2027-10-18: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=336
+15:29:45 Reduce Hotel Thermal Adults On 2027-01-04: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=369
+15:38:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 112, 'priced': 41, 'available': 15, 'errors': 2, 'missing': 71, 'stored_nights': 1240, 'ids_coverage': '1261/1500'}
