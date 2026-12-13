@@ -1,33 +1,4 @@
-18:58:14 id Quisisana Hotel Terme: ok 8821912 Hotel Quisisana Terme 0.02 km
-18:58:14 id ArtHotel Anterleghes: ok 8387144 ArtHotel Anterleghes - Gardena 0.0 km
-18:58:50 Hotel Al Ponte Mocenigo 2027-11-03: not in the answer ([])
-18:59:29 Residenza Corte Antica B&B 2027-03-30: not in the answer ([])
-18:59:51 Residenza Corte Antica B&B 2027-09-28: not in the answer ([])
-19:03:11 Casa Bellavista B&B 2027-09-17: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=951
-19:04:33 The Frame Hotel 2027-06-15: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-19:05:50 Villa Cora 2027-06-08: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-19:07:34 Hotel Spadai 2027-03-11: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-19:10:22 Fiorenza B&B 2027-03-01: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-19:12:48 B&B Guerrazzi 2027-01-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=134
-19:16:11 Hotel d'Angleterre 2027-09-25: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
-19:17:22 Mandarin Oriental, Geneva 2027-02-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
-19:19:54 Einstein St. Gallen 2027-04-08: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=316
-19:28:23 trip.com: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 177, 'priced': 140, 'available': 93, 'errors': 9, 'missing': 37, 'stored_nights': 1339, 'ids_coverage': '1262/1500'}
+22:49:16 Hotel Waltershof 2027-04-02: not in the answer ([])
+22:49:37 Hotel Waltershof 2027-10-01: not in the answer ([])
+22:49:59 Alps Oriental Wellness Hotel 2027-05-28: not in the answer ([])
+23:19:14 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 118, 'priced': 41, 'available': 18, 'errors': 0, 'missing': 77, 'stored_nights': 1240, 'ids_coverage': '1262/1500'}
