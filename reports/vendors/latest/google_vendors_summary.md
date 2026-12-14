@@ -1,34 +1,34 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 2 of 2 due (0 with a list of sellers); coverage 566/1500; official site listed for 297, website address known for 782.
+Checked 133 of 133 due (9 with a list of sellers); coverage 575/1500; official site listed for 301, website address known for 797.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 436 |
-| Priceline | 334 |
-| Expedia | 328 |
-| Hotels.com | 319 |
-| Official site | 297 |
-| Super.com | 296 |
-| Travelocity.com | 277 |
+| Booking.com | 444 |
+| Priceline | 339 |
+| Expedia | 331 |
+| Hotels.com | 322 |
+| Official site | 301 |
+| Super.com | 299 |
+| Travelocity.com | 278 |
 | Orbitz.com | 244 |
 | CheapTickets.com | 243 |
-| Agoda | 237 |
-| Trip.com | 234 |
-| Bluepillow.com | 228 |
+| Agoda | 239 |
+| Trip.com | 236 |
+| Bluepillow.com | 233 |
 | Hotel Booking Zone | 222 |
-| eDreams | 218 |
-| Etrip.net | 215 |
-| Vio.com | 199 |
-| Tripadvisor.com | 179 |
-| goseek.com | 173 |
-| dealbase.com | 164 |
-| Reserving | 146 |
+| eDreams | 220 |
+| Etrip.net | 218 |
+| Vio.com | 202 |
+| Tripadvisor.com | 185 |
+| goseek.com | 175 |
+| dealbase.com | 168 |
+| Reserving | 151 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 106 |
 | Evendo | 103 |
-| Wego.com | 94 |
+| Wego.com | 96 |
 | Kiwi.com | 94 |
 | Traveluro | 93 |
 | Clicktrip.com | 77 |
@@ -37,27 +37,27 @@ Checked 2 of 2 due (0 with a list of sellers); coverage 566/1500; official site 
 | KAYAK.com | 64 |
 | klook | 63 |
 | momondo.com | 61 |
-| Catchit.com | 56 |
+| Catchit.com | 58 |
 | Hotelscombined.com | 54 |
 | ZenHotels.com | 54 |
 | CHECK24.de | 44 |
+| HolidayCheck.at | 42 |
+| Tripening Hotels | 39 |
 | Best Hotel Deals | 38 |
-| HolidayCheck.at | 35 |
-| Tripening Hotels | 35 |
 | HomeToGo | 33 |
 | Skyscanner | 29 |
 | Reservation Day | 29 |
 | Prestigia.com | 29 |
 | Tablet Hotels | 28 |
 | Bookhotel.direct | 26 |
-| Michelin Guide Hotels | 24 |
+| Michelin Guide Hotels | 25 |
 | BusinessHotels.com | 19 |
 | Bed-and-Breakfast.it | 16 |
 | mrandmrssmith.com | 16 |
 | HolidayCheck.de | 15 |
+| CHECK24 | 15 |
 | Hotelsnest.com | 14 |
 | upps | 12 |
-| CHECK24 | 12 |
 | Preferred Hotels & Resorts | 8 |
 | trivago.com | 8 |
 | Relais & Châteaux | 6 |
@@ -83,17 +83,17 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 60 |
-| Visit site=bluepillow.com | 43 |
+| Visit site=bluepillow.com | 44 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=h-en.reserving.com | 36 |
 | Visit site=cheaptickets.com | 31 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
+| Visit site=deals.etrip.net | 17 |
+| Visit site=deals.tripening.com | 17 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
-| Visit site=deals.tripening.com | 15 |
-| Visit site=deals.etrip.net | 14 |
-| Visit site=deals.dealbase.com | 13 |
+| Visit site=deals.dealbase.com | 14 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
@@ -101,6 +101,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
+| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
 | Visit site=upps.at | 4 |
@@ -116,7 +117,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Featured in Hotels on the Grand Canal, VeniceVisit site=italyheaven.co.uk | 3 |
 | Featured in Best Hotels in Venice with Grand Canal ViewsVisit site=themostperfectview.com | 3 |
 | Featured in What Are the Best Hotels to Book on Lake Garda, Italy?Visit site=theculturetrip.com | 3 |
-| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 3 |
 |  Prague Tourist InformationVisit site=praguetouristinformation.com | 3 |
 | Visit site=ibe.seekda.com | 3 |
 | uppsFree cancellation until 19 Dec, · Total per nightNightly price with taxes + feesNightly price with taxes + feesStay=upps.at | 2 |
