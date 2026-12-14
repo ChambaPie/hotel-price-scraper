@@ -1,7 +1,27 @@
-18:03:45 Hotel Mirabello - Slow Hotel B 2027-08-01: not in the answer ([])
-18:04:07 Hotel Schloss Seefels 2027-02-21: not in the answer ([])
-18:04:31 Hotel Frohnatur 2027-04-17: not in the answer ([])
-18:11:07 Wellness Hotel Chopok 2027-10-01: Page.goto: Timeout 60000ms exceeded.
+21:54:17 id VALARA Alpine Art Hotel: ok 4395404 Valara - Alpine Art Hotel 0.0 km
+21:54:18 id Soley Suites: ok 9043664 Soley Suites - Adults Only 0.01 km
+21:54:22 id Club Family Hotel Riccione Village: not found 10114717 Club del Sole Romagna Family R 4.63 km
+21:54:22 id Parkhotel Mondschein: ok 3671038 Parkhotel Mondschein, a Member 0.0 km
+21:54:26 id Hotel Villa Irma: not found 9514534 Villa Irma 76.07 km
+21:54:27 id Feel good Resort Johannis: ok 9855860 Feel Good Resort Johannis 0.04 km
+21:54:28 id Golserhof: ok 8990733 Golserhof 0.0 km
+21:54:28 id Spa & Relax Hotel Erika: ok 9504618 Spa & Relax Hotel Erika 0.55 km
+21:54:50 Le Grand Bellevue 2027-06-10: not in the answer ([])
+21:55:12 Le Grand Bellevue 2027-12-09: not in the answer ([])
+21:55:35 The Alpina Gstaad 2027-04-23: not in the answer ([])
+21:58:02 Tschuggen Grand Hotel - the Le 2027-03-04: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=954
-18:33:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 115, 'priced': 41, 'available': 22, 'errors': 1, 'missing': 74, 'stored_nights': 1235, 'ids_coverage': '1262/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=397
+22:16:50 Hyatt Regency Vienna 2027-06-09: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+22:17:56 Hotel Sacher Wien 2027-06-16: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+22:20:34 Hotel Erzherzog Rainer 2027-08-21: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+22:21:54 The Guesthouse Vienna 2027-04-27: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+22:24:57 trip.com: {'ids_due': 8, 'ids_found': 6, 'ids_missed': 2, 'calls': 145, 'priced': 90, 'available': 53, 'errors': 5, 'missing': 55, 'stored_nights': 1284, 'ids_coverage': '1260/1500'}
