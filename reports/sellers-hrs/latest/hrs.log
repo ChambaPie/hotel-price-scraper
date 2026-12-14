@@ -1,2 +1,10 @@
-18:03:05 took HRS's own hotel search from its results page
-18:13:49 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6012, 'available': 1265, 'errors': 0, 'stored_nights': 95045, 'ids_coverage': '933/1500'}
+21:54:06 id VALARA Alpine Art Hotel: ok 546512 Valara Alpine Art Hotel 0.04 km
+21:54:07 id Soley Suites: ok 2249857 Soley Suites Adults Only 0.01 km
+21:54:12 id Club Family Hotel Riccione Village: not found 2222330 Hotel Consul Family Hotel 1.53 km
+21:54:13 id Parkhotel Mondschein: ok 13162 Parkhotel Mondschein 0.01 km
+21:54:14 id Hotel Villa Irma: ok 13160 Irma 0.01 km
+21:54:19 id Feel good Resort Johannis: not found 2659197 Feel Good Resort 8866.89 km
+21:54:24 id Golserhof: not found 1514080 Sankt Corbinian Apartement 0.84 km
+21:54:25 id Spa & Relax Hotel Erika: ok 62366 Spa Relax Hotel Erika Hotel 0.05 km
+21:54:27 took HRS's own hotel search from its results page
+22:05:26 hrs: {'ids_due': 8, 'ids_found': 5, 'ids_missed': 3, 'calls': 246, 'priced': 6042, 'available': 1275, 'errors': 0, 'stored_nights': 92126, 'ids_coverage': '931/1500'}
