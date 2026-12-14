@@ -1,4 +1,4 @@
-## Coverage: 3961 of 5900 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3966 of 5912 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -9,7 +9,8 @@
 | Nice | FR | 15 |
 | Rome | IT | 15 |
 | Lech | AT | 12 |
-| Scena | IT | 10 |
+| Budapest | HU | 9 |
+| Scena | IT | 9 |
 | Katowice | PL | 9 |
 | Seefeld in Tirol | AT | 8 |
 | Wien | AT | 8 |
@@ -17,13 +18,12 @@
 | Tivat | ME | 8 |
 | Zakopane | PL | 8 |
 | Timișoara | RO | 8 |
+| Salzburg | AT | 7 |
 | Banja Luka | BA | 7 |
+| Pilsen | CZ | 7 |
 | Lido di Iesolo | IT | 7 |
 | Stuttgart | DE | 6 |
 | Strasbourg | FR | 6 |
-| Budapest | HU | 6 |
-| Riccione | IT | 6 |
-| Rifiano | IT | 6 |
 | Sesto San Giovanni | IT | 6 |
 | Mostar | BA | 5 |
 | Genève | CH | 5 |
@@ -32,6 +32,7 @@
 | München | DE | 5 |
 | Nürnberg | DE | 5 |
 | Porec | HR | 5 |
+| Rifiano | IT | 5 |
 | Florence | IT | 5 |
 | Krakow | PL | 5 |
 | Stari Grad | RS | 5 |
@@ -41,4 +42,3 @@
 | Leipzig | DE | 4 |
 | Belfort | FR | 4 |
 | Cannes | FR | 4 |
-| Lyon | FR | 4 |
