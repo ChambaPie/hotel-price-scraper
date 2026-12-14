@@ -1,6 +1,9 @@
+02:08:39 download.geofabrik.de: try 1 failed: The read operation timed out
+02:10:44 download.geofabrik.de: try 2 failed: The read operation timed out
+02:28:56 nord-est: 2 properties, 8733 feature points, 2 cities, 1337 s
 ## Type of place
 
-Processed 0 of 0 due from 0 OpenStreetMap extracts (0 MB, 0 failed); coverage 1500/1500.
+Processed 2 of 2 due from 1 OpenStreetMap extracts (629 MB, 0 failed); coverage 1500/1500.
 
-Tags: 
+Tags: mountain 547, city 499, vineyards 423, ski 381, beach 361, old_town 359, major_city 316, sea 278, countryside 209, lake 138, thermal 136
 
