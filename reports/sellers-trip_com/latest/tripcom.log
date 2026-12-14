@@ -1,7 +1,7 @@
-14:12:37 Sweet Life 2027-01-22: not in the answer ([])
-14:12:59 Sweet Life 2027-07-23: not in the answer ([])
-14:13:21 Rooms Il Punto 2027-02-18: not in the answer ([])
-14:34:55 Premium Activehotel Bergkönig 2027-06-13: Page.goto: Timeout 60000ms exceeded.
+18:03:45 Hotel Mirabello - Slow Hotel B 2027-08-01: not in the answer ([])
+18:04:07 Hotel Schloss Seefels 2027-02-21: not in the answer ([])
+18:04:31 Hotel Frohnatur 2027-04-17: not in the answer ([])
+18:11:07 Wellness Hotel Chopok 2027-10-01: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
-14:42:42 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 44, 'available': 20, 'errors': 1, 'missing': 73, 'stored_nights': 1238, 'ids_coverage': '1262/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=954
+18:33:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 115, 'priced': 41, 'available': 22, 'errors': 1, 'missing': 74, 'stored_nights': 1235, 'ids_coverage': '1262/1500'}
