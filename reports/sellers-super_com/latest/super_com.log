@@ -1,7 +1,15 @@
-18:04:45 20 searches, 177 hotel-nights priced
-18:06:04 40 searches, 407 hotel-nights priced
-18:06:42 60 searches, 423 hotel-nights priced
-18:07:11 80 searches, 436 hotel-nights priced
-18:07:53 100 searches, 456 hotel-nights priced
-18:08:35 120 searches, 496 hotel-nights priced
-18:08:38 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 496, 'available': 496, 'errors': 0, 'stored_nights': 2963, 'ids_coverage': '594/1500'}
+21:54:21 id VALARA Alpine Art Hotel: not found PjmoN98W Kinder- & Gletscherhotel Hinte 0.34 km (11 hotels in the area)
+21:54:21 id Soley Suites: not found 0GqVQRdW Hotel Pupp 0.0 km (59 hotels in the area)
+21:54:21 id Club Family Hotel Riccione Village: not found 4jA7o6AW Nero d'Avorio Aparthotel & SPA 0.63 km (93 hotels in the area)
+21:54:21 id Parkhotel Mondschein: ok DlZyvoWJ Parkhotel Mondschein, A Member 0.0 km (57 hotels in the area)
+21:54:28 id Hotel Villa Irma: not found jmo011BW Steinach Townhouse Meran 0.66 km (51 hotels in the area)
+21:54:28 id Feel good Resort Johannis: not found lgXMaZOj Residence Passerhaus 1.29 km (29 hotels in the area)
+21:54:28 id Golserhof: not found lgXMaZOj Residence Passerhaus 1.31 km (29 hotels in the area)
+21:54:28 id Spa & Relax Hotel Erika: not found jRBb7p9j Guesthouse diWINE 1.47 km (29 hotels in the area)
+21:54:53 20 searches, 12 hotel-nights priced
+21:55:38 40 searches, 22 hotel-nights priced
+21:56:23 60 searches, 39 hotel-nights priced
+21:57:02 80 searches, 57 hotel-nights priced
+21:57:47 100 searches, 146 hotel-nights priced
+21:58:44 120 searches, 258 hotel-nights priced
+21:59:06 super.com: {'ids_due': 8, 'ids_found': 1, 'ids_missed': 7, 'calls': 128, 'priced': 278, 'available': 278, 'errors': 0, 'stored_nights': 2707, 'ids_coverage': '591/1500'}
