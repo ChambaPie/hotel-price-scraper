@@ -1,23 +1,33 @@
-18:03:52 20 searches, 73 hotel-nights priced
-18:04:29 40 searches, 240 hotel-nights priced
-18:04:57 60 searches, 266 hotel-nights priced
-18:05:29 80 searches, 345 hotel-nights priced
-18:05:58 100 searches, 378 hotel-nights priced
-18:06:30 120 searches, 427 hotel-nights priced
-18:07:00 140 searches, 461 hotel-nights priced
-18:07:30 160 searches, 513 hotel-nights priced
-18:08:01 180 searches, 565 hotel-nights priced
-18:08:30 200 searches, 609 hotel-nights priced
-18:09:03 220 searches, 678 hotel-nights priced
-18:09:40 240 searches, 791 hotel-nights priced
-18:10:15 260 searches, 919 hotel-nights priced
-18:10:47 280 searches, 1023 hotel-nights priced
-18:11:18 300 searches, 1077 hotel-nights priced
-18:11:52 320 searches, 1135 hotel-nights priced
-18:12:29 340 searches, 1224 hotel-nights priced
-18:13:16 360 searches, 1478 hotel-nights priced
-18:14:02 380 searches, 1687 hotel-nights priced
-18:14:49 400 searches, 1920 hotel-nights priced
-18:15:38 420 searches, 2207 hotel-nights priced
-18:16:35 440 searches, 2658 hotel-nights priced
-18:16:49 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 444, 'priced': 2753, 'available': 2753, 'errors': 0, 'stored_nights': 37015, 'ids_coverage': '591/1500'}
+21:54:23 id VALARA Alpine Art Hotel: ok 9032696 VALARA Alpine Art Hotel 1.01 km
+21:54:24 position 13715682: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+21:54:25 position 9111983: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+21:54:25 id Soley Suites: not found 9258775 Soledad Suites 10858.52 km
+21:54:26 id Club Family Hotel Riccione Village: not found 11587771 Club del Sole Romagna Family V 5.29 km
+21:54:27 id Parkhotel Mondschein: ok 48912 Parkhotel Mondschein 0.27 km
+21:54:28 id Hotel Villa Irma: not found 23248960 Villa Irma 10 352.5 km
+21:54:29 id Feel good Resort Johannis: not found    km
+21:54:31 id Golserhof: not found 9442 Golserhof 3.53 km
+21:54:32 id Spa & Relax Hotel Erika: not found 10178110 SPA & Relax Hotel Erika 3.47 km
+21:55:15 20 searches, 262 hotel-nights priced
+21:55:47 40 searches, 313 hotel-nights priced
+21:56:19 60 searches, 384 hotel-nights priced
+21:57:00 80 searches, 562 hotel-nights priced
+21:57:43 100 searches, 763 hotel-nights priced
+21:58:14 120 searches, 821 hotel-nights priced
+21:58:48 140 searches, 978 hotel-nights priced
+21:59:23 160 searches, 1234 hotel-nights priced
+21:59:58 180 searches, 1485 hotel-nights priced
+22:00:32 200 searches, 1704 hotel-nights priced
+22:01:08 220 searches, 1880 hotel-nights priced
+22:01:48 240 searches, 2241 hotel-nights priced
+22:02:27 260 searches, 2615 hotel-nights priced
+22:03:02 280 searches, 2850 hotel-nights priced
+22:03:33 300 searches, 2896 hotel-nights priced
+22:04:04 320 searches, 3031 hotel-nights priced
+22:04:35 340 searches, 3067 hotel-nights priced
+22:05:04 360 searches, 3149 hotel-nights priced
+22:05:34 380 searches, 3208 hotel-nights priced
+22:06:04 400 searches, 3267 hotel-nights priced
+22:06:34 420 searches, 3336 hotel-nights priced
+22:07:07 440 searches, 3548 hotel-nights priced
+22:07:15 edreams: {'ids_due': 8, 'ids_found': 2, 'ids_missed': 6, 'calls': 444, 'priced': 3594, 'available': 3594, 'errors': 0, 'stored_nights': 37377, 'ids_coverage': '589/1500'}
