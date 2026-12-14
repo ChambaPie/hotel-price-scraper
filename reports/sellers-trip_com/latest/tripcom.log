@@ -1,16 +1,4 @@
-06:31:00 Residenza San Vito 2027-01-06: not in the answer ([])
-06:31:22 Residenza San Vito 2027-07-07: not in the answer ([])
-06:32:23 Hotel Mohnenfluh 2027-03-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=371
-06:32:46 Hotel Mohnenfluh 2027-09-05: not in the answer ([])
-06:42:52 Buddha-Bar Hotel Prague 2027-01-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
-06:44:21 Mosaic House Design Hotel 2027-04-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=128
-06:58:11 Mystery Hotel Budapest, Prefer 2027-10-13: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-07:00:43 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 182, 'priced': 133, 'available': 90, 'errors': 4, 'missing': 49, 'stored_nights': 1327, 'ids_coverage': '1262/1500'}
+10:22:10 Agriturismo Fontefredda 2027-02-14: not in the answer ([])
+10:22:32 Agriturismo Fontefredda 2027-08-15: not in the answer ([])
+10:22:54 Hotel Montana 2027-05-02: not in the answer ([])
+10:52:06 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 104, 'priced': 26, 'available': 14, 'errors': 0, 'missing': 78, 'stored_nights': 1220, 'ids_coverage': '1262/1500'}
