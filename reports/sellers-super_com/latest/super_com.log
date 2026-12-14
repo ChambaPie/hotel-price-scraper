@@ -1,7 +1,8 @@
-22:49:39 20 searches, 25 hotel-nights priced
-22:50:12 40 searches, 40 hotel-nights priced
-22:50:53 60 searches, 59 hotel-nights priced
-22:51:41 80 searches, 75 hotel-nights priced
-22:52:28 100 searches, 89 hotel-nights priced
-22:53:12 120 searches, 96 hotel-nights priced
-22:53:16 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 96, 'available': 96, 'errors': 0, 'stored_nights': 2567, 'ids_coverage': '594/1500'}
+02:40:11 id Chalet Aux Joux: not found MlyJPaaj Hotel Rhodos Morzine 1.19 km (11 hotels in the area)
+02:40:39 21 searches, 9 hotel-nights priced
+02:41:11 41 searches, 32 hotel-nights priced
+02:41:59 61 searches, 52 hotel-nights priced
+02:42:52 81 searches, 68 hotel-nights priced
+02:43:41 101 searches, 89 hotel-nights priced
+02:44:37 121 searches, 106 hotel-nights priced
+02:44:41 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 121, 'priced': 106, 'available': 106, 'errors': 0, 'stored_nights': 2573, 'ids_coverage': '594/1500'}
