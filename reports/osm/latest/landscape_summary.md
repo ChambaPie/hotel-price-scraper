@@ -1,5 +1,5 @@
 ## Landscape tags
 
-Tiles this run: 17; never processed: 26. Elevations: 97523 of 98064.
+Tiles this run: 5; never processed: 1. Elevations: 98646 of 99189.
 
-Tags: city 24912, mountain 21977, beach 21300, countryside 19981, sea 16540, ski 16443,  16286, lake 7223
+Tags: city 26127, beach 22976, mountain 22209, countryside 21164, sea 18370, ski 16531,  13520, lake 7270
