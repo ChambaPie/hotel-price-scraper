@@ -1,4 +1,7 @@
-10:22:10 Agriturismo Fontefredda 2027-02-14: not in the answer ([])
-10:22:32 Agriturismo Fontefredda 2027-08-15: not in the answer ([])
-10:22:54 Hotel Montana 2027-05-02: not in the answer ([])
-10:52:06 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 104, 'priced': 26, 'available': 14, 'errors': 0, 'missing': 78, 'stored_nights': 1220, 'ids_coverage': '1262/1500'}
+14:12:37 Sweet Life 2027-01-22: not in the answer ([])
+14:12:59 Sweet Life 2027-07-23: not in the answer ([])
+14:13:21 Rooms Il Punto 2027-02-18: not in the answer ([])
+14:34:55 Premium Activehotel Bergkönig 2027-06-13: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
+14:42:42 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 44, 'available': 20, 'errors': 1, 'missing': 73, 'stored_nights': 1238, 'ids_coverage': '1262/1500'}
