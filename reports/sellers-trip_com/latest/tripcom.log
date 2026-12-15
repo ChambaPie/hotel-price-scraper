@@ -1,16 +1,7 @@
-01:45:38 Hotel Baita Montana 2027-05-27: Page.goto: Timeout 60000ms exceeded.
+05:35:56 Navicri B&B 2027-03-02: not in the answer ([])
+05:36:18 Navicri B&B 2027-08-31: not in the answer ([])
+05:36:43 Viterbo Antica - Centro Storic 2027-09-14: not in the answer ([])
+06:00:55 Hôtel Champs Fleuris Morzine 2027-09-23: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=327
-01:46:01 Hotel Baita Montana 2027-11-25: not in the answer ([])
-01:46:23 Sport Hotel 2027-03-11: not in the answer ([])
-01:46:45 Sport Hotel 2027-09-09: not in the answer ([])
-01:56:29 Hotel Matilde 2026-12-17: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=493
-02:01:43 Leading Relax Hotel Maria 2027-03-16: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=330
-02:07:55 FonteAntica Agriturismo 2027-02-15: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=649
-02:14:47 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 38, 'available': 18, 'errors': 4, 'missing': 64, 'stored_nights': 1227, 'ids_coverage': '1260/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=234
+06:05:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 133, 'priced': 63, 'available': 29, 'errors': 1, 'missing': 70, 'stored_nights': 1252, 'ids_coverage': '1260/1500'}
