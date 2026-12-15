@@ -1,10 +1,4 @@
-17:08:30 Bio Boutique Hotel Laurino 2027-06-09: not in the answer ([])
-17:08:52 Bio Boutique Hotel Laurino 2027-12-08: not in the answer ([])
-17:09:19 Chalet Annelies 2027-02-18: not in the answer ([])
-17:16:52 Hotel la Caporala 2027-10-27: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=828
-17:30:45 Residence Terra Dei Santi Coun 2027-09-11: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=335
-17:38:02 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 37, 'available': 15, 'errors': 2, 'missing': 71, 'stored_nights': 1226, 'ids_coverage': '1260/1500'}
+20:59:35 Cyprianerhof Dolomit Resort 2027-04-13: not in the answer ([])
+20:59:57 Cyprianerhof Dolomit Resort 2027-10-12: not in the answer ([])
+21:00:41 Hotel Radun 2027-05-20: not in the answer ([])
+21:29:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 110, 'priced': 33, 'available': 18, 'errors': 0, 'missing': 77, 'stored_nights': 1222, 'ids_coverage': '1260/1500'}
