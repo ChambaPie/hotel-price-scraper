@@ -1,50 +1,50 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 575/1500; official site listed for 301, website address known for 797.
+Checked 209 of 211 due (6 with a list of sellers); coverage 581/1500; official site listed for 302, website address known for 774.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 444 |
-| Priceline | 339 |
-| Expedia | 331 |
-| Hotels.com | 322 |
-| Official site | 301 |
-| Super.com | 299 |
-| Travelocity.com | 278 |
+| Booking.com | 449 |
+| Priceline | 342 |
+| Expedia | 334 |
+| Hotels.com | 324 |
+| Official site | 302 |
+| Super.com | 301 |
+| Travelocity.com | 280 |
 | Orbitz.com | 244 |
 | CheapTickets.com | 243 |
-| Agoda | 239 |
-| Trip.com | 236 |
-| Bluepillow.com | 233 |
+| Agoda | 242 |
+| Trip.com | 240 |
+| Bluepillow.com | 236 |
+| eDreams | 222 |
 | Hotel Booking Zone | 222 |
-| eDreams | 220 |
-| Etrip.net | 218 |
-| Vio.com | 202 |
-| Tripadvisor.com | 185 |
-| goseek.com | 175 |
-| dealbase.com | 168 |
-| Reserving | 151 |
+| Etrip.net | 219 |
+| Vio.com | 203 |
+| Tripadvisor.com | 187 |
+| goseek.com | 177 |
+| dealbase.com | 170 |
+| Reserving | 155 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 106 |
 | Evendo | 103 |
-| Wego.com | 96 |
+| Wego.com | 97 |
 | Kiwi.com | 94 |
 | Traveluro | 93 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
+| KAYAK.com | 65 |
 | Stayforlong | 65 |
-| KAYAK.com | 64 |
 | klook | 63 |
-| momondo.com | 61 |
+| momondo.com | 62 |
 | Catchit.com | 58 |
 | Hotelscombined.com | 54 |
 | ZenHotels.com | 54 |
 | CHECK24.de | 44 |
-| HolidayCheck.at | 42 |
-| Tripening Hotels | 39 |
-| Best Hotel Deals | 38 |
-| HomeToGo | 33 |
+| HolidayCheck.at | 43 |
+| Tripening Hotels | 41 |
+| Best Hotel Deals | 39 |
+| HomeToGo | 34 |
 | Skyscanner | 29 |
 | Reservation Day | 29 |
 | Prestigia.com | 29 |
@@ -52,20 +52,20 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 575/1500; official site 
 | Bookhotel.direct | 26 |
 | Michelin Guide Hotels | 25 |
 | BusinessHotels.com | 19 |
+| HolidayCheck.de | 17 |
 | Bed-and-Breakfast.it | 16 |
 | mrandmrssmith.com | 16 |
-| HolidayCheck.de | 15 |
 | CHECK24 | 15 |
 | Hotelsnest.com | 14 |
-| upps | 12 |
+| upps | 13 |
 | Preferred Hotels & Resorts | 8 |
 | trivago.com | 8 |
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
 | müv AI | 5 |
 | hutchgo (Hutchison Travel Limited) | 5 |
+| Design Hotels | 5 |
 | Agriturismo.farm | 4 |
-| Design Hotels | 4 |
 | Halalbooking.com | 3 |
 | Szallas.hu | 3 |
 | Hotel prive | 2 |
@@ -84,16 +84,16 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |---|---|
 | Visit site=accommodation.edreams.net | 60 |
 | Visit site=bluepillow.com | 44 |
+| Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
-| Visit site=h-en.reserving.com | 36 |
 | Visit site=cheaptickets.com | 31 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
-| Visit site=deals.etrip.net | 17 |
-| Visit site=deals.tripening.com | 17 |
+| Visit site=deals.etrip.net | 18 |
+| Visit site=deals.tripening.com | 18 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
-| Visit site=deals.dealbase.com | 14 |
+| Visit site=deals.dealbase.com | 15 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
@@ -102,9 +102,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 6 |
+| Visit site=upps.at | 5 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
-| Visit site=upps.at | 4 |
 | Visit site=reservationday.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
 |  Condé Nast TravelerVisit site=cntraveler.com | 4 |
