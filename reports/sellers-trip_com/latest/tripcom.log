@@ -1,7 +1,7 @@
-05:35:56 Navicri B&B 2027-03-02: not in the answer ([])
-05:36:18 Navicri B&B 2027-08-31: not in the answer ([])
-05:36:43 Viterbo Antica - Centro Storic 2027-09-14: not in the answer ([])
-06:00:55 Hôtel Champs Fleuris Morzine 2027-09-23: Page.goto: Timeout 60000ms exceeded.
+09:26:27 B&B Dvor Tacen 2027-04-04: not in the answer ([])
+09:27:00 B&B Dvor Tacen 2027-10-03: not in the answer ([])
+09:27:32 Hotel Vinifera Wine & Spa 2027-12-11: not in the answer ([])
+09:39:58 Judita Palace Heritage Hotel 2027-07-03: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=234
-06:05:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 133, 'priced': 63, 'available': 29, 'errors': 1, 'missing': 70, 'stored_nights': 1252, 'ids_coverage': '1260/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=326
+09:56:36 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 179, 'priced': 118, 'available': 86, 'errors': 1, 'missing': 61, 'stored_nights': 1307, 'ids_coverage': '1260/1500'}
