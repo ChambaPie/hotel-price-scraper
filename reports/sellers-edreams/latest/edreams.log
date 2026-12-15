@@ -1,33 +1,23 @@
-21:54:23 id VALARA Alpine Art Hotel: ok 9032696 VALARA Alpine Art Hotel 1.01 km
-21:54:24 position 13715682: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-21:54:25 position 9111983: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-21:54:25 id Soley Suites: not found 9258775 Soledad Suites 10858.52 km
-21:54:26 id Club Family Hotel Riccione Village: not found 11587771 Club del Sole Romagna Family V 5.29 km
-21:54:27 id Parkhotel Mondschein: ok 48912 Parkhotel Mondschein 0.27 km
-21:54:28 id Hotel Villa Irma: not found 23248960 Villa Irma 10 352.5 km
-21:54:29 id Feel good Resort Johannis: not found    km
-21:54:31 id Golserhof: not found 9442 Golserhof 3.53 km
-21:54:32 id Spa & Relax Hotel Erika: not found 10178110 SPA & Relax Hotel Erika 3.47 km
-21:55:15 20 searches, 262 hotel-nights priced
-21:55:47 40 searches, 313 hotel-nights priced
-21:56:19 60 searches, 384 hotel-nights priced
-21:57:00 80 searches, 562 hotel-nights priced
-21:57:43 100 searches, 763 hotel-nights priced
-21:58:14 120 searches, 821 hotel-nights priced
-21:58:48 140 searches, 978 hotel-nights priced
-21:59:23 160 searches, 1234 hotel-nights priced
-21:59:58 180 searches, 1485 hotel-nights priced
-22:00:32 200 searches, 1704 hotel-nights priced
-22:01:08 220 searches, 1880 hotel-nights priced
-22:01:48 240 searches, 2241 hotel-nights priced
-22:02:27 260 searches, 2615 hotel-nights priced
-22:03:02 280 searches, 2850 hotel-nights priced
-22:03:33 300 searches, 2896 hotel-nights priced
-22:04:04 320 searches, 3031 hotel-nights priced
-22:04:35 340 searches, 3067 hotel-nights priced
-22:05:04 360 searches, 3149 hotel-nights priced
-22:05:34 380 searches, 3208 hotel-nights priced
-22:06:04 400 searches, 3267 hotel-nights priced
-22:06:34 420 searches, 3336 hotel-nights priced
-22:07:07 440 searches, 3548 hotel-nights priced
-22:07:15 edreams: {'ids_due': 8, 'ids_found': 2, 'ids_missed': 6, 'calls': 444, 'priced': 3594, 'available': 3594, 'errors': 0, 'stored_nights': 37377, 'ids_coverage': '589/1500'}
+01:45:23 20 searches, 193 hotel-nights priced
+01:45:58 40 searches, 285 hotel-nights priced
+01:46:26 60 searches, 314 hotel-nights priced
+01:47:03 80 searches, 441 hotel-nights priced
+01:47:34 100 searches, 482 hotel-nights priced
+01:48:08 120 searches, 579 hotel-nights priced
+01:48:37 140 searches, 651 hotel-nights priced
+01:49:18 160 searches, 762 hotel-nights priced
+01:49:53 180 searches, 912 hotel-nights priced
+01:50:34 200 searches, 1054 hotel-nights priced
+01:51:28 220 searches, 1302 hotel-nights priced
+01:52:02 240 searches, 1383 hotel-nights priced
+01:52:34 260 searches, 1460 hotel-nights priced
+01:53:07 280 searches, 1557 hotel-nights priced
+01:53:44 300 searches, 1662 hotel-nights priced
+01:54:16 320 searches, 1719 hotel-nights priced
+01:54:44 340 searches, 1741 hotel-nights priced
+01:55:15 360 searches, 1803 hotel-nights priced
+01:55:47 380 searches, 1880 hotel-nights priced
+01:56:17 400 searches, 1918 hotel-nights priced
+01:56:47 420 searches, 2089 hotel-nights priced
+01:57:26 440 searches, 2607 hotel-nights priced
+01:57:43 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 447, 'priced': 2786, 'available': 2786, 'errors': 0, 'stored_nights': 36439, 'ids_coverage': '589/1500'}
