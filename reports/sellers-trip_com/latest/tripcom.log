@@ -1,4 +1,10 @@
-13:18:00 Hotel Berner 2027-04-28: not in the answer ([])
-13:18:22 Hotel Berner 2027-10-27: not in the answer ([])
-13:18:44 Hotel Stadt Wien 2027-02-13: not in the answer ([])
-13:47:51 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 19, 'available': 7, 'errors': 0, 'missing': 79, 'stored_nights': 1208, 'ids_coverage': '1260/1500'}
+17:08:30 Bio Boutique Hotel Laurino 2027-06-09: not in the answer ([])
+17:08:52 Bio Boutique Hotel Laurino 2027-12-08: not in the answer ([])
+17:09:19 Chalet Annelies 2027-02-18: not in the answer ([])
+17:16:52 Hotel la Caporala 2027-10-27: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=828
+17:30:45 Residence Terra Dei Santi Coun 2027-09-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=335
+17:38:02 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 37, 'available': 15, 'errors': 2, 'missing': 71, 'stored_nights': 1226, 'ids_coverage': '1260/1500'}
