@@ -1,7 +1,4 @@
-09:26:27 B&B Dvor Tacen 2027-04-04: not in the answer ([])
-09:27:00 B&B Dvor Tacen 2027-10-03: not in the answer ([])
-09:27:32 Hotel Vinifera Wine & Spa 2027-12-11: not in the answer ([])
-09:39:58 Judita Palace Heritage Hotel 2027-07-03: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=326
-09:56:36 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 179, 'priced': 118, 'available': 86, 'errors': 1, 'missing': 61, 'stored_nights': 1307, 'ids_coverage': '1260/1500'}
+13:18:00 Hotel Berner 2027-04-28: not in the answer ([])
+13:18:22 Hotel Berner 2027-10-27: not in the answer ([])
+13:18:44 Hotel Stadt Wien 2027-02-13: not in the answer ([])
+13:47:51 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 19, 'available': 7, 'errors': 0, 'missing': 79, 'stored_nights': 1208, 'ids_coverage': '1260/1500'}
