@@ -1,22 +1,24 @@
-04:41:01 20 searches, 514 hotel-nights priced
-04:41:57 40 searches, 1024 hotel-nights priced
-04:42:53 60 searches, 1529 hotel-nights priced
-04:43:29 80 searches, 1624 hotel-nights priced
-04:44:01 100 searches, 1693 hotel-nights priced
-04:44:35 120 searches, 1812 hotel-nights priced
-04:45:20 140 searches, 1997 hotel-nights priced
-04:45:59 160 searches, 2131 hotel-nights priced
-04:46:30 180 searches, 2192 hotel-nights priced
-04:47:04 200 searches, 2430 hotel-nights priced
-04:47:39 220 searches, 2679 hotel-nights priced
-04:48:14 240 searches, 2943 hotel-nights priced
-04:48:48 260 searches, 3115 hotel-nights priced
-04:49:29 280 searches, 3384 hotel-nights priced
-04:50:08 300 searches, 3733 hotel-nights priced
-04:50:48 320 searches, 4118 hotel-nights priced
-04:51:22 340 searches, 4233 hotel-nights priced
-04:51:53 360 searches, 4307 hotel-nights priced
-04:52:25 380 searches, 4411 hotel-nights priced
-04:52:55 400 searches, 4466 hotel-nights priced
-04:53:25 420 searches, 4517 hotel-nights priced
-04:53:54 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 437, 'priced': 4577, 'available': 4577, 'errors': 0, 'stored_nights': 38095, 'ids_coverage': '589/1500'}
+08:31:29 20 searches, 44 hotel-nights priced
+08:32:01 40 searches, 174 hotel-nights priced
+08:32:53 60 searches, 407 hotel-nights priced
+08:33:41 80 searches, 571 hotel-nights priced
+08:34:16 100 searches, 659 hotel-nights priced
+08:34:46 120 searches, 686 hotel-nights priced
+08:35:48 Al Giardino degli Etruschi 2027-07-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+08:36:22 143 searches, 803 hotel-nights priced
+08:36:58 163 searches, 889 hotel-nights priced
+08:37:32 183 searches, 965 hotel-nights priced
+08:38:11 203 searches, 1064 hotel-nights priced
+08:38:54 223 searches, 1220 hotel-nights priced
+08:39:27 243 searches, 1293 hotel-nights priced
+08:40:19 263 searches, 1492 hotel-nights priced
+08:41:14 283 searches, 1700 hotel-nights priced
+08:41:49 303 searches, 1761 hotel-nights priced
+08:42:22 323 searches, 1840 hotel-nights priced
+08:43:00 343 searches, 1963 hotel-nights priced
+08:43:39 363 searches, 2059 hotel-nights priced
+08:44:14 383 searches, 2099 hotel-nights priced
+08:44:46 403 searches, 2140 hotel-nights priced
+08:45:18 423 searches, 2186 hotel-nights priced
+08:45:53 443 searches, 2273 hotel-nights priced
+08:46:01 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 445, 'priced': 2276, 'available': 2276, 'errors': 1, 'stored_nights': 36537, 'ids_coverage': '589/1500'}
