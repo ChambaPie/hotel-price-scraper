@@ -1405,6 +1405,7 @@ ta:g580235-d654794,agoda,,,,,,,,not found,2026-11-24T05:29:54+00:00
 ta:g580240-d12295439,agoda,7237601,75915,Borgo Del Cabreo,,,,1.0,ok,2026-11-23T20:42:58+00:00
 ta:g580240-d267490,agoda,,,,,,,,not found,2026-11-23T20:42:58+00:00
 ta:g580240-d618893,agoda,536810,75915,Villa Bordoni,,,,1.0,ok,2026-11-24T09:58:17+00:00
+ta:g580240-d8281699,agoda,,,,,,,,not found,2026-12-16T16:41:05+00:00
 ta:g580246-d1035722,agoda,,,,,,,,not found,2026-11-23T20:42:58+00:00
 ta:g580246-d1109668,agoda,,,,,,,,not found,2026-11-24T05:29:54+00:00
 ta:g580246-d1171946,agoda,35752521,164416,Hotel Sirenetta,41.492496490478516,12.587794303894043,444.88,1.0,not found,2026-11-23T20:42:58+00:00
@@ -3000,6 +3001,7 @@ ta:g580235-d654790,edreams,,,,,,,,not found,2026-11-25T11:43:30+00:00
 ta:g580235-d654794,edreams,13394498,,Lindenhof Pure Luxury & Spa DolceVita Resort,46.650233,11.008106,0.48,0.486,not found,2026-11-25T11:43:30+00:00
 ta:g580240-d267490,edreams,,,,,,,,not found,2026-11-25T04:01:46+00:00
 ta:g580240-d618893,edreams,2373,,Villa Katy,45.528968,10.7272,220.57,0.476,not found,2026-11-25T15:34:36+00:00
+ta:g580240-d8281699,edreams,,,,,,,,not found,2026-12-16T16:12:46+00:00
 ta:g580246-d1035722,edreams,10823140,,Hotel Delle Nazioni,45.6003,12.88766,26.16,1.0,not found,2026-11-25T07:52:39+00:00
 ta:g580246-d1109668,edreams,13074617,,Hanoi Milton Boutique Hotel,21.03488,105.847748,8601.37,0.848,not found,2026-11-25T07:52:39+00:00
 ta:g580246-d1171946,edreams,9067430,,Hotel Sirenetta,45.49585,12.616689,0.37,1.0,ok,2026-11-25T07:52:39+00:00
@@ -4603,6 +4605,7 @@ ta:g580235-d654794,hrs,13637,203496,Lindenhof Design Hotel,46.651432,11.002196,0
 ta:g580240-d12295439,hrs,882152,9829,Borgo Del Cabreo,43.5866,11.30698,0.04,1.0,ok,2026-11-24T09:58:30+00:00
 ta:g580240-d267490,hrs,2012766,9829,Ancora Del Chianti,43.61994,11.32122,1.0,0.582,not found,2026-11-24T10:24:25+00:00
 ta:g580240-d618893,hrs,1153497,9829,Villa Bordoni,43.58605,11.28833,0.0,1.0,ok,2026-11-24T20:19:19+00:00
+ta:g580240-d8281699,hrs,384199,213216,Relais Valle Orientina,42.648354,11.708679,106.19,0.286,not found,2026-12-16T16:12:54+00:00
 ta:g580246-d1035722,hrs,439084,212151,Hotel Delle Nazioni,45.65492,13.09715,43.42,1.0,not found,2026-11-24T15:33:00+00:00
 ta:g580246-d1109668,hrs,1195571,3314053,Milton Boutique Hotel Adults Only,45.48986,12.60249,0.03,0.737,ok,2026-11-24T15:33:00+00:00
 ta:g580246-d1171946,hrs,445118,14563,Hotel Sirenetta,45.493636,12.613204,0.04,1.0,ok,2026-11-24T15:33:00+00:00
@@ -5211,6 +5214,7 @@ ta:g274887-d20767878,official,"synxis:{""chain"":""5375"",""code"":""17478"",""h
 ta:g274887-d23595417,official,"synxis:{""chain"":""5375"",""code"":""35011"",""host"":""be.synxis.com""}",,Emerald Hotel & Suites,,,,,ok,2026-12-09T18:47:01+00:00
 ta:g274887-d276381,official,"synxis:{""chain"":""5375"",""code"":""67922"",""host"":""be.synxis.com""}",,Boutique Hotel Victoria Budapest,,,,,ok,2026-11-24T10:24:08+00:00
 ta:g274887-d285437,official,,,Corinthia Budapest,,,,,not found,2026-12-12T23:44:01+00:00
+ta:g274887-d602514,official,,,Anantara New York Palace Budapest Hotel,,,,,not found,2026-12-16T16:12:37+00:00
 ta:g274887-d9250207,official,"synxis:{""chain"":""5375"",""code"":""67171"",""host"":""be.synxis.com""}",,Hotel Moments Budapest,,,,,ok,2026-11-24T10:24:08+00:00
 ta:g274924-d1435845,official,,,Hotel Danubia Gate Bratislava,,,,,not found,2026-12-08T04:17:51+00:00
 ta:g274924-d669692,official,,,Arcadia Boutique Hotel,,,,,not found,2026-12-08T04:17:51+00:00
@@ -5888,7 +5892,7 @@ ta:g187901-d238819,super_com,,26578,The Best View San Gimignano Apartments,43.49
 ta:g187902-d195711,super_com,,26577,Vittoria Design Hotel Di Luce Hotels,43.316696,11.344293,0.85,0.186,not found,2026-12-09T11:05:08+00:00
 ta:g187902-d4718444,super_com,,26577,Hotel Arcobaleno Siena,43.333786,11.310291,0.21,0.4,not found,2026-12-08T15:51:03+00:00
 ta:g187902-d585222,super_com,,26577,Residenza d'Epoca Relais Campo Regio,43.32043,11.32835,0.01,0.426,not found,2026-12-09T11:05:08+00:00
-ta:g187905-d17552629,super_com,,51005,Hotel Posta Panoramic,43.071915,12.613533,0.05,0.435,not found,2026-11-25T04:01:32+00:00
+ta:g187905-d17552629,super_com,W5VrqwAl,51005|portica-10-assisi,Portica 10,43.071465,12.613674,0.0,1.0,ok,2026-12-16T16:12:47+00:00
 ta:g187905-d1863553,super_com,,51005,Anfihouse B&B And Apartments,43.07089,12.62013,0.04,0.3,not found,2026-12-09T11:05:08+00:00
 ta:g187906-d202935,super_com,VGD4EgnG,51009|park-hotel-ai-cappuccini-gubbio,Park Hotel Ai Cappuccini,43.35635,12.566628,0.11,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g187907-d196178,super_com,dlVLkXG2,50961|locanda-della-posta-etruria-collection-perugia,Locanda Della Posta - Etruria Collection,43.109566,12.38809,0.02,1.0,ok,2026-11-25T15:34:24+00:00
@@ -6529,6 +6533,7 @@ ta:g580235-d654790,super_com,,22882,Hotel Kreuzwirt,46.64982,11.004138,0.26,0.24
 ta:g580235-d654794,super_com,,22882,Hotel Kreuzwirt,46.64982,11.004138,0.25,0.111,not found,2026-12-09T11:05:08+00:00
 ta:g580240-d267490,super_com,,33009,Viticcio,43.596123,11.309247,2.13,0.213,not found,2026-12-09T03:23:58+00:00
 ta:g580240-d618893,super_com,,33009,Agriturismo Podere Torre,43.58688,11.286971,0.14,0.176,not found,2026-12-09T11:05:08+00:00
+ta:g580240-d8281699,super_com,,33009,Torrione Apartment,43.54741,11.311086,1.77,0.205,not found,2026-12-16T16:12:47+00:00
 ta:g580246-d1035722,super_com,,42769,Residence Panama,45.491398,12.608458,1.27,0.37,not found,2026-12-09T07:14:29+00:00
 ta:g580246-d1109668,super_com,,42769,Residence Panama,45.491398,12.608458,0.48,0.069,not found,2026-12-09T07:14:29+00:00
 ta:g580246-d1171946,super_com,,42769,Hotel Savoia,45.49547,12.61691,0.35,0.4,not found,2026-12-09T07:14:29+00:00
@@ -8123,6 +8128,7 @@ ta:g580235-d654790,trip_com,9516796,49446|106,Feldhof DolceVita Resort,46.651749
 ta:g580235-d654794,trip_com,133359879,31712|28,Lindenhof,47.804131,12.632145,177.68,1.0,not found,2026-11-24T20:19:31+00:00
 ta:g580240-d267490,trip_com,45574909,82929|106,Ancora del Chianti,43.619939,11.321224,1.0,0.582,not found,2026-11-24T10:24:13+00:00
 ta:g580240-d618893,trip_com,9907420,82929|106,Villa Bordoni,43.586051,11.288334,0.0,1.0,ok,2026-11-24T20:19:31+00:00
+ta:g580240-d8281699,trip_com,132450704,48984|106,"Casa Chianni ""La Pieve"" Panoramic Views in the Heart of Tuscany",43.49986,10.639913,55.47,0.286,not found,2026-12-16T16:13:02+00:00
 ta:g580246-d1035722,trip_com,4355142,49226|106,Hotel Delle Nazioni,45.485295,12.594673,0.02,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g580246-d1109668,trip_com,4325580,49226|106,Milton Boutique Hotel - Adults Only,45.489988,12.60279,0.01,0.737,ok,2026-11-24T15:33:00+00:00
 ta:g580246-d1171946,trip_com,3661186,49226|106,Hotel Sirenetta,45.493394,12.613372,0.01,1.0,ok,2026-11-24T15:33:00+00:00
@@ -9685,6 +9691,7 @@ ta:g580235-d654790,vio,2305355,,Feldhof DolceVita Resort,46.65175,11.00601,0.03,
 ta:g580235-d654794,vio,5286935,,Lindenhof Pure Luxury & Spa DolceVita Resort,46.65119,11.00216,0.05,0.486,ok,2026-11-25T00:10:03+00:00
 ta:g580240-d267490,vio,,,,,,,,not found,2026-11-24T20:19:13+00:00
 ta:g580240-d618893,vio,1938412,,Villa Bordoni,43.58605,11.28833,0.0,1.0,ok,2026-11-25T04:01:06+00:00
+ta:g580240-d8281699,vio,,,,,,,,not found,2026-12-16T16:12:39+00:00
 ta:g580246-d1035722,vio,1070757,,Hotel Delle Nazioni,43.77709,11.24571,217.86,1.0,not found,2026-11-24T20:19:13+00:00
 ta:g580246-d1109668,vio,18327451,,Milton Boutique Hotel - Adults Only,45.48986,12.60249,0.03,0.737,ok,2026-11-24T20:19:13+00:00
 ta:g580246-d1171946,vio,1475566,,La Sirenetta,42.806007,13.941837,317.04,0.9,not found,2026-11-24T20:19:13+00:00
