@@ -1,29 +1,29 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 179 of 300 due (3 with a list of sellers); coverage 584/1500; official site listed for 303, website address known for 766.
+Checked 125 of 125 due (6 with a list of sellers); coverage 590/1500; official site listed for 304, website address known for 779.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 452 |
-| Priceline | 342 |
+| Booking.com | 457 |
+| Priceline | 345 |
 | Expedia | 334 |
 | Hotels.com | 324 |
-| Official site | 303 |
-| Super.com | 301 |
+| Official site | 304 |
+| Super.com | 302 |
 | Travelocity.com | 280 |
+| Agoda | 245 |
 | Orbitz.com | 244 |
 | CheapTickets.com | 243 |
-| Agoda | 243 |
-| Trip.com | 240 |
-| Bluepillow.com | 236 |
-| eDreams | 222 |
+| Trip.com | 241 |
+| Bluepillow.com | 240 |
+| eDreams | 223 |
+| Etrip.net | 223 |
 | Hotel Booking Zone | 222 |
-| Etrip.net | 219 |
-| Vio.com | 203 |
-| Tripadvisor.com | 187 |
-| goseek.com | 177 |
-| dealbase.com | 170 |
-| Reserving | 155 |
+| Vio.com | 207 |
+| Tripadvisor.com | 189 |
+| goseek.com | 181 |
+| dealbase.com | 171 |
+| Reserving | 156 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 106 |
@@ -42,7 +42,7 @@ Checked 179 of 300 due (3 with a list of sellers); coverage 584/1500; official s
 | ZenHotels.com | 54 |
 | CHECK24.de | 44 |
 | HolidayCheck.at | 43 |
-| Tripening Hotels | 41 |
+| Tripening Hotels | 43 |
 | Best Hotel Deals | 39 |
 | HomeToGo | 34 |
 | Skyscanner | 29 |
@@ -83,13 +83,13 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 60 |
-| Visit site=bluepillow.com | 45 |
+| Visit site=bluepillow.com | 46 |
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 31 |
+| Visit site=deals.etrip.net | 22 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
-| Visit site=deals.etrip.net | 18 |
 | Visit site=deals.tripening.com | 18 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=agoda.com | 15 |
@@ -101,9 +101,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=catchit.com | 6 |
+| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 6 |
 | Visit site=upps.at | 5 |
-| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
 | Visit site=reservationday.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
