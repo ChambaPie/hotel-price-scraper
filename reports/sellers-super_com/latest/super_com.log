@@ -1,7 +1,8 @@
-08:32:01 20 searches, 15 hotel-nights priced
-08:32:33 40 searches, 37 hotel-nights priced
-08:33:15 60 searches, 74 hotel-nights priced
-08:34:13 80 searches, 103 hotel-nights priced
-08:34:55 100 searches, 134 hotel-nights priced
-08:35:24 120 searches, 150 hotel-nights priced
-08:35:26 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 150, 'available': 150, 'errors': 0, 'stored_nights': 2612, 'ids_coverage': '591/1500'}
+12:22:18 area 51920 2027-07-19: search failed
+12:22:18 3 searches, 2 hotel-nights priced
+12:22:58 23 searches, 15 hotel-nights priced
+12:23:23 43 searches, 21 hotel-nights priced
+12:24:03 63 searches, 35 hotel-nights priced
+12:24:52 83 searches, 59 hotel-nights priced
+12:25:26 103 searches, 72 hotel-nights priced
+12:25:52 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 91, 'available': 91, 'errors': 1, 'stored_nights': 2553, 'ids_coverage': '591/1500'}
