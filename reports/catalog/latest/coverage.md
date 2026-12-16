@@ -12,13 +12,13 @@
 | Budapest | HU | 9 |
 | Scena | IT | 9 |
 | Katowice | PL | 9 |
-| Seefeld in Tirol | AT | 8 |
 | Wien | AT | 8 |
 | Ancona | IT | 8 |
 | Tivat | ME | 8 |
 | Zakopane | PL | 8 |
 | Timișoara | RO | 8 |
 | Salzburg | AT | 7 |
+| Seefeld in Tirol | AT | 7 |
 | Banja Luka | BA | 7 |
 | Pilsen | CZ | 7 |
 | Lido di Iesolo | IT | 7 |
@@ -36,9 +36,9 @@
 | Florence | IT | 5 |
 | Krakow | PL | 5 |
 | Stari Grad | RS | 5 |
+| Neustift im Stubaital | AT | 4 |
 | Sölden | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
 | Zürich | CH | 4 |
 | Leipzig | DE | 4 |
 | Belfort | FR | 4 |
-| Cannes | FR | 4 |

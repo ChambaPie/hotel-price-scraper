@@ -1,19 +1,19 @@
-## Catalog: 96349 active properties, 1500 watched
+## Catalog: 96339 active properties, 1500 watched
 
-TripAdvisor keys this run: 338 listed, 0 never listed yet (of 7100); 460 Xotelo requests; 1510 s.
+TripAdvisor keys this run: 388 listed, 0 never listed yet (of 7100); 469 Xotelo requests; 1506 s.
 
-Official stars matched from OpenStreetMap: 699 properties this run.
+Official stars matched from OpenStreetMap: 467 properties this run.
 
-Drive times: 209 routed now, 10024 from cache, 0 pending, 0 unroutable, 2 left out (over the limit).
+Drive times: 88 routed now, 8035 from cache, 0 pending, 0 unroutable, 2 left out (over the limit).
 
 Watched by reason: rule 1: 700, rule 2: 500, rule 3: 300 (rule 1 = official 4-5*, rule 2 = hotel rated >= 4.5, rule 3 = B&B rated >= 4.5)
 
 | Country | bed_and_breakfast | hotel | Watched |
 |---|---|---|---|
-| IT | 16744 | 20474 | 866 |
-| AT | 4596 | 7670 | 247 |
-| DE | 2693 | 8654 | 53 |
-| HR | 2216 | 3982 | 30 |
+| IT | 16792 | 20496 | 866 |
+| AT | 4563 | 7617 | 247 |
+| DE | 2701 | 8653 | 53 |
+| HR | 2216 | 3981 | 30 |
 | FR | 1769 | 4045 | 79 |
 | CH | 1333 | 3991 | 106 |
 | CZ | 1396 | 3873 | 54 |
