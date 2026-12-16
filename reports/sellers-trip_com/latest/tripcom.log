@@ -1,10 +1,7 @@
-08:31:57 The Alpina Gstaad 2027-05-04: not in the answer ([])
-08:32:19 The Alpina Gstaad 2027-11-02: not in the answer ([])
-08:32:44 Hotel Gletschergarten 2027-11-17: not in the answer ([])
-08:50:03 The Dolder Grand 2027-02-18: Page.goto: Timeout 60000ms exceeded.
+12:22:22 Hotel Roberta Alpine Adults On 2027-03-11: not in the answer ([])
+12:22:44 Hotel Roberta Alpine Adults On 2027-09-09: not in the answer ([])
+12:23:13 Hotel Baita Montana 2027-06-06: not in the answer ([])
+12:35:17 Villa Fiorella Art Hotel 2027-06-25: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
-08:54:40 Henriette Stadthotel Vienna 2027-08-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
-09:01:35 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 160, 'priced': 97, 'available': 60, 'errors': 2, 'missing': 63, 'stored_nights': 1284, 'ids_coverage': '1260/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=329
+12:52:22 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 45, 'available': 13, 'errors': 1, 'missing': 74, 'stored_nights': 1232, 'ids_coverage': '1260/1500'}
