@@ -1,19 +1,19 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 581/1500; official site listed for 302, website address known for 774.
+Checked 179 of 300 due (3 with a list of sellers); coverage 584/1500; official site listed for 303, website address known for 766.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 449 |
+| Booking.com | 452 |
 | Priceline | 342 |
 | Expedia | 334 |
 | Hotels.com | 324 |
-| Official site | 302 |
+| Official site | 303 |
 | Super.com | 301 |
 | Travelocity.com | 280 |
 | Orbitz.com | 244 |
 | CheapTickets.com | 243 |
-| Agoda | 242 |
+| Agoda | 243 |
 | Trip.com | 240 |
 | Bluepillow.com | 236 |
 | eDreams | 222 |
@@ -53,7 +53,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 581/1500; official site 
 | Michelin Guide Hotels | 25 |
 | BusinessHotels.com | 19 |
 | HolidayCheck.de | 17 |
-| Bed-and-Breakfast.it | 16 |
+| Bed-and-Breakfast.it | 17 |
 | mrandmrssmith.com | 16 |
 | CHECK24 | 15 |
 | Hotelsnest.com | 14 |
@@ -63,9 +63,9 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 581/1500; official site 
 | Relais & Châteaux | 6 |
 | SKYLARK | 6 |
 | müv AI | 5 |
+| Agriturismo.farm | 5 |
 | hutchgo (Hutchison Travel Limited) | 5 |
 | Design Hotels | 5 |
-| Agriturismo.farm | 4 |
 | Halalbooking.com | 3 |
 | Szallas.hu | 3 |
 | Hotel prive | 2 |
@@ -83,7 +83,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 60 |
-| Visit site=bluepillow.com | 44 |
+| Visit site=bluepillow.com | 45 |
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 31 |
