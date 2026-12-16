@@ -1,24 +1,22 @@
-16:12:47 id Vitigliano Tuscan Relais & Spa: not found    km
-16:13:17 20 searches, 48 hotel-nights priced
-16:13:55 40 searches, 204 hotel-nights priced
-16:14:29 60 searches, 300 hotel-nights priced
-16:14:58 80 searches, 324 hotel-nights priced
-16:15:33 100 searches, 409 hotel-nights priced
-16:16:03 120 searches, 441 hotel-nights priced
-16:16:40 140 searches, 486 hotel-nights priced
-16:17:09 160 searches, 525 hotel-nights priced
-16:17:39 180 searches, 589 hotel-nights priced
-16:18:10 200 searches, 651 hotel-nights priced
-16:18:42 220 searches, 749 hotel-nights priced
-16:19:18 240 searches, 860 hotel-nights priced
-16:19:52 260 searches, 928 hotel-nights priced
-16:20:28 280 searches, 1056 hotel-nights priced
-16:21:02 300 searches, 1142 hotel-nights priced
-16:21:36 320 searches, 1201 hotel-nights priced
-16:22:09 340 searches, 1238 hotel-nights priced
-16:22:55 360 searches, 1427 hotel-nights priced
-16:23:44 380 searches, 1657 hotel-nights priced
-16:24:37 400 searches, 1874 hotel-nights priced
-16:25:27 420 searches, 2100 hotel-nights priced
-16:26:23 440 searches, 2482 hotel-nights priced
-16:26:39 edreams: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 444, 'priced': 2579, 'available': 2579, 'errors': 0, 'stored_nights': 36713, 'ids_coverage': '588/1500'}
+20:04:47 20 searches, 468 hotel-nights priced
+20:06:01 40 searches, 959 hotel-nights priced
+20:06:59 60 searches, 1454 hotel-nights priced
+20:08:00 80 searches, 1931 hotel-nights priced
+20:08:48 100 searches, 2191 hotel-nights priced
+20:09:24 120 searches, 2249 hotel-nights priced
+20:10:02 140 searches, 2331 hotel-nights priced
+20:10:44 160 searches, 2492 hotel-nights priced
+20:11:30 180 searches, 2691 hotel-nights priced
+20:12:04 200 searches, 2760 hotel-nights priced
+20:12:42 220 searches, 2936 hotel-nights priced
+20:13:21 240 searches, 3195 hotel-nights priced
+20:13:58 260 searches, 3454 hotel-nights priced
+20:14:35 280 searches, 3671 hotel-nights priced
+20:15:15 300 searches, 3865 hotel-nights priced
+20:16:02 320 searches, 4236 hotel-nights priced
+20:16:47 340 searches, 4618 hotel-nights priced
+20:17:26 360 searches, 4845 hotel-nights priced
+20:18:01 380 searches, 4895 hotel-nights priced
+20:18:34 400 searches, 5024 hotel-nights priced
+20:19:09 420 searches, 5054 hotel-nights priced
+20:19:38 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 435, 'priced': 5111, 'available': 5111, 'errors': 0, 'stored_nights': 38213, 'ids_coverage': '588/1500'}
