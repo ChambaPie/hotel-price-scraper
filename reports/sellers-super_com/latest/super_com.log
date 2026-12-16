@@ -1,8 +1,9 @@
-12:22:18 area 51920 2027-07-19: search failed
-12:22:18 3 searches, 2 hotel-nights priced
-12:22:58 23 searches, 15 hotel-nights priced
-12:23:23 43 searches, 21 hotel-nights priced
-12:24:03 63 searches, 35 hotel-nights priced
-12:24:52 83 searches, 59 hotel-nights priced
-12:25:26 103 searches, 72 hotel-nights priced
-12:25:52 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 91, 'available': 91, 'errors': 1, 'stored_nights': 2553, 'ids_coverage': '591/1500'}
+16:12:53 id Vitigliano Tuscan Relais & Spa: not found lVznx1Vl Torrione Apartment 1.77 km (19 hotels in the area)
+16:12:53 id Portica 10: ok W5VrqwAl Portica 10 0.0 km (136 hotels in the area)
+16:13:32 22 searches, 17 hotel-nights priced
+16:14:26 42 searches, 32 hotel-nights priced
+16:15:10 62 searches, 40 hotel-nights priced
+16:15:54 82 searches, 50 hotel-nights priced
+16:16:38 102 searches, 72 hotel-nights priced
+16:17:17 122 searches, 93 hotel-nights priced
+16:17:20 super.com: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 122, 'priced': 93, 'available': 93, 'errors': 0, 'stored_nights': 2555, 'ids_coverage': '591/1500'}
