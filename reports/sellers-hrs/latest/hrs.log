@@ -1,2 +1,3 @@
-12:21:46 took HRS's own hotel search from its results page
-12:31:48 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6042, 'available': 1225, 'errors': 0, 'stored_nights': 95075, 'ids_coverage': '931/1500'}
+16:12:59 id Vitigliano Tuscan Relais & Spa: not found 384199 Relais Valle Orientina 106.19 km
+16:13:01 took HRS's own hotel search from its results page
+16:23:46 hrs: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 246, 'priced': 6042, 'available': 1245, 'errors': 0, 'stored_nights': 95075, 'ids_coverage': '931/1500'}
