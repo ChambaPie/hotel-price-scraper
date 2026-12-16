@@ -1,10 +1,7 @@
-00:50:12 Hotel Edelweiss Berchtesgaden  2027-05-21: not in the answer ([])
-00:50:34 Hotel Edelweiss Berchtesgaden  2027-11-19: not in the answer ([])
-00:51:01 Kral - Residenz Erlangen 2027-03-02: not in the answer ([])
-00:55:02 G Hotel Pescara 2027-07-17: Page.goto: Timeout 60000ms exceeded.
+04:41:07 Hotel Continental Wellness & S 2026-12-25: not in the answer ([])
+04:41:38 Hotel Eden 2027-09-19: not in the answer ([])
+04:42:06 Moscova Luxury B&B 2027-06-07: not in the answer ([])
+05:00:41 Palazzo San Lorenzo 2027-01-08: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=407
-01:07:02 Maison la Minervetta 2027-08-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=365
-01:20:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 150, 'priced': 87, 'available': 52, 'errors': 2, 'missing': 63, 'stored_nights': 1274, 'ids_coverage': '1260/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
+05:10:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 185, 'priced': 129, 'available': 83, 'errors': 1, 'missing': 56, 'stored_nights': 1316, 'ids_coverage': '1260/1500'}
