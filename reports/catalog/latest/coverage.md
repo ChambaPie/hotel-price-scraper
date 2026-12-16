@@ -1,4 +1,4 @@
-## Coverage: 3966 of 5912 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3958 of 5912 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -13,6 +13,7 @@
 | Scena | IT | 9 |
 | Katowice | PL | 9 |
 | Wien | AT | 8 |
+| München | DE | 8 |
 | Ancona | IT | 8 |
 | Tivat | ME | 8 |
 | Zakopane | PL | 8 |
@@ -29,7 +30,6 @@
 | Genève | CH | 5 |
 | Praha | CZ | 5 |
 | Karlovy Vary | CZ | 5 |
-| München | DE | 5 |
 | Nürnberg | DE | 5 |
 | Porec | HR | 5 |
 | Rifiano | IT | 5 |
@@ -38,7 +38,7 @@
 | Stari Grad | RS | 5 |
 | Neustift im Stubaital | AT | 4 |
 | Sölden | AT | 4 |
+| Ischgl | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
 | Zürich | CH | 4 |
 | Leipzig | DE | 4 |
-| Belfort | FR | 4 |
