@@ -1,10 +1,8 @@
-07:52:23 download.geofabrik.de: try 1 failed: <urlopen error [Errno 101] Network is unreachable>
-07:52:29 download.geofabrik.de: try 2 failed: <urlopen error [Errno 111] Connection refused>
-07:52:39 download.geofabrik.de: try 3 failed: <urlopen error [Errno 111] Connection refused>
-07:52:54 extract index not reachable: https://download.geofabrik.de/index-v1.json: <urlopen error [Errno 111] Connection refused>
+05:03:30 nord-est: 7 properties, 55486 feature points, 15 cities, 808 s
+05:22:56 austria: 1 properties, 144 feature points, 0 cities, 1166 s
 ## Type of place
 
-Processed 0 of 8 due from 0 OpenStreetMap extracts (0 MB, -1 failed); coverage 1492/1500.
+Processed 8 of 8 due from 2 OpenStreetMap extracts (1447 MB, 0 failed); coverage 1500/1500.
 
-Tags: 
+Tags: mountain 548, city 498, vineyards 427, ski 383, old_town 359, beach 357, major_city 313, sea 276, countryside 211, thermal 141, lake 137
 
