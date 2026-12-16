@@ -1,5 +1,7 @@
-16:13:06 id Vitigliano Tuscan Relais & Spa: not found 132450704 Casa Chianni "La Pieve" Panora 55.47 km
-16:13:33 I Cordari B&B 2027-05-30: not in the answer ([])
-16:13:55 I Cordari B&B 2027-11-28: not in the answer ([])
-16:14:28 Navicri B&B 2027-03-12: not in the answer ([])
-16:43:07 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 140, 'priced': 67, 'available': 27, 'errors': 0, 'missing': 73, 'stored_nights': 1254, 'ids_coverage': '1259/1500'}
+20:04:11 Boutique Skipass Superior Hote 2027-02-16: not in the answer ([])
+20:04:33 Boutique Skipass Superior Hote 2027-08-17: not in the answer ([])
+20:04:59 Barbo Palace Apartments and Ro 2027-07-31: not in the answer ([])
+20:22:20 Cortisen am See - Adults Only 2027-05-28: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
+20:33:52 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 181, 'priced': 118, 'available': 82, 'errors': 1, 'missing': 63, 'stored_nights': 1305, 'ids_coverage': '1259/1500'}
