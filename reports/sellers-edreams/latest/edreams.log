@@ -1,24 +1,23 @@
-08:31:29 20 searches, 44 hotel-nights priced
-08:32:01 40 searches, 174 hotel-nights priced
-08:32:53 60 searches, 407 hotel-nights priced
-08:33:41 80 searches, 571 hotel-nights priced
-08:34:16 100 searches, 659 hotel-nights priced
-08:34:46 120 searches, 686 hotel-nights priced
-08:35:48 Al Giardino degli Etruschi 2027-07-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-08:36:22 143 searches, 803 hotel-nights priced
-08:36:58 163 searches, 889 hotel-nights priced
-08:37:32 183 searches, 965 hotel-nights priced
-08:38:11 203 searches, 1064 hotel-nights priced
-08:38:54 223 searches, 1220 hotel-nights priced
-08:39:27 243 searches, 1293 hotel-nights priced
-08:40:19 263 searches, 1492 hotel-nights priced
-08:41:14 283 searches, 1700 hotel-nights priced
-08:41:49 303 searches, 1761 hotel-nights priced
-08:42:22 323 searches, 1840 hotel-nights priced
-08:43:00 343 searches, 1963 hotel-nights priced
-08:43:39 363 searches, 2059 hotel-nights priced
-08:44:14 383 searches, 2099 hotel-nights priced
-08:44:46 403 searches, 2140 hotel-nights priced
-08:45:18 423 searches, 2186 hotel-nights priced
-08:45:53 443 searches, 2273 hotel-nights priced
-08:46:01 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 445, 'priced': 2276, 'available': 2276, 'errors': 1, 'stored_nights': 36537, 'ids_coverage': '589/1500'}
+12:22:41 20 searches, 30 hotel-nights priced
+12:23:14 40 searches, 352 hotel-nights priced
+12:23:49 60 searches, 850 hotel-nights priced
+12:24:23 80 searches, 1363 hotel-nights priced
+12:24:42 INNSiDE by Meliá Prague Old To 2027-10-19: HTTP 520: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/err
+12:25:01 103 searches, 1856 hotel-nights priced
+12:25:35 123 searches, 2121 hotel-nights priced
+12:26:05 143 searches, 2544 hotel-nights priced
+12:26:35 163 searches, 2922 hotel-nights priced
+12:27:04 183 searches, 3353 hotel-nights priced
+12:27:33 203 searches, 3375 hotel-nights priced
+12:28:04 223 searches, 3427 hotel-nights priced
+12:28:35 243 searches, 3476 hotel-nights priced
+12:29:08 263 searches, 3545 hotel-nights priced
+12:29:48 283 searches, 3659 hotel-nights priced
+12:30:30 303 searches, 3808 hotel-nights priced
+12:31:11 323 searches, 3848 hotel-nights priced
+12:31:40 343 searches, 3893 hotel-nights priced
+12:32:09 363 searches, 3941 hotel-nights priced
+12:32:42 383 searches, 4005 hotel-nights priced
+12:33:18 403 searches, 4108 hotel-nights priced
+12:33:57 423 searches, 4186 hotel-nights priced
+12:34:17 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 4202, 'available': 4202, 'errors': 1, 'stored_nights': 36540, 'ids_coverage': '589/1500'}
