@@ -1,7 +1,10 @@
-04:41:07 Hotel Continental Wellness & S 2026-12-25: not in the answer ([])
-04:41:38 Hotel Eden 2027-09-19: not in the answer ([])
-04:42:06 Moscova Luxury B&B 2027-06-07: not in the answer ([])
-05:00:41 Palazzo San Lorenzo 2027-01-08: Page.goto: Timeout 60000ms exceeded.
+08:31:57 The Alpina Gstaad 2027-05-04: not in the answer ([])
+08:32:19 The Alpina Gstaad 2027-11-02: not in the answer ([])
+08:32:44 Hotel Gletschergarten 2027-11-17: not in the answer ([])
+08:50:03 The Dolder Grand 2027-02-18: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-05:10:27 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 185, 'priced': 129, 'available': 83, 'errors': 1, 'missing': 56, 'stored_nights': 1316, 'ids_coverage': '1260/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
+08:54:40 Henriette Stadthotel Vienna 2027-08-26: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+09:01:35 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 160, 'priced': 97, 'available': 60, 'errors': 2, 'missing': 63, 'stored_nights': 1284, 'ids_coverage': '1260/1500'}
