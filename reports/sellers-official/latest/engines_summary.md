@@ -1,9 +1,9 @@
 ## Official sites (booking engines)
 
-- ids_due: 0
+- ids_due: 1
 - ids_found: 0
-- hotels_priced: 117
-- nights: 15018
-- errors: 90
+- hotels_priced: 126
+- nights: 16965
+- errors: 93
 - shared_codes: 0
 - ids_coverage: 232/310 hotels on seekda, d_edge, simplebooking, hotelnetsolutions, ericsoft, synxis, blastness
