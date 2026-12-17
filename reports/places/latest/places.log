@@ -1,10 +1,7 @@
-20:00:04 download.geofabrik.de: try 1 failed: <urlopen error [Errno 101] Network is unreachable>
-20:00:17 download.geofabrik.de: try 2 failed: <urlopen error [Errno 111] Connection refused>
-20:00:28 download.geofabrik.de: try 3 failed: <urlopen error [Errno 111] Connection refused>
-20:00:43 extract index not reachable: https://download.geofabrik.de/index-v1.json: <urlopen error [Errno 111] Connection refused>
+16:55:35 centro: 1 properties, 2028 feature points, 0 cities, 472 s
 ## Type of place
 
-Processed 0 of 1 due from 0 OpenStreetMap extracts (0 MB, -1 failed); coverage 1499/1500.
+Processed 1 of 1 due from 1 OpenStreetMap extracts (389 MB, 0 failed); coverage 1500/1500.
 
-Tags: 
+Tags: mountain 547, city 497, vineyards 430, ski 383, old_town 360, beach 357, major_city 313, sea 274, countryside 212, thermal 141, lake 138
 
