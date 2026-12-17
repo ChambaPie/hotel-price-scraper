@@ -1,10 +1,19 @@
-11:26:56 Hotel Singer – Relais & Châtea 2027-05-08: not in the answer ([])
-11:27:18 Hotel Singer – Relais & Châtea 2027-11-06: not in the answer ([])
-11:27:42 L'Aiguille Grive Chalets Hotel 2027-10-01: not in the answer ([])
-11:45:30 Schloss Elmau Luxury Spa Retre 2027-11-05: Page.goto: Timeout 60000ms exceeded.
+15:18:38 Alm- & Wellnesshotel Alpenhof 2027-08-24: not in the answer ([])
+15:19:01 Hotel Edelweiss Berchtesgaden  2027-05-31: not in the answer ([])
+15:19:23 Hotel Edelweiss Berchtesgaden  2027-11-29: not in the answer ([])
+15:22:45 Kimpton MAIN FRANKFURT by IHG 2027-01-01: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=306
-11:57:00 Vila Vita Pannonia 2027-10-03: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=250
+15:26:12 Borgo Santandrea 2027-05-14: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=581
-11:57:04 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 35, 'available': 17, 'errors': 2, 'missing': 73, 'stored_nights': 1213, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=102
+15:33:11 Hotel Lorelei Londres 2027-08-22: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=365
+15:42:36 The Dante House by House in Na 2027-04-21: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
+15:47:46 ToledoStation B&B 2027-06-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
+15:48:38 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 135, 'priced': 79, 'available': 40, 'errors': 5, 'missing': 56, 'stored_nights': 1257, 'ids_coverage': '1259/1500'}
