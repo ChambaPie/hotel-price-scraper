@@ -1,49 +1,49 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 157 of 268 due (1 with a list of sellers); coverage 591/1500; official site listed for 305, website address known for 768.
+Checked 111 of 111 due (6 with a list of sellers); coverage 597/1500; official site listed for 308, website address known for 768.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 458 |
-| Priceline | 346 |
-| Expedia | 334 |
-| Hotels.com | 324 |
-| Official site | 305 |
-| Super.com | 302 |
-| Travelocity.com | 280 |
-| Agoda | 245 |
-| Orbitz.com | 244 |
-| CheapTickets.com | 243 |
-| Trip.com | 241 |
-| Bluepillow.com | 240 |
-| eDreams | 223 |
-| Etrip.net | 223 |
+| Booking.com | 463 |
+| Priceline | 349 |
+| Expedia | 338 |
+| Hotels.com | 328 |
+| Official site | 308 |
+| Super.com | 303 |
+| Travelocity.com | 283 |
+| Agoda | 247 |
+| Orbitz.com | 246 |
+| CheapTickets.com | 245 |
+| Trip.com | 243 |
+| Bluepillow.com | 243 |
+| Etrip.net | 228 |
+| eDreams | 225 |
 | Hotel Booking Zone | 222 |
-| Vio.com | 207 |
-| Tripadvisor.com | 189 |
-| goseek.com | 181 |
-| dealbase.com | 171 |
-| Reserving | 156 |
+| Vio.com | 211 |
+| Tripadvisor.com | 191 |
+| goseek.com | 185 |
+| dealbase.com | 173 |
+| Reserving | 159 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
-| TravelUp | 106 |
-| Evendo | 103 |
+| TravelUp | 107 |
+| Evendo | 104 |
 | Wego.com | 97 |
 | Kiwi.com | 94 |
 | Traveluro | 93 |
 | Clicktrip.com | 77 |
 | Closest Hotel | 69 |
-| KAYAK.com | 65 |
-| Stayforlong | 65 |
+| KAYAK.com | 67 |
+| Stayforlong | 66 |
 | klook | 63 |
 | momondo.com | 62 |
-| Catchit.com | 58 |
-| Hotelscombined.com | 54 |
+| Catchit.com | 59 |
+| Hotelscombined.com | 55 |
 | ZenHotels.com | 54 |
 | CHECK24.de | 44 |
 | HolidayCheck.at | 43 |
 | Tripening Hotels | 43 |
-| Best Hotel Deals | 39 |
+| Best Hotel Deals | 40 |
 | HomeToGo | 34 |
 | Skyscanner | 29 |
 | Reservation Day | 29 |
@@ -82,12 +82,12 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=accommodation.edreams.net | 60 |
+| Visit site=accommodation.edreams.net | 62 |
 | Visit site=bluepillow.com | 46 |
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
-| Visit site=cheaptickets.com | 31 |
-| Visit site=deals.etrip.net | 22 |
+| Visit site=cheaptickets.com | 32 |
+| Visit site=deals.etrip.net | 24 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
 | Visit site=deals.tripening.com | 18 |
