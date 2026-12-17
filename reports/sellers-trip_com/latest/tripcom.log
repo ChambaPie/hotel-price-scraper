@@ -1,19 +1,4 @@
-15:18:38 Alm- & Wellnesshotel Alpenhof 2027-08-24: not in the answer ([])
-15:19:01 Hotel Edelweiss Berchtesgaden  2027-05-31: not in the answer ([])
-15:19:23 Hotel Edelweiss Berchtesgaden  2027-11-29: not in the answer ([])
-15:22:45 Kimpton MAIN FRANKFURT by IHG 2027-01-01: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=250
-15:26:12 Borgo Santandrea 2027-05-14: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=102
-15:33:11 Hotel Lorelei Londres 2027-08-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=365
-15:42:36 The Dante House by House in Na 2027-04-21: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
-15:47:46 ToledoStation B&B 2027-06-11: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=126
-15:48:38 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 135, 'priced': 79, 'available': 40, 'errors': 5, 'missing': 56, 'stored_nights': 1257, 'ids_coverage': '1259/1500'}
+19:09:58 Grand Hotel Miramare 2027-02-26: not in the answer ([])
+19:10:41 Hotel Continental Wellness & S 2027-01-04: not in the answer ([])
+19:11:09 Hotel Eden 2027-09-29: not in the answer ([])
+19:39:52 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 206, 'priced': 147, 'available': 96, 'errors': 0, 'missing': 59, 'stored_nights': 1325, 'ids_coverage': '1259/1500'}
