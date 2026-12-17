@@ -1,4 +1,10 @@
-07:36:02 Relais Sant'Elena 2027-02-26: not in the answer ([])
-07:36:24 Relais Sant'Elena 2027-08-27: not in the answer ([])
-07:37:14 Bio Boutique Hotel Laurino 2027-06-20: not in the answer ([])
-08:06:06 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 44, 'available': 18, 'errors': 0, 'missing': 76, 'stored_nights': 1222, 'ids_coverage': '1259/1500'}
+11:26:56 Hotel Singer – Relais & Châtea 2027-05-08: not in the answer ([])
+11:27:18 Hotel Singer – Relais & Châtea 2027-11-06: not in the answer ([])
+11:27:42 L'Aiguille Grive Chalets Hotel 2027-10-01: not in the answer ([])
+11:45:30 Schloss Elmau Luxury Spa Retre 2027-11-05: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=306
+11:57:00 Vila Vita Pannonia 2027-10-03: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=581
+11:57:04 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 35, 'available': 17, 'errors': 2, 'missing': 73, 'stored_nights': 1213, 'ids_coverage': '1259/1500'}
