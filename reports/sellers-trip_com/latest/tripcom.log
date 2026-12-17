@@ -1,7 +1,4 @@
-20:04:11 Boutique Skipass Superior Hote 2027-02-16: not in the answer ([])
-20:04:33 Boutique Skipass Superior Hote 2027-08-17: not in the answer ([])
-20:04:59 Barbo Palace Apartments and Ro 2027-07-31: not in the answer ([])
-20:22:20 Cortisen am See - Adults Only 2027-05-28: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
-20:33:52 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 181, 'priced': 118, 'available': 82, 'errors': 1, 'missing': 63, 'stored_nights': 1305, 'ids_coverage': '1259/1500'}
+23:54:47 Boutique Skipass Superior Hote 2027-02-16: not in the answer ([])
+23:55:09 Boutique Skipass Superior Hote 2027-08-17: not in the answer ([])
+23:55:32 Barbo Palace Apartments and Ro 2027-01-30: not in the answer ([])
+00:24:58 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 192, 'priced': 123, 'available': 105, 'errors': 0, 'missing': 69, 'stored_nights': 1310, 'ids_coverage': '1259/1500'}
