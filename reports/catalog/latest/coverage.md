@@ -1,10 +1,10 @@
-## Coverage: 3951 of 5912 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3949 of 5912 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
 | Roma | IT | 29 |
 | Lech | AT | 22 |
-| Milano | IT | 18 |
+| Milano | IT | 19 |
 | Grado | IT | 17 |
 | Kraków | PL | 17 |
 | Nice | FR | 15 |
