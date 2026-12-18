@@ -1,13 +1,7 @@
-23:00:19 Hotel des Balances 2027-09-07: not in the answer ([])
-23:00:41 Art Deco Hotel Montana 2027-01-30: not in the answer ([])
-23:01:35 The Alpina Gstaad 2027-05-14: not in the answer ([])
-23:03:23 Hotel Fiescherblick 2027-04-04: Page.goto: Timeout 60000ms exceeded.
+02:50:51 Park Chalet Village 2027-04-27: not in the answer ([])
+02:51:13 Park Chalet Village 2027-10-26: not in the answer ([])
+02:51:38 Hotel Sporting Family Hospital 2027-07-01: not in the answer ([])
+03:06:46 Hotel Costabella 2027-04-07: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=314
-23:15:43 Beausite Zermatt 2027-02-24: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
-23:21:18 Schlossberghotel 2027-08-31: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=805
-23:30:33 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 163, 'priced': 103, 'available': 68, 'errors': 3, 'missing': 60, 'stored_nights': 1281, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=696
+03:20:53 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 44, 'available': 15, 'errors': 1, 'missing': 73, 'stored_nights': 1210, 'ids_coverage': '1259/1500'}
