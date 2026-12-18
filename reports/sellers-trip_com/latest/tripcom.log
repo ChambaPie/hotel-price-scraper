@@ -1,10 +1,4 @@
-10:32:35 Penzion Kaps 2027-01-11: not in the answer ([])
-10:32:57 Penzion Kaps 2027-07-12: not in the answer ([])
-10:33:19 Garni Hotel Berc 2027-03-25: not in the answer ([])
-10:41:07 Anantara New York Palace Budap 2027-03-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-10:58:22 Hotel Helga 2027-06-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=381
-11:02:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 182, 'priced': 120, 'available': 85, 'errors': 2, 'missing': 62, 'stored_nights': 1286, 'ids_coverage': '1259/1500'}
+14:23:01 Hotel Saalbacher Hof 2027-02-02: not in the answer ([])
+14:23:26 Hotel Das Zwölferhaus 2027-01-18: not in the answer ([])
+14:23:48 Hotel Das Zwölferhaus 2027-07-19: not in the answer ([])
+14:52:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 100, 'priced': 21, 'available': 5, 'errors': 0, 'missing': 79, 'stored_nights': 1187, 'ids_coverage': '1259/1500'}
