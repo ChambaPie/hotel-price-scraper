@@ -1,4 +1,10 @@
-06:41:33 Villa Ketty Resort 2026-12-27: not in the answer ([])
-06:41:57 Villa Denise 2027-04-24: not in the answer ([])
-06:42:19 Villa Denise 2027-10-23: not in the answer ([])
-07:11:24 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 140, 'priced': 67, 'available': 32, 'errors': 0, 'missing': 73, 'stored_nights': 1233, 'ids_coverage': '1259/1500'}
+10:32:35 Penzion Kaps 2027-01-11: not in the answer ([])
+10:32:57 Penzion Kaps 2027-07-12: not in the answer ([])
+10:33:19 Garni Hotel Berc 2027-03-25: not in the answer ([])
+10:41:07 Anantara New York Palace Budap 2027-03-07: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
+10:58:22 Hotel Helga 2027-06-12: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=381
+11:02:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 182, 'priced': 120, 'available': 85, 'errors': 2, 'missing': 62, 'stored_nights': 1286, 'ids_coverage': '1259/1500'}
