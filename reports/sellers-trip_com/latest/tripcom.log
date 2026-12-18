@@ -1,7 +1,7 @@
-18:14:03 Hotel Ravelli Luxury Spa 2027-03-31: not in the answer ([])
-18:14:25 Hotel Ravelli Luxury Spa 2027-09-29: not in the answer ([])
-18:14:48 Relais Sant'Elena 2027-03-08: not in the answer ([])
-18:20:11 B&B Il Cuore 2027-03-11: Page.goto: Timeout 60000ms exceeded.
+22:04:51 Hotel Stadler am Attersee 2027-02-02: not in the answer ([])
+22:05:13 Hotel Stadler am Attersee 2027-08-03: not in the answer ([])
+22:05:36 Boutiquehotel Bergergut 2027-05-06: not in the answer ([])
+22:32:07 Hotel Krone in Au 2027-06-07: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=493
-18:43:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 45, 'available': 21, 'errors': 1, 'missing': 72, 'stored_nights': 1211, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=369
+22:34:48 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 15, 'errors': 1, 'missing': 74, 'stored_nights': 1199, 'ids_coverage': '1259/1500'}
