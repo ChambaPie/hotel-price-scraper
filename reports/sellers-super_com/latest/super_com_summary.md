@@ -1,3 +1,3 @@
 ## Super.com
 
-Hotels found on Super.com: 591/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 120 area searches, 93 hotel-nights sold by Super.com itself; 2545 nights stored; 0 errors.
+Hotels found on Super.com: 591/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 120 area searches, 89 hotel-nights sold by Super.com itself; 2541 nights stored; 0 errors.
