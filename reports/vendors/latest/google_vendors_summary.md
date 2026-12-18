@@ -1,17 +1,17 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 597/1500; official site listed for 308, website address known for 769.
+Checked 1 of 1 due (1 with a list of sellers); coverage 598/1500; official site listed for 308, website address known for 770.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 463 |
+| Booking.com | 464 |
 | Priceline | 349 |
 | Expedia | 338 |
 | Hotels.com | 328 |
 | Official site | 308 |
 | Super.com | 303 |
 | Travelocity.com | 283 |
-| Agoda | 247 |
+| Agoda | 248 |
 | Orbitz.com | 246 |
 | CheapTickets.com | 245 |
 | Trip.com | 243 |
@@ -20,7 +20,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 597/1500; official site 
 | eDreams | 225 |
 | Hotel Booking Zone | 222 |
 | Vio.com | 211 |
-| Tripadvisor.com | 191 |
+| Tripadvisor.com | 192 |
 | goseek.com | 185 |
 | dealbase.com | 173 |
 | Reserving | 159 |
