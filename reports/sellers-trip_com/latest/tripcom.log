@@ -1,7 +1,4 @@
-02:50:51 Park Chalet Village 2027-04-27: not in the answer ([])
-02:51:13 Park Chalet Village 2027-10-26: not in the answer ([])
-02:51:38 Hotel Sporting Family Hospital 2027-07-01: not in the answer ([])
-03:06:46 Hotel Costabella 2027-04-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=696
-03:20:53 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 44, 'available': 15, 'errors': 1, 'missing': 73, 'stored_nights': 1210, 'ids_coverage': '1259/1500'}
+06:41:33 Villa Ketty Resort 2026-12-27: not in the answer ([])
+06:41:57 Villa Denise 2027-04-24: not in the answer ([])
+06:42:19 Villa Denise 2027-10-23: not in the answer ([])
+07:11:24 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 140, 'priced': 67, 'available': 32, 'errors': 0, 'missing': 73, 'stored_nights': 1233, 'ids_coverage': '1259/1500'}
