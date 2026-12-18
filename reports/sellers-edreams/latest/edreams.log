@@ -1,25 +1,23 @@
-14:23:45 20 searches, 79 hotel-nights priced
-14:24:15 40 searches, 98 hotel-nights priced
-14:24:49 60 searches, 156 hotel-nights priced
-14:25:22 80 searches, 223 hotel-nights priced
-14:25:52 100 searches, 274 hotel-nights priced
-14:26:22 120 searches, 359 hotel-nights priced
-14:26:55 140 searches, 843 hotel-nights priced
-14:27:32 160 searches, 1362 hotel-nights priced
-14:28:05 180 searches, 1867 hotel-nights priced
-14:28:38 200 searches, 2329 hotel-nights priced
-14:29:08 220 searches, 2578 hotel-nights priced
-14:29:39 240 searches, 2992 hotel-nights priced
-14:30:10 260 searches, 3390 hotel-nights priced
-14:30:39 280 searches, 3697 hotel-nights priced
-14:31:13 300 searches, 3726 hotel-nights priced
-14:31:45 320 searches, 3770 hotel-nights priced
-14:31:51 Hotel Supetar 2027-03-29: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-14:31:51 Hotel Supetar 2027-11-28: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-14:31:51 322 searches, 3773 hotel-nights priced
-14:32:24 342 searches, 3856 hotel-nights priced
-14:33:01 362 searches, 3932 hotel-nights priced
-14:33:37 382 searches, 4086 hotel-nights priced
-14:34:07 402 searches, 4147 hotel-nights priced
-14:34:37 422 searches, 4184 hotel-nights priced
-14:34:51 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 430, 'priced': 4211, 'available': 4211, 'errors': 2, 'stored_nights': 36497, 'ids_coverage': '587/1500'}
+18:14:06 20 searches, 58 hotel-nights priced
+18:14:39 40 searches, 116 hotel-nights priced
+18:15:14 60 searches, 213 hotel-nights priced
+18:15:49 80 searches, 295 hotel-nights priced
+18:16:22 100 searches, 349 hotel-nights priced
+18:16:57 120 searches, 419 hotel-nights priced
+18:17:39 140 searches, 591 hotel-nights priced
+18:18:09 160 searches, 623 hotel-nights priced
+18:18:43 180 searches, 705 hotel-nights priced
+18:19:16 200 searches, 730 hotel-nights priced
+18:19:47 220 searches, 786 hotel-nights priced
+18:20:19 240 searches, 827 hotel-nights priced
+18:20:50 260 searches, 887 hotel-nights priced
+18:21:25 280 searches, 962 hotel-nights priced
+18:21:53 300 searches, 1009 hotel-nights priced
+18:22:27 320 searches, 1090 hotel-nights priced
+18:23:03 340 searches, 1214 hotel-nights priced
+18:23:39 360 searches, 1334 hotel-nights priced
+18:24:12 380 searches, 1448 hotel-nights priced
+18:24:44 400 searches, 1498 hotel-nights priced
+18:25:19 420 searches, 1557 hotel-nights priced
+18:25:58 440 searches, 1651 hotel-nights priced
+18:26:20 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 1713, 'available': 1713, 'errors': 0, 'stored_nights': 36029, 'ids_coverage': '587/1500'}
