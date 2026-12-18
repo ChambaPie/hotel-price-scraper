@@ -1,4 +1,7 @@
-14:23:01 Hotel Saalbacher Hof 2027-02-02: not in the answer ([])
-14:23:26 Hotel Das Zwölferhaus 2027-01-18: not in the answer ([])
-14:23:48 Hotel Das Zwölferhaus 2027-07-19: not in the answer ([])
-14:52:56 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 100, 'priced': 21, 'available': 5, 'errors': 0, 'missing': 79, 'stored_nights': 1187, 'ids_coverage': '1259/1500'}
+18:14:03 Hotel Ravelli Luxury Spa 2027-03-31: not in the answer ([])
+18:14:25 Hotel Ravelli Luxury Spa 2027-09-29: not in the answer ([])
+18:14:48 Relais Sant'Elena 2027-03-08: not in the answer ([])
+18:20:11 B&B Il Cuore 2027-03-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=493
+18:43:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 117, 'priced': 45, 'available': 21, 'errors': 1, 'missing': 72, 'stored_nights': 1211, 'ids_coverage': '1259/1500'}
