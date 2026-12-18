@@ -1,32 +1,32 @@
-11:05:56 engines: 1000 watched hotels with an official website
+10:40:00 engines: 999 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-1000 of 1500 watched hotels have an official website in OpenStreetMap; 901 answered.
+999 of 1500 watched hotels have an official website in OpenStreetMap; 887 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 416 |
-| simplebooking | 107 |
-| synxis | 65 |
-| seekda | 64 |
+| (not recognised) | 403 |
+| simplebooking | 102 |
+| synxis | 67 |
+| seekda | 65 |
+| bookingexpert | 32 |
 | d_edge | 31 |
-| bookingexpert | 30 |
-| vertical_booking | 26 |
-| blastness | 17 |
+| vertical_booking | 24 |
+| blastness | 18 |
 | hotelnetsolutions | 13 |
-| ericsoft | 13 |
+| ericsoft | 12 |
 | krossbooking | 10 |
 | casablanca | 9 |
-| wubook | 9 |
 | bookassist | 9 |
 | easybooking | 8 |
+| wubook | 8 |
 | octorate | 8 |
 | feratel | 7 |
+| mews | 7 |
 | scidoo | 7 |
 | dirs21 | 6 |
-| mews | 6 |
 | reservit | 6 |
 | siteminder | 5 |
 | capcorn | 4 |
@@ -34,8 +34,8 @@
 | passepartout | 4 |
 | iperbooking | 4 |
 | cloudbeds | 3 |
+| slope | 3 |
 | smoobu | 2 |
-| slope | 2 |
 | mirai | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
@@ -44,7 +44,7 @@
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 8
+- secure-reservation.cloud: 9
 - book2.nozio.com: 4
 - hospitality-guest.teamsystem.cloud: 3
 - booking.ireservation.it: 2
@@ -85,5 +85,5 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
 
-Sites not answering 200: 403 x50, 503 x12, 404 x8, error: timed out x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, 500 x2
+Sites not answering 200: 403 x49, error: timed out x18, 503 x12, 404 x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x6, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, 500 x3
 
