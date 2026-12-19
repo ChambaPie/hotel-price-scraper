@@ -1,4 +1,19 @@
-01:55:35 Alm- & Wellnesshotel Alpenhof 2027-09-04: not in the answer ([])
-01:55:57 Hotel Edelweiss Berchtesgaden  2027-06-11: not in the answer ([])
-01:56:19 Hotel Edelweiss Berchtesgaden  2027-12-10: not in the answer ([])
-02:25:32 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 176, 'priced': 107, 'available': 57, 'errors': 0, 'missing': 69, 'stored_nights': 1269, 'ids_coverage': '1259/1500'}
+05:46:33 Cinqueterre Residence 2027-01-20: not in the answer ([])
+05:46:56 Cinqueterre Residence 2027-07-21: not in the answer ([])
+05:47:31 Grand Hotel Miramare 2027-03-09: not in the answer ([])
+05:51:53 Tivoli President Milano Hotel 2027-10-24: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
+05:54:05 Park Hyatt Milan 2027-05-09: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
+05:55:11 Hotel Calimala Milano 2027-08-23: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
+06:11:24 Londra Palace Venezia 2027-10-31: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
+06:13:19 The Gritti Palace, a Luxury Co 2027-05-31: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
+06:16:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 157, 'priced': 108, 'available': 67, 'errors': 5, 'missing': 49, 'stored_nights': 1270, 'ids_coverage': '1259/1500'}
