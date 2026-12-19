@@ -1,7 +1,4 @@
-22:04:51 Hotel Stadler am Attersee 2027-02-02: not in the answer ([])
-22:05:13 Hotel Stadler am Attersee 2027-08-03: not in the answer ([])
-22:05:36 Boutiquehotel Bergergut 2027-05-06: not in the answer ([])
-22:32:07 Hotel Krone in Au 2027-06-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=369
-22:34:48 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 15, 'errors': 1, 'missing': 74, 'stored_nights': 1199, 'ids_coverage': '1259/1500'}
+01:55:35 Alm- & Wellnesshotel Alpenhof 2027-09-04: not in the answer ([])
+01:55:57 Hotel Edelweiss Berchtesgaden  2027-06-11: not in the answer ([])
+01:56:19 Hotel Edelweiss Berchtesgaden  2027-12-10: not in the answer ([])
+02:25:32 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 176, 'priced': 107, 'available': 57, 'errors': 0, 'missing': 69, 'stored_nights': 1269, 'ids_coverage': '1259/1500'}
