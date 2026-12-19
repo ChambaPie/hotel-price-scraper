@@ -1,19 +1,19 @@
-05:46:33 Cinqueterre Residence 2027-01-20: not in the answer ([])
-05:46:56 Cinqueterre Residence 2027-07-21: not in the answer ([])
-05:47:31 Grand Hotel Miramare 2027-03-09: not in the answer ([])
-05:51:53 Tivoli President Milano Hotel 2027-10-24: Page.goto: Timeout 60000ms exceeded.
+09:37:27 Art Deco Hotel Montana 2027-02-10: not in the answer ([])
+09:38:14 The Alpina Gstaad 2027-05-25: not in the answer ([])
+09:38:36 The Alpina Gstaad 2027-11-23: not in the answer ([])
+09:41:40 Waldhotel Arosa 2027-09-16: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
-05:54:05 Park Hyatt Milan 2027-05-09: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=397
+09:57:22 The Dolder Grand 2027-03-11: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
-05:55:11 Hotel Calimala Milano 2027-08-23: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=434
+10:02:31 Zoku Vienna 2027-10-07: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=361
-06:11:24 Londra Palace Venezia 2027-10-31: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+10:03:47 Hotel Erzherzog Rainer 2027-09-22: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-06:13:19 The Gritti Palace, a Luxury Co 2027-05-31: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+10:05:08 The Guesthouse Vienna 2027-05-29: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-06:16:31 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 157, 'priced': 108, 'available': 67, 'errors': 5, 'missing': 49, 'stored_nights': 1270, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
+10:07:03 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 153, 'priced': 100, 'available': 66, 'errors': 5, 'missing': 53, 'stored_nights': 1262, 'ids_coverage': '1259/1500'}
