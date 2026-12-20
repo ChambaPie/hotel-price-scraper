@@ -1,7 +1,7 @@
-16:24:20 20 searches, 10 hotel-nights priced
-16:25:05 40 searches, 27 hotel-nights priced
-16:25:42 60 searches, 43 hotel-nights priced
-16:26:37 80 searches, 189 hotel-nights priced
-16:27:24 100 searches, 257 hotel-nights priced
-16:28:10 120 searches, 284 hotel-nights priced
-16:28:14 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 284, 'available': 284, 'errors': 0, 'stored_nights': 2731, 'ids_coverage': '589/1500'}
+20:14:58 20 searches, 12 hotel-nights priced
+20:15:44 40 searches, 23 hotel-nights priced
+20:16:11 60 searches, 29 hotel-nights priced
+20:17:44 80 searches, 341 hotel-nights priced
+20:18:46 100 searches, 441 hotel-nights priced
+20:19:40 120 searches, 458 hotel-nights priced
+20:19:42 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 458, 'available': 458, 'errors': 0, 'stored_nights': 2905, 'ids_coverage': '589/1500'}
