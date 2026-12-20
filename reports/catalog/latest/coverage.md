@@ -1,8 +1,8 @@
-## Coverage: 3949 of 5912 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3959 of 5912 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
-| Roma | IT | 29 |
+| Roma | IT | 28 |
 | Lech | AT | 22 |
 | Milano | IT | 19 |
 | Grado | IT | 17 |
@@ -20,7 +20,6 @@
 | Salzburg | AT | 7 |
 | Seefeld in Tirol | AT | 7 |
 | Banja Luka | BA | 7 |
-| Pilsen | CZ | 7 |
 | Lido di Iesolo | IT | 7 |
 | Wien | AT | 6 |
 | Stuttgart | DE | 6 |
@@ -42,3 +41,4 @@
 | St. Anton am Arlberg | AT | 4 |
 | Zürich | CH | 4 |
 | Leipzig | DE | 4 |
+| Belfort | FR | 4 |
