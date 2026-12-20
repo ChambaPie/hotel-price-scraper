@@ -1,27 +1,23 @@
-08:42:32 20 searches, 284 hotel-nights priced
-08:43:18 40 searches, 657 hotel-nights priced
-08:44:00 60 searches, 1031 hotel-nights priced
-08:44:32 80 searches, 1129 hotel-nights priced
-08:45:04 100 searches, 1215 hotel-nights priced
-08:45:37 120 searches, 1312 hotel-nights priced
-08:45:43 The Alpina Gstaad 2027-04-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-08:45:43 123 searches, 1317 hotel-nights priced
-08:46:15 143 searches, 1375 hotel-nights priced
-08:46:46 163 searches, 1430 hotel-nights priced
-08:47:17 183 searches, 1495 hotel-nights priced
-08:47:49 203 searches, 1549 hotel-nights priced
-08:48:24 223 searches, 1727 hotel-nights priced
-08:48:58 243 searches, 1942 hotel-nights priced
-08:49:32 263 searches, 2061 hotel-nights priced
-08:50:12 283 searches, 2136 hotel-nights priced
-08:50:47 303 searches, 2235 hotel-nights priced
-08:51:18 323 searches, 2290 hotel-nights priced
-08:51:54 343 searches, 2383 hotel-nights priced
-08:52:26 363 searches, 2442 hotel-nights priced
-08:53:04 383 searches, 2547 hotel-nights priced
-08:53:42 403 searches, 2728 hotel-nights priced
-08:54:20 423 searches, 2786 hotel-nights priced
-08:54:28 Battistero Residenza d'Epoca 2027-08-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-08:55:07 442 searches, 2990 hotel-nights priced
-08:55:14 443 searches, 3002 hotel-nights priced
-08:55:18 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 443, 'priced': 3002, 'available': 3002, 'errors': 2, 'stored_nights': 36649, 'ids_coverage': '587/1500'}
+12:32:43 id The Home in Rome Kosher Bed and Bre: not found    km
+12:33:30 20 searches, 178 hotel-nights priced
+12:34:04 40 searches, 269 hotel-nights priced
+12:34:40 60 searches, 369 hotel-nights priced
+12:35:13 80 searches, 454 hotel-nights priced
+12:35:52 100 searches, 542 hotel-nights priced
+12:36:24 120 searches, 572 hotel-nights priced
+12:36:53 140 searches, 611 hotel-nights priced
+12:37:25 160 searches, 651 hotel-nights priced
+12:37:58 180 searches, 734 hotel-nights priced
+12:38:27 200 searches, 759 hotel-nights priced
+12:38:59 220 searches, 1073 hotel-nights priced
+12:39:33 240 searches, 1574 hotel-nights priced
+12:40:07 260 searches, 2101 hotel-nights priced
+12:40:41 280 searches, 2617 hotel-nights priced
+12:41:12 300 searches, 2848 hotel-nights priced
+12:41:44 320 searches, 3270 hotel-nights priced
+12:42:15 340 searches, 3685 hotel-nights priced
+12:42:46 360 searches, 4114 hotel-nights priced
+12:43:15 380 searches, 4238 hotel-nights priced
+12:43:47 400 searches, 4283 hotel-nights priced
+12:44:19 420 searches, 4321 hotel-nights priced
+12:44:46 edreams: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 433, 'priced': 4383, 'available': 4383, 'errors': 0, 'stored_nights': 36708, 'ids_coverage': '586/1500'}
