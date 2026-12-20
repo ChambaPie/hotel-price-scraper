@@ -1,22 +1,27 @@
-04:51:42 20 searches, 57 hotel-nights priced
-04:52:14 40 searches, 95 hotel-nights priced
-04:52:57 60 searches, 270 hotel-nights priced
-04:53:48 80 searches, 490 hotel-nights priced
-04:54:35 100 searches, 692 hotel-nights priced
-04:55:23 120 searches, 917 hotel-nights priced
-04:56:16 140 searches, 1260 hotel-nights priced
-04:57:17 160 searches, 1708 hotel-nights priced
-04:58:17 180 searches, 2178 hotel-nights priced
-04:59:17 200 searches, 2704 hotel-nights priced
-05:00:19 220 searches, 3182 hotel-nights priced
-05:01:10 240 searches, 3552 hotel-nights priced
-05:01:42 260 searches, 3595 hotel-nights priced
-05:02:11 280 searches, 3657 hotel-nights priced
-05:02:52 300 searches, 3825 hotel-nights priced
-05:03:36 320 searches, 4012 hotel-nights priced
-05:04:08 340 searches, 4107 hotel-nights priced
-05:04:41 360 searches, 4219 hotel-nights priced
-05:05:18 380 searches, 4510 hotel-nights priced
-05:05:53 400 searches, 4799 hotel-nights priced
-05:06:29 420 searches, 5052 hotel-nights priced
-05:06:58 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 433, 'priced': 5167, 'available': 5167, 'errors': 0, 'stored_nights': 37595, 'ids_coverage': '587/1500'}
+08:42:32 20 searches, 284 hotel-nights priced
+08:43:18 40 searches, 657 hotel-nights priced
+08:44:00 60 searches, 1031 hotel-nights priced
+08:44:32 80 searches, 1129 hotel-nights priced
+08:45:04 100 searches, 1215 hotel-nights priced
+08:45:37 120 searches, 1312 hotel-nights priced
+08:45:43 The Alpina Gstaad 2027-04-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+08:45:43 123 searches, 1317 hotel-nights priced
+08:46:15 143 searches, 1375 hotel-nights priced
+08:46:46 163 searches, 1430 hotel-nights priced
+08:47:17 183 searches, 1495 hotel-nights priced
+08:47:49 203 searches, 1549 hotel-nights priced
+08:48:24 223 searches, 1727 hotel-nights priced
+08:48:58 243 searches, 1942 hotel-nights priced
+08:49:32 263 searches, 2061 hotel-nights priced
+08:50:12 283 searches, 2136 hotel-nights priced
+08:50:47 303 searches, 2235 hotel-nights priced
+08:51:18 323 searches, 2290 hotel-nights priced
+08:51:54 343 searches, 2383 hotel-nights priced
+08:52:26 363 searches, 2442 hotel-nights priced
+08:53:04 383 searches, 2547 hotel-nights priced
+08:53:42 403 searches, 2728 hotel-nights priced
+08:54:20 423 searches, 2786 hotel-nights priced
+08:54:28 Battistero Residenza d'Epoca 2027-08-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+08:55:07 442 searches, 2990 hotel-nights priced
+08:55:14 443 searches, 3002 hotel-nights priced
+08:55:18 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 443, 'priced': 3002, 'available': 3002, 'errors': 2, 'stored_nights': 36649, 'ids_coverage': '587/1500'}
