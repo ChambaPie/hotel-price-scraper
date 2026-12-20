@@ -1,7 +1,8 @@
-08:42:29 20 searches, 17 hotel-nights priced
-08:43:14 40 searches, 25 hotel-nights priced
-08:44:13 60 searches, 47 hotel-nights priced
-08:44:59 80 searches, 52 hotel-nights priced
-08:45:34 100 searches, 68 hotel-nights priced
-08:46:17 120 searches, 80 hotel-nights priced
-08:46:21 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 80, 'available': 80, 'errors': 0, 'stored_nights': 2527, 'ids_coverage': '591/1500'}
+12:33:09 id The Home in Rome Kosher Bed and Bre: not found lYPL9vYW Adelante Rooms 0.08 km (2648 hotels in the area)
+12:33:53 21 searches, 19 hotel-nights priced
+12:34:30 41 searches, 27 hotel-nights priced
+12:35:05 61 searches, 45 hotel-nights priced
+12:35:42 81 searches, 65 hotel-nights priced
+12:36:16 101 searches, 84 hotel-nights priced
+12:36:59 121 searches, 96 hotel-nights priced
+12:37:01 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 121, 'priced': 96, 'available': 96, 'errors': 0, 'stored_nights': 2543, 'ids_coverage': '589/1500'}
