@@ -1,25 +1,23 @@
-00:05:22 20 searches, 269 hotel-nights priced
-00:05:33 B&B Fortuny 2027-04-27: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-00:05:33 B&B Cuore di Giulietta 2027-03-15: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-00:06:06 42 searches, 493 hotel-nights priced
-00:06:52 62 searches, 857 hotel-nights priced
-00:07:38 82 searches, 1240 hotel-nights priced
-00:08:19 102 searches, 1432 hotel-nights priced
-00:08:51 122 searches, 1490 hotel-nights priced
-00:09:25 142 searches, 1618 hotel-nights priced
-00:09:55 162 searches, 1651 hotel-nights priced
-00:10:25 182 searches, 1716 hotel-nights priced
-00:10:55 202 searches, 1781 hotel-nights priced
-00:11:27 222 searches, 1838 hotel-nights priced
-00:11:58 242 searches, 1916 hotel-nights priced
-00:12:33 262 searches, 2133 hotel-nights priced
-00:13:06 282 searches, 2329 hotel-nights priced
-00:13:37 302 searches, 2420 hotel-nights priced
-00:14:06 322 searches, 2461 hotel-nights priced
-00:14:39 342 searches, 2575 hotel-nights priced
-00:15:07 362 searches, 2602 hotel-nights priced
-00:15:42 382 searches, 2710 hotel-nights priced
-00:16:10 402 searches, 2765 hotel-nights priced
-00:16:45 422 searches, 2874 hotel-nights priced
-00:17:19 442 searches, 3026 hotel-nights priced
-00:17:27 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 444, 'priced': 3034, 'available': 3034, 'errors': 2, 'stored_nights': 36561, 'ids_coverage': '586/1500'}
+03:56:19 20 searches, 269 hotel-nights priced
+03:56:44 40 searches, 429 hotel-nights priced
+03:57:11 60 searches, 790 hotel-nights priced
+03:57:40 80 searches, 1168 hotel-nights priced
+03:58:01 100 searches, 1424 hotel-nights priced
+03:58:18 120 searches, 1473 hotel-nights priced
+03:58:34 140 searches, 1606 hotel-nights priced
+03:58:49 160 searches, 1653 hotel-nights priced
+03:58:58 180 searches, 1707 hotel-nights priced
+03:59:13 200 searches, 1773 hotel-nights priced
+03:59:30 220 searches, 1835 hotel-nights priced
+03:59:40 240 searches, 1884 hotel-nights priced
+03:59:57 260 searches, 2093 hotel-nights priced
+04:00:13 280 searches, 2284 hotel-nights priced
+04:00:33 300 searches, 2395 hotel-nights priced
+04:00:54 320 searches, 2452 hotel-nights priced
+04:01:11 340 searches, 2567 hotel-nights priced
+04:01:30 360 searches, 2600 hotel-nights priced
+04:01:46 380 searches, 2707 hotel-nights priced
+04:01:55 400 searches, 2754 hotel-nights priced
+04:02:17 420 searches, 2875 hotel-nights priced
+04:02:40 440 searches, 3025 hotel-nights priced
+04:02:47 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 3037, 'available': 3037, 'errors': 0, 'stored_nights': 36566, 'ids_coverage': '586/1500'}
