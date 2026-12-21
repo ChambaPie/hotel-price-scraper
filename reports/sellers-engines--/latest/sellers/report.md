@@ -2,16 +2,16 @@
 
 ## Official websites: booking engines
 
-999 of 1500 watched hotels have an official website in OpenStreetMap; 896 answered.
+994 of 1500 watched hotels have an official website in OpenStreetMap; 898 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 411 |
-| simplebooking | 104 |
+| (not recognised) | 409 |
+| simplebooking | 105 |
 | synxis | 67 |
-| seekda | 62 |
+| seekda | 63 |
 | bookingexpert | 32 |
-| d_edge | 30 |
+| d_edge | 29 |
 | vertical_booking | 27 |
 | blastness | 18 |
 | hotelnetsolutions | 13 |
@@ -20,22 +20,22 @@
 | casablanca | 9 |
 | bookassist | 9 |
 | easybooking | 8 |
+| mews | 8 |
 | wubook | 8 |
 | octorate | 8 |
 | feratel | 7 |
-| mews | 7 |
 | scidoo | 7 |
 | dirs21 | 6 |
 | reservit | 6 |
 | siteminder | 5 |
+| passepartout | 5 |
 | capcorn | 4 |
 | zimres | 4 |
-| passepartout | 4 |
 | iperbooking | 4 |
 | cloudbeds | 3 |
+| mirai | 3 |
 | slope | 3 |
 | smoobu | 2 |
-| mirai | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
 | bedzzle | 1 |
@@ -54,6 +54,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - kaernten.at: 1
 - booking.haus-hirt.com: 1
 - booking.sonnhof-alpendorf.at: 1
+- buchen.diebarbara.at: 1
 - urlaub.hoeflehner.com: 1
 - booking.bliems-familienhotel.at: 1
 - booking.neubergerhof.at: 1
@@ -61,7 +62,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - hochkoenig.at: 1
 - dachsteinkoenig-familux.samera.one: 1
 - krallerhof.hotelcockpit.at: 1
-- cognitoforms.com: 1
 - derpostwirt.at: 1
 - booking.laschensky.at: 1
 - buchen.hotel-muhr.at: 1
@@ -84,4 +84,4 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - bookings.balances.ch: 1
 - booking.viatocrs.de: 1
 
-Sites not answering 200: 403 x49, 503 x12, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: timed out x6, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, error: [Errno 101] Network is unreachable x2
+Sites not answering 200: 403 x49, 503 x11, 404 x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x5, 202 x3, 500 x2
