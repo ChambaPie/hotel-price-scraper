@@ -1,11 +1,11 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 599/1500; official site listed for 308, website address known for 770.
+Checked 124 of 124 due (2 with a list of sellers); coverage 601/1500; official site listed for 308, website address known for 759.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 465 |
-| Priceline | 350 |
+| Booking.com | 466 |
+| Priceline | 351 |
 | Expedia | 339 |
 | Hotels.com | 328 |
 | Official site | 308 |
@@ -56,8 +56,8 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 599/1500; official site 
 | Bed-and-Breakfast.it | 17 |
 | mrandmrssmith.com | 16 |
 | CHECK24 | 15 |
+| upps | 14 |
 | Hotelsnest.com | 14 |
-| upps | 13 |
 | Preferred Hotels & Resorts | 8 |
 | trivago.com | 8 |
 | Relais & Châteaux | 6 |
@@ -100,10 +100,10 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=priceline.com | 11 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
+| Visit site=upps.at | 6 |
 | Visit site=catchit.com | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 6 |
-| Visit site=upps.at | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
 | Visit site=reservationday.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
