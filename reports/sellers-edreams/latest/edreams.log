@@ -1,23 +1,25 @@
-03:56:19 20 searches, 269 hotel-nights priced
-03:56:44 40 searches, 429 hotel-nights priced
-03:57:11 60 searches, 790 hotel-nights priced
-03:57:40 80 searches, 1168 hotel-nights priced
-03:58:01 100 searches, 1424 hotel-nights priced
-03:58:18 120 searches, 1473 hotel-nights priced
-03:58:34 140 searches, 1606 hotel-nights priced
-03:58:49 160 searches, 1653 hotel-nights priced
-03:58:58 180 searches, 1707 hotel-nights priced
-03:59:13 200 searches, 1773 hotel-nights priced
-03:59:30 220 searches, 1835 hotel-nights priced
-03:59:40 240 searches, 1884 hotel-nights priced
-03:59:57 260 searches, 2093 hotel-nights priced
-04:00:13 280 searches, 2284 hotel-nights priced
-04:00:33 300 searches, 2395 hotel-nights priced
-04:00:54 320 searches, 2452 hotel-nights priced
-04:01:11 340 searches, 2567 hotel-nights priced
-04:01:30 360 searches, 2600 hotel-nights priced
-04:01:46 380 searches, 2707 hotel-nights priced
-04:01:55 400 searches, 2754 hotel-nights priced
-04:02:17 420 searches, 2875 hotel-nights priced
-04:02:40 440 searches, 3025 hotel-nights priced
-04:02:47 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 3037, 'available': 3037, 'errors': 0, 'stored_nights': 36566, 'ids_coverage': '586/1500'}
+07:47:05 20 searches, 153 hotel-nights priced
+07:47:52 40 searches, 384 hotel-nights priced
+07:48:25 60 searches, 479 hotel-nights priced
+07:48:57 80 searches, 562 hotel-nights priced
+07:49:03 Naturhotel Leitlhof 2027-03-23: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+07:49:03 Naturhotel Leitlhof 2027-11-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+07:49:03 82 searches, 569 hotel-nights priced
+07:49:37 102 searches, 665 hotel-nights priced
+07:50:13 122 searches, 769 hotel-nights priced
+07:50:45 142 searches, 822 hotel-nights priced
+07:51:15 162 searches, 842 hotel-nights priced
+07:51:47 182 searches, 901 hotel-nights priced
+07:52:20 202 searches, 981 hotel-nights priced
+07:52:51 222 searches, 1016 hotel-nights priced
+07:53:24 242 searches, 1195 hotel-nights priced
+07:53:57 262 searches, 1679 hotel-nights priced
+07:54:30 282 searches, 2205 hotel-nights priced
+07:55:02 302 searches, 2667 hotel-nights priced
+07:55:34 322 searches, 3109 hotel-nights priced
+07:56:03 342 searches, 3356 hotel-nights priced
+07:56:34 362 searches, 3767 hotel-nights priced
+07:57:03 382 searches, 4188 hotel-nights priced
+07:57:32 402 searches, 4452 hotel-nights priced
+07:58:02 422 searches, 4481 hotel-nights priced
+07:58:24 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 4505, 'available': 4505, 'errors': 2, 'stored_nights': 36328, 'ids_coverage': '586/1500'}
