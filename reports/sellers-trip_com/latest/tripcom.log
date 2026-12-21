@@ -1,4 +1,10 @@
-19:19:22 Hotel Gebhard 2027-06-15: not in the answer ([])
-19:19:44 Hotel Gebhard 2027-12-14: not in the answer ([])
-19:20:06 Natürlich Hotel Mit Charakter 2027-04-17: not in the answer ([])
-19:49:34 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 118, 'priced': 40, 'available': 14, 'errors': 0, 'missing': 78, 'stored_nights': 1190, 'ids_coverage': '1258/1500'}
+23:09:43 ADLER Alpe 2027-06-17: not in the answer ([])
+23:10:05 ADLER Alpe 2027-12-16: not in the answer ([])
+23:10:27 Hotel Sassleng 2027-01-29: not in the answer ([])
+23:15:36 Auberge de la Gare 2027-09-07: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
+23:36:16 Hotel Andy 4 Sterne Superior 2027-08-03: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
+23:40:01 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 106, 'priced': 32, 'available': 13, 'errors': 2, 'missing': 74, 'stored_nights': 1182, 'ids_coverage': '1258/1500'}
