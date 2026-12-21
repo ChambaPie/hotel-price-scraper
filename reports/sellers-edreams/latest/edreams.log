@@ -1,25 +1,25 @@
-07:47:05 20 searches, 153 hotel-nights priced
-07:47:52 40 searches, 384 hotel-nights priced
-07:48:25 60 searches, 479 hotel-nights priced
-07:48:57 80 searches, 562 hotel-nights priced
-07:49:03 Naturhotel Leitlhof 2027-03-23: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
-07:49:03 Naturhotel Leitlhof 2027-11-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
-07:49:03 82 searches, 569 hotel-nights priced
-07:49:37 102 searches, 665 hotel-nights priced
-07:50:13 122 searches, 769 hotel-nights priced
-07:50:45 142 searches, 822 hotel-nights priced
-07:51:15 162 searches, 842 hotel-nights priced
-07:51:47 182 searches, 901 hotel-nights priced
-07:52:20 202 searches, 981 hotel-nights priced
-07:52:51 222 searches, 1016 hotel-nights priced
-07:53:24 242 searches, 1195 hotel-nights priced
-07:53:57 262 searches, 1679 hotel-nights priced
-07:54:30 282 searches, 2205 hotel-nights priced
-07:55:02 302 searches, 2667 hotel-nights priced
-07:55:34 322 searches, 3109 hotel-nights priced
-07:56:03 342 searches, 3356 hotel-nights priced
-07:56:34 362 searches, 3767 hotel-nights priced
-07:57:03 382 searches, 4188 hotel-nights priced
-07:57:32 402 searches, 4452 hotel-nights priced
-07:58:02 422 searches, 4481 hotel-nights priced
-07:58:24 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 4505, 'available': 4505, 'errors': 2, 'stored_nights': 36328, 'ids_coverage': '586/1500'}
+11:37:44 20 searches, 46 hotel-nights priced
+11:38:17 40 searches, 124 hotel-nights priced
+11:38:54 Park Hotel Argento 2027-12-07: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+11:38:54 Villa Valentina 2027-07-17: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+11:39:01 62 searches, 230 hotel-nights priced
+11:39:35 82 searches, 361 hotel-nights priced
+11:40:07 102 searches, 402 hotel-nights priced
+11:40:37 122 searches, 444 hotel-nights priced
+11:41:08 142 searches, 493 hotel-nights priced
+11:41:41 162 searches, 552 hotel-nights priced
+11:42:19 182 searches, 652 hotel-nights priced
+11:42:53 202 searches, 710 hotel-nights priced
+11:43:24 222 searches, 759 hotel-nights priced
+11:44:02 242 searches, 851 hotel-nights priced
+11:44:39 262 searches, 993 hotel-nights priced
+11:45:09 282 searches, 1012 hotel-nights priced
+11:45:48 302 searches, 1098 hotel-nights priced
+11:46:21 322 searches, 1135 hotel-nights priced
+11:46:54 342 searches, 1175 hotel-nights priced
+11:47:27 362 searches, 1230 hotel-nights priced
+11:47:58 382 searches, 1291 hotel-nights priced
+11:48:30 402 searches, 1361 hotel-nights priced
+11:49:06 422 searches, 1443 hotel-nights priced
+11:49:41 442 searches, 1489 hotel-nights priced
+11:49:57 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 1561, 'available': 1561, 'errors': 2, 'stored_nights': 35537, 'ids_coverage': '586/1500'}
