@@ -1,3 +1,3 @@
 ## Hotel photos (TripAdvisor listing)
 
-1469 of 1500 watched hotels have a photo. This run: 2 to look at in 1 cities; 1 cities read (10 requests), 2 photos found, 0 listed without a photo, 0 not in their city's listing, 0 cities failed.
+1490 of 1500 watched hotels have a photo. This run: 28 to look at in 20 cities; 20 cities read (63 requests), 21 photos found, 0 listed without a photo, 7 not in their city's listing, 0 cities failed.
