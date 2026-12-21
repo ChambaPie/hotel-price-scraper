@@ -1,26 +1,8 @@
-17:28:37 tile (42.463, 5.8806, 44.463, 7.8806): 2432 properties, 27817 feature points
-17:28:47   overpass attempt 1 via overpass-api.de failed after 0s: HTTP Error 502: Bad Gateway
-17:28:55   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-17:29:01   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
-17:29:09   overpass attempt 2 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-17:29:22   overpass attempt 2 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-17:29:33   overpass attempt 2 via overpass.private.coffee failed after 1s: Expecting value: line 1 column 1 (char 0)
-17:29:44 tile (40.463, 17.8806, 42.463, 19.8806): features failed: Overpass failed after 2 rounds: Expecting value: line 1 column 1 (char 0)
-17:31:05 tile (50.463, 7.8806, 52.463, 9.8806): 299 properties, 6964 feature points
-17:31:12   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-17:31:19   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-17:31:25   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
-17:31:33   overpass attempt 2 via overpass-api.de failed after 0s: HTTP Error 502: Bad Gateway
-17:32:05 tile (42.463, 3.8806, 44.463, 5.8806): 848 properties, 17665 feature points
-17:33:06 tile (42.463, 21.8806, 44.463, 23.8806): 259 properties, 1768 feature points
-17:33:16   overpass attempt 1 via overpass-api.de failed after 1s: HTTP Error 502: Bad Gateway
-17:33:24   overpass attempt 1 via maps.mail.ru failed after 1s: HTTP Error 504: Gateway Time-out
-17:33:30   overpass attempt 1 via overpass.private.coffee failed after 0s: Expecting value: line 1 column 1 (char 0)
-17:33:37   overpass attempt 2 via overpass-api.de failed after 0s: HTTP Error 502: Bad Gateway
-17:34:10 tile (48.463, 21.8806, 50.463, 23.8806): 28 properties, 1596 feature points
+09:01:07   overpass attempt 1 via overpass-api.de failed after 0s: HTTP Error 502: Bad Gateway
+09:01:28 tile (40.463, 17.8806, 42.463, 19.8806): 3 properties, 34277 feature points
 ## Landscape tags
 
-Tiles this run: 5; never processed: 1. Elevations: 98646 of 99189.
+Tiles this run: 1; never processed: 0. Elevations: 99282 of 99826.
 
-Tags: city 26127, beach 22976, mountain 22209, countryside 21164, sea 18370, ski 16531,  13520, lake 7270
+Tags: city 26127, beach 22977, mountain 22245, countryside 21164, sea 18373, ski 16531,  14118, lake 7270
 
