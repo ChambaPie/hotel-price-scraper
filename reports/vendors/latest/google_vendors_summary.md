@@ -1,29 +1,29 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 144 of 203 due (3 with a list of sellers); coverage 604/1500; official site listed for 309, website address known for 777.
+Checked 59 of 59 due (1 with a list of sellers); coverage 605/1500; official site listed for 310, website address known for 785.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 469 |
-| Priceline | 352 |
+| Booking.com | 470 |
+| Priceline | 353 |
 | Expedia | 340 |
 | Hotels.com | 329 |
-| Official site | 309 |
+| Official site | 310 |
 | Super.com | 304 |
 | Travelocity.com | 285 |
 | Agoda | 249 |
 | Orbitz.com | 247 |
+| Bluepillow.com | 247 |
 | CheapTickets.com | 247 |
-| Bluepillow.com | 246 |
 | Trip.com | 245 |
-| Etrip.net | 230 |
+| Etrip.net | 231 |
 | eDreams | 227 |
 | Hotel Booking Zone | 222 |
-| Vio.com | 213 |
-| Tripadvisor.com | 194 |
-| goseek.com | 186 |
+| Vio.com | 214 |
+| Tripadvisor.com | 195 |
+| goseek.com | 187 |
 | dealbase.com | 175 |
-| Reserving | 160 |
+| Reserving | 161 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 107 |
@@ -40,7 +40,7 @@ Checked 144 of 203 due (3 with a list of sellers); coverage 604/1500; official s
 | Catchit.com | 59 |
 | Hotelscombined.com | 55 |
 | ZenHotels.com | 54 |
-| Tripening Hotels | 45 |
+| Tripening Hotels | 46 |
 | CHECK24.de | 44 |
 | HolidayCheck.at | 43 |
 | Best Hotel Deals | 40 |
@@ -88,9 +88,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 32 |
 | Visit site=deals.etrip.net | 25 |
+| Visit site=deals.tripening.com | 20 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
-| Visit site=deals.tripening.com | 19 |
 | Visit site=agoda.com | 16 |
 | Visit site=hotelscombined.com | 15 |
 | Visit site=deals.dealbase.com | 15 |
