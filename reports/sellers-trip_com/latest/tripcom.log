@@ -1,7 +1,7 @@
-14:33:29 Giuggiolando 2027-04-23: not in the answer ([])
-14:33:51 Giuggiolando 2027-10-22: not in the answer ([])
-14:34:13 Hotel Miramare 2027-04-29: not in the answer ([])
-14:38:40 Hotel Sporting Family Hospital 2027-08-01: Page.goto: Timeout 60000ms exceeded.
+18:24:49 Hotel Hubertus 2027-09-05: not in the answer ([])
+18:25:11 Bärenhotel 2027-04-05: not in the answer ([])
+18:25:33 Bärenhotel 2027-10-04: not in the answer ([])
+18:44:31 Hotel Waldhaus Sils 2027-07-14: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=327
-15:03:23 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 103, 'priced': 29, 'available': 13, 'errors': 1, 'missing': 74, 'stored_nights': 1174, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=402
+18:54:42 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 139, 'priced': 68, 'available': 31, 'errors': 1, 'missing': 71, 'stored_nights': 1225, 'ids_coverage': '1259/1500'}
