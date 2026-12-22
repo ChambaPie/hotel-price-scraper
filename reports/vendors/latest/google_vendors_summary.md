@@ -1,34 +1,34 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 601/1500; official site listed for 308, website address known for 759.
+Checked 144 of 203 due (3 with a list of sellers); coverage 604/1500; official site listed for 309, website address known for 777.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 466 |
-| Priceline | 351 |
-| Expedia | 339 |
-| Hotels.com | 328 |
-| Official site | 308 |
+| Booking.com | 469 |
+| Priceline | 352 |
+| Expedia | 340 |
+| Hotels.com | 329 |
+| Official site | 309 |
 | Super.com | 304 |
-| Travelocity.com | 284 |
-| Agoda | 248 |
-| Orbitz.com | 246 |
-| CheapTickets.com | 246 |
-| Trip.com | 244 |
-| Bluepillow.com | 244 |
-| Etrip.net | 229 |
-| eDreams | 226 |
+| Travelocity.com | 285 |
+| Agoda | 249 |
+| Orbitz.com | 247 |
+| CheapTickets.com | 247 |
+| Bluepillow.com | 246 |
+| Trip.com | 245 |
+| Etrip.net | 230 |
+| eDreams | 227 |
 | Hotel Booking Zone | 222 |
-| Vio.com | 212 |
-| Tripadvisor.com | 193 |
+| Vio.com | 213 |
+| Tripadvisor.com | 194 |
 | goseek.com | 186 |
-| dealbase.com | 174 |
+| dealbase.com | 175 |
 | Reserving | 160 |
 | Qantas Hotels | 142 |
 | trivago DEALS | 125 |
 | TravelUp | 107 |
 | Evendo | 104 |
-| Wego.com | 98 |
+| Wego.com | 100 |
 | Kiwi.com | 94 |
 | Traveluro | 93 |
 | Clicktrip.com | 77 |
@@ -40,9 +40,9 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 601/1500; official site 
 | Catchit.com | 59 |
 | Hotelscombined.com | 55 |
 | ZenHotels.com | 54 |
+| Tripening Hotels | 45 |
 | CHECK24.de | 44 |
 | HolidayCheck.at | 43 |
-| Tripening Hotels | 43 |
 | Best Hotel Deals | 40 |
 | HomeToGo | 34 |
 | Skyscanner | 29 |
@@ -54,8 +54,8 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 601/1500; official site 
 | BusinessHotels.com | 19 |
 | HolidayCheck.de | 17 |
 | Bed-and-Breakfast.it | 17 |
+| CHECK24 | 16 |
 | mrandmrssmith.com | 16 |
-| CHECK24 | 15 |
 | upps | 14 |
 | Hotelsnest.com | 14 |
 | Preferred Hotels & Resorts | 8 |
@@ -87,12 +87,12 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 32 |
-| Visit site=deals.etrip.net | 24 |
+| Visit site=deals.etrip.net | 25 |
 | Visit site=super.com | 19 |
 | Visit site=clicktrip.com | 19 |
-| Visit site=deals.tripening.com | 18 |
+| Visit site=deals.tripening.com | 19 |
+| Visit site=agoda.com | 16 |
 | Visit site=hotelscombined.com | 15 |
-| Visit site=agoda.com | 15 |
 | Visit site=deals.dealbase.com | 15 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
