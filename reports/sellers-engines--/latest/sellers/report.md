@@ -2,39 +2,39 @@
 
 ## Official websites: booking engines
 
-994 of 1500 watched hotels have an official website in OpenStreetMap; 898 answered.
+1010 of 1500 watched hotels have an official website in OpenStreetMap; 893 answered.
 
 | engine | hotels |
 |---|---|
 | (not recognised) | 409 |
-| simplebooking | 105 |
+| simplebooking | 103 |
 | synxis | 67 |
-| seekda | 63 |
-| bookingexpert | 32 |
+| seekda | 62 |
+| bookingexpert | 30 |
 | d_edge | 29 |
-| vertical_booking | 27 |
+| vertical_booking | 25 |
 | blastness | 18 |
-| hotelnetsolutions | 13 |
-| ericsoft | 12 |
+| hotelnetsolutions | 14 |
 | krossbooking | 10 |
+| ericsoft | 10 |
 | casablanca | 9 |
+| mews | 9 |
+| wubook | 9 |
 | bookassist | 9 |
+| octorate | 9 |
+| feratel | 8 |
 | easybooking | 8 |
-| mews | 8 |
-| wubook | 8 |
-| octorate | 8 |
-| feratel | 7 |
-| scidoo | 7 |
-| dirs21 | 6 |
+| dirs21 | 7 |
 | reservit | 6 |
+| scidoo | 6 |
 | siteminder | 5 |
 | passepartout | 5 |
 | capcorn | 4 |
 | zimres | 4 |
-| iperbooking | 4 |
 | cloudbeds | 3 |
 | mirai | 3 |
 | slope | 3 |
+| iperbooking | 3 |
 | smoobu | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
@@ -51,7 +51,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - reservations.fontanellestate.com: 2
 - fideliobooking.at: 1
 - at_kh_0027.officialbookings.com: 1
-- kaernten.at: 1
 - booking.haus-hirt.com: 1
 - booking.sonnhof-alpendorf.at: 1
 - buchen.diebarbara.at: 1
@@ -83,5 +82,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
 - booking.viatocrs.de: 1
+- thespa.schweizerhof-bern.ch: 1
 
-Sites not answering 200: 403 x49, 503 x11, 404 x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x5, 202 x3, 500 x2
+Sites not answering 200: 403 x65, 503 x11, error: timed out x8, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, error: [Errno 101] Network is unreachable x2
