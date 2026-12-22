@@ -1,23 +1,24 @@
-06:51:53 20 searches, 73 hotel-nights priced
-06:52:32 40 searches, 189 hotel-nights priced
-06:53:09 60 searches, 303 hotel-nights priced
-06:53:42 80 searches, 415 hotel-nights priced
-06:54:15 100 searches, 461 hotel-nights priced
-06:54:49 120 searches, 526 hotel-nights priced
-06:55:23 140 searches, 589 hotel-nights priced
-06:56:14 160 searches, 830 hotel-nights priced
-06:57:03 180 searches, 1010 hotel-nights priced
-06:57:53 200 searches, 1271 hotel-nights priced
-06:58:43 220 searches, 1502 hotel-nights priced
-06:59:43 240 searches, 1990 hotel-nights priced
-07:00:45 260 searches, 2453 hotel-nights priced
-07:01:47 280 searches, 2938 hotel-nights priced
-07:02:46 300 searches, 3441 hotel-nights priced
-07:03:47 320 searches, 3868 hotel-nights priced
-07:04:28 340 searches, 4028 hotel-nights priced
-07:05:15 i-Suite Hotel 2027-09-14: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-07:05:29 363 searches, 4104 hotel-nights priced
-07:06:18 383 searches, 4214 hotel-nights priced
-07:07:12 403 searches, 4406 hotel-nights priced
-07:07:54 423 searches, 4544 hotel-nights priced
-07:08:22 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 436, 'priced': 4583, 'available': 4583, 'errors': 1, 'stored_nights': 37538, 'ids_coverage': '586/1500'}
+10:42:38 20 searches, 149 hotel-nights priced
+10:43:15 40 searches, 432 hotel-nights priced
+10:43:50 60 searches, 699 hotel-nights priced
+10:44:26 80 searches, 948 hotel-nights priced
+10:45:05 100 searches, 1139 hotel-nights priced
+10:45:50 120 searches, 1509 hotel-nights priced
+10:46:33 140 searches, 1891 hotel-nights priced
+10:47:13 160 searches, 2137 hotel-nights priced
+10:47:44 180 searches, 2188 hotel-nights priced
+10:48:16 200 searches, 2333 hotel-nights priced
+10:48:48 220 searches, 2367 hotel-nights priced
+10:49:18 240 searches, 2425 hotel-nights priced
+10:49:48 260 searches, 2485 hotel-nights priced
+10:50:19 280 searches, 2546 hotel-nights priced
+10:50:49 300 searches, 2609 hotel-nights priced
+10:51:23 320 searches, 2819 hotel-nights priced
+10:51:57 340 searches, 3013 hotel-nights priced
+10:52:31 360 searches, 3094 hotel-nights priced
+10:53:01 380 searches, 3126 hotel-nights priced
+10:53:35 400 searches, 3241 hotel-nights priced
+10:54:06 420 searches, 3274 hotel-nights priced
+10:54:41 440 searches, 3380 hotel-nights priced
+10:54:46 442 searches, 3382 hotel-nights priced
+10:54:49 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 442, 'priced': 3382, 'available': 3382, 'errors': 0, 'stored_nights': 36683, 'ids_coverage': '586/1500'}
