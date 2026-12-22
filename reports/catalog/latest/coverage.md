@@ -1,4 +1,4 @@
-## Coverage: 3958 of 5919 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3959 of 5919 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -23,13 +23,13 @@
 | Genève | CH | 7 |
 | Lido di Iesolo | IT | 7 |
 | Wien | AT | 6 |
-| Stuttgart | DE | 6 |
+| Karlovy Vary | CZ | 6 |
 | Strasbourg | FR | 6 |
 | Sesto San Giovanni | IT | 6 |
 | Mostar | BA | 5 |
 | Praha | CZ | 5 |
-| Karlovy Vary | CZ | 5 |
 | Nürnberg | DE | 5 |
+| Stuttgart | DE | 5 |
 | Frankfurt am Main | DE | 5 |
 | Porec | HR | 5 |
 | Rifiano | IT | 5 |
