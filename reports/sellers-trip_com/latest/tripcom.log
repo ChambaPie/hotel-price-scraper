@@ -1,10 +1,10 @@
-23:09:43 ADLER Alpe 2027-06-17: not in the answer ([])
-23:10:05 ADLER Alpe 2027-12-16: not in the answer ([])
-23:10:27 Hotel Sassleng 2027-01-29: not in the answer ([])
-23:15:36 Auberge de la Gare 2027-09-07: Page.goto: Timeout 60000ms exceeded.
+03:01:17 Alm- & Wellnesshotel Alpenhof 2027-09-25: not in the answer ([])
+03:01:43 Hotel Edelweiss Berchtesgaden  2027-07-02: not in the answer ([])
+03:02:11 Kral - Residenz Erlangen 2027-04-13: not in the answer ([])
+03:04:10 Mandarin Oriental, Munich 2027-06-27: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
-23:36:16 Hotel Andy 4 Sterne Superior 2027-08-03: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=363
+03:17:22 Grand Hotel de la Ville 2027-09-15: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=373
-23:40:01 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 106, 'priced': 32, 'available': 13, 'errors': 2, 'missing': 74, 'stored_nights': 1182, 'ids_coverage': '1258/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=365
+03:30:35 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 166, 'priced': 108, 'available': 52, 'errors': 2, 'missing': 58, 'stored_nights': 1256, 'ids_coverage': '1258/1500'}
