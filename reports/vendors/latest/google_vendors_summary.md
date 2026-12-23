@@ -1,33 +1,33 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 169 of 300 due (16 with a list of sellers); coverage 603/1500; official site listed for 310, website address known for 783.
+Checked 144 of 144 due (3 with a list of sellers); coverage 606/1500; official site listed for 310, website address known for 781.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 470 |
-| Priceline | 349 |
+| Booking.com | 473 |
+| Priceline | 350 |
 | Expedia | 340 |
-| Hotels.com | 331 |
+| Hotels.com | 332 |
 | Official site | 310 |
 | Super.com | 300 |
 | Travelocity.com | 283 |
-| Bluepillow.com | 247 |
+| Bluepillow.com | 250 |
+| Agoda | 245 |
 | CheapTickets.com | 244 |
-| Agoda | 244 |
 | Trip.com | 243 |
 | Orbitz.com | 243 |
 | eDreams | 229 |
 | Etrip.net | 227 |
 | Vio.com | 212 |
 | Hotel Booking Zone | 211 |
-| Tripadvisor.com | 190 |
-| goseek.com | 184 |
-| dealbase.com | 177 |
+| Tripadvisor.com | 191 |
+| goseek.com | 185 |
+| dealbase.com | 178 |
 | Reserving | 159 |
 | Qantas Hotels | 141 |
 | trivago DEALS | 125 |
+| Wego.com | 108 |
 | TravelUp | 107 |
-| Wego.com | 106 |
 | Evendo | 105 |
 | Traveluro | 93 |
 | Kiwi.com | 92 |
@@ -37,9 +37,9 @@ Checked 169 of 300 due (16 with a list of sellers); coverage 603/1500; official 
 | KAYAK.com | 64 |
 | klook | 63 |
 | Catchit.com | 58 |
-| Tripening Hotels | 56 |
+| Tripening Hotels | 57 |
 | momondo.com | 55 |
-| ZenHotels.com | 54 |
+| ZenHotels.com | 55 |
 | Hotelscombined.com | 51 |
 | CHECK24.de | 44 |
 | Best Hotel Deals | 40 |
@@ -83,7 +83,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 62 |
-| Visit site=bluepillow.com | 53 |
+| Visit site=bluepillow.com | 55 |
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 32 |
@@ -91,8 +91,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=deals.tripening.com | 25 |
 | Visit site=super.com | 20 |
 | Visit site=clicktrip.com | 19 |
+| Visit site=agoda.com | 17 |
 | Visit site=hotelscombined.com | 16 |
-| Visit site=agoda.com | 16 |
 | Visit site=deals.dealbase.com | 15 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
