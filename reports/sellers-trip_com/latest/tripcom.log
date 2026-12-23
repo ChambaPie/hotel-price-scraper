@@ -1,13 +1,10 @@
-17:30:09 Regia Rosetta - Royal Rooms Bo 2027-03-12: not in the answer ([])
-17:30:30 Regia Rosetta - Royal Rooms Bo 2027-09-10: not in the answer ([])
-17:30:56 Alpinhotel Monte Superior - Si 2027-10-03: not in the answer ([])
-17:32:43 Schlosshotel Kronberg - Hotel  2027-08-09: Page.goto: Timeout 60000ms exceeded.
+21:21:16 Les Aurochs 2027-01-09: not in the answer ([])
+21:21:38 Les Aurochs 2027-07-10: not in the answer ([])
+21:22:09 Villa St Maxime 2027-11-20: not in the answer ([])
+21:31:14 Hotel Villa Ludwig 2027-10-07: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=273
-17:33:56 B&B Sul Ponte 2027-03-05: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=305
+21:32:40 Mandarin Oriental, Munich 2027-07-09: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=491
-17:50:56 L'Alpen Roc 2027-07-03: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=891
-18:00:07 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 101, 'priced': 30, 'available': 15, 'errors': 3, 'missing': 71, 'stored_nights': 1200, 'ids_coverage': '1259/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=363
+21:50:39 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 180, 'priced': 120, 'available': 68, 'errors': 2, 'missing': 60, 'stored_nights': 1290, 'ids_coverage': '1259/1500'}
