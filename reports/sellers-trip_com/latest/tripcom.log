@@ -1,19 +1,4 @@
-22:15:35 Residence Karolina 2027-02-19: not in the answer ([])
-22:15:57 Residence Karolina 2027-08-20: not in the answer ([])
-22:16:21 Hotel General Old Town Prague 2027-07-17: not in the answer ([])
-22:21:25 Maison Bistro & Hotel 2027-04-07: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-22:23:09 Opera Garden Hotel & Apartment 2027-09-17: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-22:27:12 Anantara New York Palace Budap 2027-10-06: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-22:28:24 Bo33 Hotel Family & Suites 2027-09-15: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=637
-22:40:42 Villa Nora Hvar 2027-04-06: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=973
-22:45:18 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 177, 'priced': 126, 'available': 104, 'errors': 5, 'missing': 51, 'stored_nights': 1189, 'ids_coverage': '1259/1500'}
+02:06:15 Hotel Garni Glockenstuhl 2027-03-17: not in the answer ([])
+02:06:37 Hotel Garni Glockenstuhl 2027-09-15: not in the answer ([])
+02:06:59 Alpin Hotel Garni Eder - Priva 2027-02-28: not in the answer ([])
+02:36:08 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 96, 'priced': 15, 'available': 4, 'errors': 0, 'missing': 81, 'stored_nights': 1185, 'ids_coverage': '1259/1500'}
