@@ -1,25 +1,22 @@
-13:38:23 id Le Villanelle B&B: ok 11345487 Le Villanelle B&B 0.37 km
-13:38:53 20 searches, 414 hotel-nights priced
-13:39:23 40 searches, 809 hotel-nights priced
-13:39:53 60 searches, 1142 hotel-nights priced
-13:40:22 80 searches, 1163 hotel-nights priced
-13:40:52 100 searches, 1212 hotel-nights priced
-13:41:24 120 searches, 1274 hotel-nights priced
-13:41:55 140 searches, 1336 hotel-nights priced
-13:42:34 160 searches, 1456 hotel-nights priced
-13:43:07 180 searches, 1589 hotel-nights priced
-13:43:38 200 searches, 1625 hotel-nights priced
-13:44:07 220 searches, 1667 hotel-nights priced
-13:44:36 240 searches, 1713 hotel-nights priced
-13:45:09 260 searches, 1768 hotel-nights priced
-13:45:45 280 searches, 1873 hotel-nights priced
-13:46:19 300 searches, 1942 hotel-nights priced
-13:46:49 320 searches, 1984 hotel-nights priced
-13:47:27 340 searches, 2128 hotel-nights priced
-13:48:03 360 searches, 2230 hotel-nights priced
-13:48:33 380 searches, 2250 hotel-nights priced
-13:49:05 400 searches, 2335 hotel-nights priced
-13:49:38 420 searches, 2376 hotel-nights priced
-13:50:09 440 searches, 2419 hotel-nights priced
-13:50:13 442 searches, 2425 hotel-nights priced
-13:50:17 edreams: {'ids_due': 1, 'ids_found': 1, 'ids_missed': 0, 'calls': 442, 'priced': 2425, 'available': 2425, 'errors': 0, 'stored_nights': 37641, 'ids_coverage': '587/1500'}
+17:29:59 20 searches, 45 hotel-nights priced
+17:30:29 40 searches, 104 hotel-nights priced
+17:31:01 60 searches, 176 hotel-nights priced
+17:31:34 80 searches, 279 hotel-nights priced
+17:32:08 100 searches, 351 hotel-nights priced
+17:32:43 120 searches, 450 hotel-nights priced
+17:33:18 140 searches, 582 hotel-nights priced
+17:33:51 160 searches, 659 hotel-nights priced
+17:34:22 180 searches, 716 hotel-nights priced
+17:34:56 200 searches, 760 hotel-nights priced
+17:35:38 220 searches, 907 hotel-nights priced
+17:36:28 240 searches, 1142 hotel-nights priced
+17:37:16 260 searches, 1320 hotel-nights priced
+17:38:06 280 searches, 1572 hotel-nights priced
+17:38:59 300 searches, 1861 hotel-nights priced
+17:40:00 320 searches, 2306 hotel-nights priced
+17:41:04 340 searches, 2797 hotel-nights priced
+17:42:05 360 searches, 3295 hotel-nights priced
+17:43:09 380 searches, 3810 hotel-nights priced
+17:44:10 400 searches, 4218 hotel-nights priced
+17:44:43 420 searches, 4253 hotel-nights priced
+17:45:13 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 435, 'priced': 4310, 'available': 4310, 'errors': 0, 'stored_nights': 38952, 'ids_coverage': '587/1500'}
