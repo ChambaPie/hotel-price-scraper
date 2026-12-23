@@ -2077,6 +2077,7 @@ ta:g187782-d969689,edreams,52591,,Hotel Prestige,40.626293,14.375798,2.59,0.667,
 ta:g187785-d10067502,edreams,10290527,,Santa Chiara Boutique Hotel,40.849437,14.255011,0.18,1.0,ok,2026-11-25T19:25:52+00:00
 ta:g187785-d10127783,edreams,10139590,,B&B Casale Shanti,41.484625,13.749533,82.12,0.211,not found,2026-11-25T07:52:39+00:00
 ta:g187785-d10163434,edreams,10100289,,Colori e Note,40.858762,14.242313,0.48,1.0,ok,2026-11-25T07:52:39+00:00
+ta:g187785-d11657505,edreams,11345487,,Le Villanelle B&B,40.856423,14.274693,0.37,1.0,ok,2026-12-23T13:38:22+00:00
 ta:g187785-d12139291,edreams,,,,,,,,not found,2026-11-25T07:52:39+00:00
 ta:g187785-d12686661,edreams,11725864,,Borgo Vergini Garden,40.859948,14.253451,0.37,1.0,ok,2026-11-25T07:52:39+00:00
 ta:g187785-d12724877,edreams,11617912,,1898 The Post & Porter's house,51.054817,3.72059,1393.58,0.467,not found,2026-11-25T07:52:39+00:00
@@ -3644,6 +3645,7 @@ ta:g187782-d969689,hrs,407757,147718,Prestige Sorrento,40.612409,14.400525,0.0,1
 ta:g187785-d10067502,hrs,1011907,212405,Santa Chiara Boutique Hotel,40.84804,14.25399,0.0,1.0,ok,2026-11-25T00:10:21+00:00
 ta:g187785-d10127783,hrs,1995887,212405,Beb La Gemma,40.85947,14.25194,1.1,0.824,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d10163434,hrs,1437262,212405,Colori Note,40.8549,14.24417,0.02,0.952,ok,2026-11-24T15:33:00+00:00
+ta:g187785-d11657505,hrs,2407715,212405,Le Villanelle B&b,40.85422,14.27096,0.2,1.0,ok,2026-12-23T13:38:16+00:00
 ta:g187785-d12139291,hrs,2406987,212405,Pizzasleep B&b,40.848737,14.246259,0.01,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d12686661,hrs,1998406,212405,Borgo Vergini Garden B&b,40.85669,14.25367,0.01,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d12724877,hrs,2409932,212405,Dante House,40.849211,14.247313,0.27,1.0,ok,2026-11-24T15:33:00+00:00
@@ -5031,7 +5033,7 @@ ta:g187791-d7976127,official,,,A.Roma Lifestyle Hotel,,,,,not found,2026-12-22T0
 ta:g187796-d567588,official,"simplebooking:{""code"":""5184""}",,Hotel Villa Cattani Stuart,,,,,ok,2026-11-24T10:24:08+00:00
 ta:g187801-d202776,official,"synxis:{""chain"":""24447"",""code"":""6804"",""host"":""be.synxis.com""}",,Grand Hotel Majestic Gia Baglioni,,,,,ok,2026-11-27T17:35:00+00:00
 ta:g187801-d601493,official,"simplebooking:{""code"":""2874""}",,Savhotel Fiera Bologna,,,,,ok,2026-11-24T10:24:08+00:00
-ta:g187804-d1775632,official,,,Villino di Porporano,,,,,not found,2026-12-09T03:23:18+00:00
+ta:g187804-d1775632,official,,,Villino di Porporano,,,,,not found,2026-12-23T13:38:08+00:00
 ta:g187806-d3856919,official,"simplebooking:{""code"":""3086""}",,Palazzo Bezzi,,,,,ok,2026-11-27T17:35:00+00:00
 ta:g187807-d10393197,official,"d_edge:{""auth"":""eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJib29raW5nRW5naW5lUmVmZXJlbmNlIjoiSkkxQyIsImhvdGVsSWQiOiIyNjQwNiIsImdyb3VwSWQiOiIxNjQ0NiIsInJlZmVyZW5jZVJhdGVDb2RlIjoiRkxFWEJCIiwiZGlzcGxheU5hbWUiOiJVUC1Ib3RlbCIsIm5iZiI6MTY0MzgwMDAzMSwiZXhwIjoyNTM0MDIzMDA4MDAsImlhdCI6MTY0MzgwMDAzMSwiaXNzIjoiQXZhaWxwcm8gQVBJIE1hbmFnZXIiLCJhdWQiOiJkLWVkZ2UifQ.OJFlokYuZEA0EQaipP8-ayXL6aZ-QHUxNn5inrpj0vsfUM3uwSDi7796UmPQEZHtnWlUgfEvH-Nb5Dy0XWpdCA"",""code"":""JI1C-26406"",""group"":""""}",,Up Hotel,,,,,ok,2026-11-27T17:35:00+00:00
 ta:g187827-d202959,official,"d_edge:{""auth"":""eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJib29raW5nRW5naW5lUmVmZXJlbmNlIjoiSlQ5RiIsImhvdGVsSWQiOiIzMDI4NiIsImdyb3VwSWQiOiIxODIyOSIsInJlZmVyZW5jZVJhdGVDb2RlIjoiQkFSIiwiZGlzcGxheU5hbWUiOiJHcmFuZC1Ib3RlbC1NaXJhbWFyZSIsIm5iZiI6MTczMDM4OTgwOCwiZXhwIjoyNTM0MDIzMDA4MDAsImlhdCI6MTczMDM4OTgwOCwiaXNzIjoiQXZhaWxwcm8gQVBJIE1hbmFnZXIiLCJhdWQiOiJkLWVkZ2UifQ.5JgidItnnftgGXaf_nqgo9q2l-r2woj-KDMYQMIrUmIEdYGsRqGIMX5021m8LCbm3qlHbbk5UVZ59T0Q8uoPog"",""code"":""JT9F-30286"",""group"":""""}",,Grand Hotel Miramare,,,,,ok,2026-11-27T17:35:00+00:00
@@ -5356,7 +5358,7 @@ ta:g1077046-d12909736,super_com,GwqaB2Vl,66964|b-b-sul-ponte-gravina-in-puglia,B
 ta:g1077176-d10637353,super_com,klP1r98j,55924|hotel-peteani-albona,Hotel Peteani,45.08797,14.12425,0.01,1.0,ok,2026-11-25T00:10:49+00:00
 ta:g1077264-d1148778,super_com,,39217,Castelinho Apartmanhaz,46.76915,17.289593,0.47,0.222,not found,2026-12-23T02:05:33+00:00
 ta:g1078038-d4260094,super_com,,34330,BMC Home,40.772987,14.452273,0.23,0.071,not found,2026-12-23T05:57:19+00:00
-ta:g1078168-d3171593,super_com,,52158,Case La Pergola,38.560825,14.871585,0.41,0.167,not found,2026-12-09T14:55:51+00:00
+ta:g1078168-d3171593,super_com,,52158,Case La Pergola,38.560825,14.871585,0.41,0.167,not found,2026-12-23T13:38:29+00:00
 ta:g1078285-d1458270,super_com,,19857,Engel Appartements Kirchturm,46.68284,11.073965,1.84,0.353,not found,2026-12-23T09:47:51+00:00
 ta:g1078285-d1476614,super_com,,19857,Engel Appartements Summerfrisch,46.68286,11.07396,1.3,0.25,not found,2026-12-23T09:47:51+00:00
 ta:g1078285-d2651853,super_com,,19857,Engel Appartements Summerfrisch,46.68286,11.07396,0.15,0.227,not found,2026-12-23T09:47:51+00:00
@@ -5367,7 +5369,7 @@ ta:g1081114-d1091478,super_com,Pjm34RqW,19921|ferien-wellnesshotel-windschar-gai
 ta:g1081261-d1876757,super_com,,19917,Hotel Gasthof Jochele,46.81146,11.88342,3.33,0.174,not found,2026-12-23T05:57:19+00:00
 ta:g1081261-d2027180,super_com,,19917,Taubers Bio Vitalhotel,46.81281,11.79726,2.99,0.296,not found,2026-12-23T05:57:19+00:00
 ta:g1092610-d2325464,super_com,,76133,Hotel Residence Ricordo Du Parc,44.80647,10.017138,0.13,0.389,not found,2026-12-23T09:47:51+00:00
-ta:g1092800-d309743,super_com,,73283,Hotel La Grange - Animal Chic Hotel,45.816154,6.960741,0.19,0.457,not found,2026-12-09T14:55:51+00:00
+ta:g1092800-d309743,super_com,,73283,Hotel La Vallee Blanche,45.81845,6.96372,0.45,0.25,not found,2026-12-23T13:38:29+00:00
 ta:g1095214-d1187860,super_com,MlyDY10W,79723|kristiania-pure-nature-hotel-spa-cogolo-in-val-di-pejo,Kristiania Pure Nature Hotel & Spa,46.35577,10.690757,0.01,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g1095218-d1146392,super_com,,76236,Hotel Zanella,44.24385,12.365453,0.19,0.267,not found,2026-12-23T05:57:19+00:00
 ta:g1095218-d12203648,super_com,,76236,Hotel Zanella,44.24385,12.365453,0.28,0.148,not found,2026-12-23T05:57:19+00:00
@@ -5450,7 +5452,7 @@ ta:g1195037-d1437862,super_com,,53736,Kinderhotel Larchenhof,47.31035,10.889313,
 ta:g1195150-d1577334,super_com,,36225,JUFA Hotel Gitschtal,46.68247,13.243036,14.48,0.286,not found,2026-12-22T03:00:10+00:00
 ta:g1195203-d12637751,super_com,,33957,Relaisfranciacorta,45.64624,9.994023,0.64,0.263,not found,2026-12-23T02:05:33+00:00
 ta:g1195270-d279187,super_com,,19938,Hotel Waldheim,46.771217,12.191348,7.57,0.1,not found,2026-12-23T05:57:19+00:00
-ta:g11952735-d636601,super_com,,52156,Hotel Principe Di Rinella,38.547787,14.827547,0.05,0.085,not found,2026-12-09T14:55:51+00:00
+ta:g11952735-d636601,super_com,,52156,Hotel Principe Di Rinella,38.547787,14.827547,0.05,0.085,not found,2026-12-23T13:38:29+00:00
 ta:g1195534-d1195537,super_com,vlgKr7ld,81041|vila-vita-pannonia-pamhagen,VILA VITA Pannonia,47.742634,16.887922,0.06,1.0,ok,2026-12-08T04:18:15+00:00
 ta:g1195561-d1195563,super_com,,70959,Amenity Hotel & Resort Lipno,48.63756,14.207032,5.75,0.1,not found,2026-12-22T06:51:05+00:00
 ta:g1195856-d1585978,super_com,,36241,Naturel Hoteldorf Schonleitn,46.56216,13.9292,0.31,0.25,not found,2026-12-22T03:00:10+00:00
@@ -5484,7 +5486,7 @@ ta:g1425788-d1569429,super_com,,64662,Ciclamino Standard Vittoria,46.0734,10.897
 ta:g1436137-d1774470,super_com,RGaKxvol,22892|weinegg-wellviva-resort-appiano-sulla-strada-del-vino,Weinegg Wellviva Resort,46.455746,11.281401,0.02,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g1440400-d17240717,super_com,,42510,Bella Italia & Efa Village,46.580257,12.756838,4.68,0.103,not found,2026-12-22T06:51:05+00:00
 ta:g1440400-d3929134,super_com,,42510,Hotel Genzianella,46.57378,12.60106,5.48,0.2,not found,2026-12-22T06:51:05+00:00
-ta:g1450722-d2277721,super_com,,34218,Dimora Forgione B&B,41.19728,14.849404,0.21,0.294,not found,2026-12-09T14:55:51+00:00
+ta:g1450722-d2277721,super_com,,34218,Dimora Forgione B&B,41.19728,14.849404,0.21,0.294,not found,2026-12-23T13:38:29+00:00
 ta:g1493785-d1793940,super_com,AGvgpbPW,79798|hotel-lilla-vallelaghi,Hotel Lilla,46.09825,11.058378,0.01,1.0,ok,2026-12-09T11:05:08+00:00
 ta:g1497685-d1553639,super_com,,80444,B&B Madonna Carradori Country,43.517494,13.437048,1.29,0.294,not found,2026-12-23T02:05:33+00:00
 ta:g1497685-d2284926,super_com,G7Y47yAl,80444|bellafiora-bed-breakfast-osimo,Bellafiora Bed & Breakfast,43.50563,13.49178,0.1,0.578,ok,2026-12-23T02:05:33+00:00
@@ -5578,7 +5580,7 @@ ta:g187770-d12292269,super_com,dlVyZOgW,51877|b-b-hotel-pescara-pescara,B&B Hote
 ta:g187770-d1960334,super_com,,51877,Villa Grace Tombolato,42.49573,14.1805,0.43,0.229,not found,2026-12-23T02:05:33+00:00
 ta:g187770-d754487,super_com,1G46JLlq,51877|hotel-victoria-pescara,Hotel Victoria,42.47222,14.20813,0.02,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g187780-d21512228,super_com,yWL81M9W,41342|albergo-sant-andrea-amalfi,Albergo Sant'Andrea,40.634247,14.602582,2.78,0.875,ok,2026-11-25T19:25:50+00:00
-ta:g187780-d235968,super_com,,41342,Eden Sul Mare,40.62663,14.587949,0.71,0.2,not found,2026-12-09T14:55:51+00:00
+ta:g187780-d235968,super_com,,41342,Eden Sul Mare,40.62663,14.587949,0.71,0.2,not found,2026-12-23T13:38:29+00:00
 ta:g187780-d653917,super_com,,41342,Hotel Lidomare,40.63547,14.602319,0.09,0.19,not found,2026-12-23T05:57:19+00:00
 ta:g187781-d1727803,super_com,WQDr89JG,76846|b-b-salerno-center-salerno,B&B Salerno Center,40.676678,14.764658,0.84,0.923,ok,2026-11-25T07:52:20+00:00
 ta:g187781-d2542214,super_com,,76846,Salerno M'illumina,40.66408,14.79375,0.1,0.35,not found,2026-12-23T05:57:19+00:00
@@ -5587,31 +5589,32 @@ ta:g187781-d3383567,super_com,,76846,Suite Prestige Salerno,40.6783,14.76008,0.0
 ta:g187781-d4747767,super_com,,76846,Elegant B&B Il Vicolo Storico,40.68112,14.756555,0.07,0.368,not found,2026-12-23T05:57:19+00:00
 ta:g187781-d5281685,super_com,,76846,Casa Dell'artista 1,40.679684,14.768874,0.15,0.286,not found,2026-12-23T05:57:19+00:00
 ta:g187782-d10850373,super_com,,76891,Villa Costanza Sorrento B&b,40.61132,14.410579,1.2,0.471,not found,2026-12-23T05:57:19+00:00
-ta:g187782-d1222420,super_com,,76891,Spacious 3 Bedrooms Apartment In Sorrento OldTown,40.627056,14.372829,0.01,0.31,not found,2026-12-09T14:55:51+00:00
-ta:g187782-d13221344,super_com,,76891,Vittoria Rooms Sorrento,40.62412,14.367887,0.41,0.34,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d1222420,super_com,,76891,Divina House B&B,40.627457,14.372946,0.04,0.462,not found,2026-12-23T13:38:29+00:00
+ta:g187782-d13221344,super_com,,76891,Grand Hotel Aminta,40.623398,14.362179,0.43,0.324,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d14195364,super_com,,76891,Luxury Sorrento House,40.625896,14.37275,0.05,0.171,not found,2026-12-23T05:57:19+00:00
-ta:g187782-d14803209,super_com,,76891,Hotel O Sole Mio,40.611134,14.367597,0.58,0.333,not found,2026-12-09T14:55:51+00:00
-ta:g187782-d1656729,super_com,,76891,Spacious 3 Bedrooms Apartment In Sorrento OldTown,40.627056,14.372829,0.07,0.207,not found,2026-12-09T14:55:51+00:00
-ta:g187782-d17913144,super_com,,76891,Sorrento Relais,40.62852,14.38153,0.15,0.429,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d14803209,super_com,,76891,Hotel O Sole Mio,40.611134,14.367597,0.58,0.333,not found,2026-12-23T13:38:29+00:00
+ta:g187782-d1656729,super_com,,76891,Maison San Paolo,40.62682,14.372329,0.03,0.276,not found,2026-12-23T13:38:29+00:00
+ta:g187782-d17913144,super_com,,76891,Sorrento Relais,40.62852,14.38153,0.15,0.429,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d1825909,super_com,,76891,Casa Sorrentina,40.625965,14.374701,0.04,0.462,not found,2026-12-23T05:57:19+00:00
-ta:g187782-d2175053,super_com,,76891,The Square In Sorrento,40.626026,14.375084,0.06,0.27,not found,2026-12-09T14:55:51+00:00
-ta:g187782-d228959,super_com,,76891,Villa La Terrazza,40.628315,14.374295,0.11,0.162,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d2175053,super_com,,76891,The Square In Sorrento,40.626026,14.375084,0.06,0.27,not found,2026-12-23T13:38:29+00:00
+ta:g187782-d228959,super_com,,76891,Villa La Terrazza,40.628315,14.374295,0.11,0.162,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d235955,super_com,,76891,San Nicola Suite,40.625786,14.369983,0.2,0.071,not found,2026-12-09T14:55:51+00:00
 ta:g187782-d275663,super_com,,76891,"Gardenia Sorrento Coast, Ascend Hotel Collection",40.62864,14.38847,0.25,0.185,not found,2026-11-25T19:25:50+00:00
-ta:g187782-d289881,super_com,,76891,Villa Gallone,40.626854,14.358949,0.64,0.205,not found,2026-12-09T14:55:51+00:00
-ta:g187782-d291098,super_com,,76891,Sorrento Relais,40.62852,14.38153,0.04,0.444,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d289881,super_com,,76891,Villa Lorelei,40.62217,14.345092,0.65,0.308,not found,2026-12-23T13:38:29+00:00
+ta:g187782-d291098,super_com,,76891,Sorrento Relais,40.62852,14.38153,0.04,0.444,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d291430,super_com,lkYL9XqG,76891|il-palazzetto-sorrento,Il Palazzetto,40.62667,14.374127,0.13,0.519,ok,2026-12-09T14:55:51+00:00
 ta:g187782-d291440,super_com,,76891,Rossy House Sorrento,40.626423,14.377224,0.1,0.154,not found,2026-11-30T18:41:03+00:00
-ta:g187782-d308082,super_com,,76891,Sunset Home Sorrento,40.62483,14.377106,0.1,0.138,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d308082,super_com,,76891,Casa Evelina Sorrento,40.62486,14.377069,0.1,0.2,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d4079353,super_com,,76891,Grand Hotel Aminta,40.623398,14.362179,0.55,0.227,not found,2026-12-23T05:57:19+00:00
-ta:g187782-d579275,super_com,,76891,Abagnale Home Sorrento,40.62658,14.365906,0.16,0.263,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d579275,super_com,,76891,Abagnale Home Sorrento,40.62658,14.365906,0.16,0.263,not found,2026-12-23T13:38:29+00:00
 ta:g187782-d611764,super_com,,76891,Residenza Viviani,40.624626,14.401811,0.62,0.37,not found,2026-12-23T05:57:19+00:00
 ta:g187782-d675580,super_com,RjbgzQJG,76891|casa-sorrentina-sorrento,Casa Sorrentina,40.625965,14.374701,0.19,0.593,ok,2026-11-25T19:25:50+00:00
 ta:g187782-d8074010,super_com,jmoNB0BW,76891|eden-suite-sorrento-sorrento,Eden Suite Sorrento,40.627125,14.376468,0.2,0.5,ok,2026-12-09T07:14:29+00:00
-ta:g187782-d969689,super_com,,76891,Villa Costanza Sorrento B&b,40.61132,14.410579,0.86,0.541,not found,2026-12-09T14:55:51+00:00
+ta:g187782-d969689,super_com,,76891,Villa Costanza Sorrento B&b,40.61132,14.410579,0.86,0.541,not found,2026-12-23T13:38:29+00:00
 ta:g187785-d10067502,super_com,1G4vB2Rl,33492|santa-chiara-boutique-hotel-naples,Santa Chiara Boutique Hotel,40.84801,14.254044,0.0,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g187785-d10127783,super_com,G4V2kmVl,33492|beb-la-gemma-naples,Beb La Gemma,40.85947,14.25194,1.1,0.824,ok,2026-11-25T07:52:20+00:00
 ta:g187785-d10163434,super_com,klP8gODl,33492|b-b-colori-e-note-naples,B&B Colori E Note,40.85476,14.24415,0.02,1.0,ok,2026-12-09T07:14:29+00:00
+ta:g187785-d11657505,super_com,,33492,B&B Soggiorno Elia,40.855656,14.269394,0.09,0.32,not found,2026-12-23T13:38:29+00:00
 ta:g187785-d12139291,super_com,jxv1AEvW,33492|pizzasleep-b-b-naples,Pizzasleep B&B,40.84896,14.24572,0.06,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g187785-d12686661,super_com,lkY5m46G,33492|borgo-vergini-garden-naples,Borgo Vergini Garden,40.856358,14.254157,0.05,1.0,ok,2026-12-23T05:57:19+00:00
 ta:g187785-d12724877,super_com,loXk56ej,33492|dante-maison-de-prestige-naples,Dante Maison De Prestige,40.848362,14.249328,0.16,0.516,ok,2026-11-25T07:52:20+00:00
@@ -5649,7 +5652,7 @@ ta:g187791-d1488058,super_com,7lk4AQnj,37409|hotel-varese-roma-rome,Hotel Varese
 ta:g187791-d1509277,super_com,,37409,Gli Artisti Apartments Rome,41.90851,12.457326,0.01,0.385,not found,2026-12-23T05:57:19+00:00
 ta:g187791-d15327157,super_com,,37409,The First Dolce - Preferred Hotels & Resorts,41.907143,12.477918,0.0,0.435,not found,2026-12-23T09:47:51+00:00
 ta:g187791-d1629793,super_com,,37409,Hotel Principe Torlonia,41.919277,12.517924,0.08,0.37,not found,2026-12-23T09:47:51+00:00
-ta:g187791-d1637009,super_com,,37409,La Muraglia Di San Pietro,41.90669,12.457132,0.0,0.343,not found,2026-12-09T14:55:51+00:00
+ta:g187791-d1637009,super_com,,37409,La Muraglia Di San Pietro,41.90669,12.457132,0.0,0.343,not found,2026-12-23T13:38:29+00:00
 ta:g187791-d1721909,super_com,,37409,Vatican Planet,41.911144,12.454337,0.05,0.5,not found,2026-12-23T05:57:19+00:00
 ta:g187791-d17463894,super_com,WzJrmXqW,37409|otto-rooms-photogallery-rome,OTTO Rooms & Photogallery,41.916412,12.462619,0.02,1.0,ok,2026-11-25T04:01:32+00:00
 ta:g187791-d1751325,super_com,,37409,Salotto Piramide B&B,41.87444,12.479601,0.07,0.4,not found,2026-12-23T05:57:19+00:00
@@ -5688,7 +5691,7 @@ ta:g187791-d3929140,super_com,lPdQ4gkl,37409|hotel-la-place-rome,Hotel La Place,
 ta:g187791-d4028829,super_com,,37409,Rooms Monteverde,41.869602,12.445763,0.06,0.231,not found,2026-12-23T05:57:19+00:00
 ta:g187791-d4232199,super_com,,37409,Coffee And The City,41.870075,12.530998,0.11,0.417,not found,2026-12-23T05:57:19+00:00
 ta:g187791-d4742103,super_com,MlyPVL6W,37409|hotel-roma-vaticano-rome,Hotel Roma Vaticano,41.90837,12.464903,0.09,0.667,ok,2026-11-26T14:39:24+00:00
-ta:g187791-d497255,super_com,,37409,Fornaci House,41.8997,12.456189,0.06,0.353,not found,2026-12-09T14:55:51+00:00
+ta:g187791-d497255,super_com,,37409,Fornaci House,41.8997,12.456189,0.06,0.353,not found,2026-12-23T13:38:29+00:00
 ta:g187791-d531936,super_com,7jdneb4W,37409|argentina-residenza-style-hotel-rome,Argentina Residenza Style Hotel,41.895332,12.476309,0.02,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g187791-d596437,super_com,EW24Orjo,37409|hotel-forum-rome,Hotel Forum,41.893913,12.487624,0.08,0.5,ok,2026-11-25T15:34:24+00:00
 ta:g187791-d597703,super_com,vlgXyeOj,37409|villa-spalletti-trivelli-rome,Villa Spalletti Trivelli,41.899155,12.488321,0.01,1.0,ok,2026-11-25T15:34:24+00:00
@@ -5787,13 +5790,13 @@ ta:g187861-d19101497,super_com,G6RLNrKG,79676|be-place-trent,Be Place,46.0752,11
 ta:g187861-d557205,super_com,klPKvaqW,79676|hotel-garni-venezia-trent,Hotel Garni Venezia,46.06781,11.121261,0.0,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g187863-d280909,super_com,VGDov7gj,73284|hotel-milleluci-aosta,Hotel Milleluci,45.74298,7.33126,0.02,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g187863-d3581215,super_com,,73284,Roma,45.73693,7.32472,0.14,0.25,not found,2026-12-09T07:14:29+00:00
-ta:g187863-d5865858,super_com,,73284,HB Aosta Hotel & Balcony SPA,45.736355,7.315279,0.04,0.214,not found,2026-12-09T14:55:51+00:00
+ta:g187863-d5865858,super_com,,73284,HB Aosta Hotel & Balcony SPA,45.736355,7.315279,0.04,0.214,not found,2026-12-23T13:38:29+00:00
 ta:g187864-d1025287,super_com,xWexkzPG,73332|les-neiges-d-antan-valtournenche,Les Neiges d'Antan,45.906063,7.617898,0.01,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g187864-d1735680,super_com,,73285,Valtur Cervinia Cristallo Ski Resort,45.929455,7.628099,0.29,0.256,not found,2026-12-23T09:47:51+00:00
 ta:g187864-d202793,super_com,,73285,Valtur Cervinia Cristallo Ski Resort,45.929455,7.628099,0.26,0.286,not found,2026-12-23T09:47:51+00:00
 ta:g187864-d502230,super_com,,73285,Hotel Principe Delle Nevi,45.938286,7.636324,0.5,0.375,not found,2026-12-23T09:47:51+00:00
-ta:g187865-d1929857,super_com,,73321,Maison Terme Relax,45.764004,6.985603,0.24,0.375,not found,2026-12-09T14:55:51+00:00
-ta:g187865-d238532,super_com,,73283,Croux,45.791992,6.970956,0.09,0.167,not found,2026-12-09T14:55:51+00:00
+ta:g187865-d1929857,super_com,,73321,Alpechiara,45.76991,6.984389,0.78,0.231,not found,2026-12-23T13:38:29+00:00
+ta:g187865-d238532,super_com,XWzVwBMW,73283|hotel-bouton-d-or-courmayeur-courmayeur,Hotel Bouton d'Or - Courmayeur,45.79229,6.969943,0.0,1.0,ok,2026-12-23T13:38:29+00:00
 ta:g187865-d3654148,super_com,bGwvLyjX,73283|gran-baita-hotel-wellness-courmayeur,Gran Baita Hotel & Wellness,45.79849,6.968918,0.03,1.0,ok,2026-12-09T14:55:51+00:00
 ta:g187867-d3403423,super_com,lOqBRv4G,42546|casa-camilla-padua,Casa Camilla,45.43154,11.871435,0.03,1.0,ok,2026-11-25T04:01:32+00:00
 ta:g187870-d1057391,super_com,XWzqvnGM,37606|ruzzini-palace-hotel-venice,Ruzzini Palace Hotel,45.43776,12.340635,0.0,1.0,ok,2026-11-25T07:52:20+00:00
@@ -6111,7 +6114,7 @@ ta:g194807-d659942,super_com,,59527,Hotel Lago Di Garda,45.764523,10.807961,0.52
 ta:g194814-d3673692,super_com,,26660,Hotel Tiffany,44.01273,10.09895,0.38,0.286,not found,2026-12-23T09:47:51+00:00
 ta:g194819-d12563031,super_com,,76892,Emidio House,40.587887,14.33615,1.1,0.24,not found,2026-12-23T05:57:19+00:00
 ta:g194819-d13385790,super_com,,76892,Villa Valentina,40.61703,14.34703,0.58,0.278,not found,2026-12-23T05:57:19+00:00
-ta:g194819-d277301,super_com,,76892,Isabella Massa Lubrense,40.60978,14.338702,0.3,0.432,not found,2026-12-09T14:55:51+00:00
+ta:g194819-d277301,super_com,,76892,Isabella Massa Lubrense,40.60978,14.338702,0.3,0.432,not found,2026-12-23T13:38:29+00:00
 ta:g194821-d1945473,super_com,,54340,Ulivo8,46.05277,9.259536,3.01,0.286,not found,2026-12-23T02:05:33+00:00
 ta:g194823-d1476547,super_com,,76236,Hotel Trionfal,44.281788,12.350582,0.05,0.276,not found,2026-12-23T05:57:19+00:00
 ta:g194823-d1489643,super_com,,76236,Appartamenti Federica,44.2836,12.347826,0.14,0.286,not found,2026-12-23T05:57:19+00:00
@@ -6151,20 +6154,20 @@ ta:g194851-d6410918,super_com,G4zm90wl,48409|locanda-dei-fiori-pistoia,Locanda D
 ta:g194862-d233345,super_com,,64815,Hotel Genio,44.05187,9.83488,0.09,0.286,not found,2026-11-25T15:34:24+00:00
 ta:g194863-d1069391,super_com,,41340,La Maliosa d'Arienzo,40.62646,14.497393,0.15,0.385,not found,2026-12-23T05:57:19+00:00
 ta:g194863-d1204726,super_com,,41340,Positamy,40.62999,14.48423,0.21,0.348,not found,2026-12-23T05:57:19+00:00
-ta:g194863-d195499,super_com,,41340,Positamy,40.62999,14.48423,0.32,0.222,not found,2026-12-09T14:55:51+00:00
-ta:g194863-d202902,super_com,,41340,Villa Sette Venti,40.628513,14.482703,0.03,0.303,not found,2026-12-09T14:55:51+00:00
-ta:g194863-d229064,super_com,,41340,Positamy,40.62999,14.48423,0.53,0.133,not found,2026-12-09T14:55:51+00:00
+ta:g194863-d195499,super_com,,41340,Positamy,40.62999,14.48423,0.32,0.222,not found,2026-12-23T13:38:29+00:00
+ta:g194863-d202902,super_com,,41340,Villa Fortuna,40.62846,14.482144,0.03,0.267,not found,2026-12-23T13:38:29+00:00
+ta:g194863-d229064,super_com,,41340,Petrea Lifestyle Suites,40.63158,14.490601,0.38,0.143,not found,2026-12-23T13:38:29+00:00
 ta:g194863-d2634107,super_com,,41340,Petrea Lifestyle Suites,40.63158,14.490601,0.53,0.263,not found,2026-12-23T05:57:19+00:00
-ta:g194863-d307715,super_com,,41340,Villa Sette Venti,40.628513,14.482703,0.06,0.231,not found,2026-12-09T14:55:51+00:00
+ta:g194863-d307715,super_com,,41340,Hotel Villa Gabrisa,40.628395,14.482813,0.04,0.348,not found,2026-12-23T13:38:29+00:00
 ta:g194863-d737142,super_com,,41340,La Maliosa d'Arienzo,40.62646,14.497393,0.58,0.429,not found,2026-12-23T05:57:19+00:00
-ta:g194863-d8715392,super_com,,41340,Villa Sette Venti,40.628513,14.482703,0.15,0.48,not found,2026-12-09T14:55:51+00:00
-ta:g194867-d1062501,super_com,,41344,Casa Elena,40.61134,14.532061,1.03,0.421,not found,2026-12-09T14:55:51+00:00
-ta:g194867-d10716533,super_com,,41344,Casa Elena,40.61134,14.532061,0.25,0.222,not found,2026-12-09T14:55:51+00:00
+ta:g194863-d8715392,super_com,,41340,Hotel Villa Gabrisa,40.628395,14.482813,0.14,0.727,not found,2026-12-23T13:38:29+00:00
+ta:g194867-d1062501,super_com,,41344,Casa Elena,40.61134,14.532061,1.03,0.421,not found,2026-12-23T13:38:29+00:00
+ta:g194867-d10716533,super_com,,41344,Casa Elena,40.61134,14.532061,0.25,0.222,not found,2026-12-23T13:38:29+00:00
 ta:g194867-d14043231,super_com,,41344,Casa Elena,40.61134,14.532061,0.45,0.222,not found,2026-12-23T05:57:19+00:00
-ta:g194867-d274456,super_com,,41344,Casa Elena,40.61134,14.532061,1.46,0.19,not found,2026-12-09T14:55:51+00:00
-ta:g194867-d276584,super_com,,41344,Casa Elena,40.61134,14.532061,0.24,0.316,not found,2026-12-09T14:55:51+00:00
-ta:g194867-d276585,super_com,,41344,Casa Elena,40.61134,14.532061,0.84,0.19,not found,2026-12-09T14:55:51+00:00
-ta:g194867-d571498,super_com,,41344,Casa Elena,40.61134,14.532061,0.93,0.762,not found,2026-12-09T14:55:51+00:00
+ta:g194867-d274456,super_com,,41344,Casa Elena,40.61134,14.532061,1.46,0.19,not found,2026-12-23T13:38:29+00:00
+ta:g194867-d276584,super_com,,41344,Casa Elena,40.61134,14.532061,0.24,0.316,not found,2026-12-23T13:38:29+00:00
+ta:g194867-d276585,super_com,,41344,Casa Elena,40.61134,14.532061,0.84,0.19,not found,2026-12-23T13:38:29+00:00
+ta:g194867-d571498,super_com,,41344,Casa Elena,40.61134,14.532061,0.93,0.762,not found,2026-12-23T13:38:29+00:00
 ta:g194873-d2280506,super_com,GJz45ZxG,41343|auditorium-rooms-scala,Auditorium Rooms,40.6491,14.614572,0.3,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g194873-d472225,super_com,,41343,Casa Mao,40.63568,14.603281,0.63,0.222,not found,2026-12-23T05:57:19+00:00
 ta:g194874-d627174,super_com,,30520,Podere Campiglia,43.63866,11.51882,1.32,0.229,not found,2026-12-23T02:05:33+00:00
@@ -6193,7 +6196,7 @@ ta:g194883-d314203,super_com,RGaMN7GQ,59521|lido-palace-the-leading-hotels-of-th
 ta:g194885-d1720878,super_com,,51906,Hotel Victoria,41.87298,14.0683,3.07,0.333,not found,2026-12-23T09:47:51+00:00
 ta:g194885-d1800928,super_com,,51906,Hotel Victoria,41.87298,14.0683,3.39,0.25,not found,2026-12-23T09:47:51+00:00
 ta:g194889-d6375452,super_com,,79695,Appartamento Corte Nel Grano,45.887646,11.044307,0.39,0.205,not found,2026-12-23T09:47:51+00:00
-ta:g194891-d1464822,super_com,,83277,Hotel Des Amis,45.02497,6.845136,0.28,0.455,not found,2026-12-09T14:55:51+00:00
+ta:g194891-d1464822,super_com,,83277,Hotel Des Amis,45.02497,6.845136,0.28,0.455,not found,2026-12-23T13:38:29+00:00
 ta:g194896-d1168513,super_com,RG64JZJl,22871|naturhotel-leitlhof-innichen,Naturhotel Leitlhof,46.73683,12.28567,0.03,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g194896-d529349,super_com,7GrZJLQG,22871|hotel-villa-stefania-innichen,Hotel Villa Stefania,46.73432,12.285669,0.01,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g194896-d9463893,super_com,,22871,Stabinger Hof,46.70487,12.34803,3.06,0.308,not found,2026-12-23T05:57:19+00:00
@@ -6204,9 +6207,9 @@ ta:g194897-d2587691,super_com,,22873,Pensione Edelweiss,46.570877,11.931871,0.24
 ta:g194904-d1908100,super_com,,22875,Monte Pana Dolomites Hotel,46.55097,11.71779,0.35,0.244,not found,2026-12-23T05:57:19+00:00
 ta:g194904-d1945361,super_com,,22875,Hotel Interski,46.560726,11.729314,0.21,0.333,not found,2026-12-23T05:57:19+00:00
 ta:g194904-d7134941,super_com,,22875,Apartments Boe,46.55997,11.717438,0.06,0.138,not found,2026-12-23T05:57:19+00:00
-ta:g194907-d232506,super_com,,76894,Luxury Apartment With Garden And Pool,40.635056,14.39238,0.25,0.273,not found,2026-12-09T14:55:51+00:00
-ta:g194907-d292082,super_com,,76894,Luxury Apartment With Garden And Pool,40.635056,14.39238,0.16,0.35,not found,2026-12-09T14:55:51+00:00
-ta:g194907-d529552,super_com,,76894,Luxury Apartment With Garden And Pool,40.635056,14.39238,0.14,0.318,not found,2026-12-09T14:55:51+00:00
+ta:g194907-d232506,super_com,,76894,"Gardenia Sorrento Coast, Ascend Hotel Collection",40.62864,14.38847,0.55,0.423,not found,2026-12-23T13:38:29+00:00
+ta:g194907-d292082,super_com,,76894,Al Parco II Rota B&B,40.62929,14.38702,0.8,0.25,not found,2026-12-23T13:38:29+00:00
+ta:g194907-d529552,super_com,,76894,Al Parco II Rota B&B,40.62929,14.38702,0.72,0.286,not found,2026-12-23T13:38:29+00:00
 ta:g194911-d1315068,super_com,,22872,Hotel Tannerhof,46.685814,11.188931,0.13,0.526,not found,2026-12-23T09:47:51+00:00
 ta:g194911-d539558,super_com,,22872,Hotel Tannerhof,46.685814,11.188931,0.3,0.222,not found,2026-12-22T06:51:05+00:00
 ta:g194911-d962408,super_com,,22872,Hotel Tannerhof,46.685814,11.188931,0.63,0.375,not found,2026-12-23T09:47:51+00:00
@@ -6256,7 +6259,7 @@ ta:g194945-d1022646,super_com,LlMBdQZj,99251|albergo-nazionale-vernante,Albergo 
 ta:g194946-d265536,super_com,bGwgkwPG,48426|grand-hotel-principe-di-piemonte-viareggio,Grand Hotel Principe Di Piemonte,43.881397,10.23552,0.0,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g194947-d1437339,super_com,,76896,Aquamarine Apartment,40.66498,14.43613,0.39,0.276,not found,2026-12-23T05:57:19+00:00
 ta:g194947-d2499974,super_com,,76896,Antica Tenuta Celotto,40.65464,14.4082,0.51,0.333,not found,2026-12-23T05:57:19+00:00
-ta:g194947-d33006787,super_com,,76896,Hotel Mary,40.6605,14.42405,0.96,0.182,not found,2026-12-09T14:55:51+00:00
+ta:g194947-d33006787,super_com,,76896,Hotel Mary,40.6605,14.42405,0.96,0.182,not found,2026-12-23T13:38:29+00:00
 ta:g194948-d12434566,super_com,GDov1Mzj,66931|i-cordari-b-b-vieste,I Cordari B&B,41.881226,16.17612,0.0,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g194948-d7737285,super_com,Gr62yR0G,66931|navicri-b-b-vieste,Navicri B&B,41.88313,16.166613,0.01,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g194950-d5961494,super_com,jRaK05ql,84706|viterbo-antica-viterbo,Viterbo Antica,42.412956,12.106051,0.04,1.0,ok,2026-12-23T02:05:33+00:00
@@ -6270,7 +6273,7 @@ ta:g196707-d314350,super_com,0GqeX32G,98337|hotel-spa-chalet-mounier-venosc,Hote
 ta:g196712-d1233994,super_com,,98281,Residence Club MMV Samoens Village,46.080387,6.718998,0.87,0.213,not found,2026-12-23T02:05:33+00:00
 ta:g196714-d1636523,super_com,,98243,Belambra Clubs Tignes - Val Claret,45.45645,6.900414,0.17,0.16,not found,2026-12-23T02:05:33+00:00
 ta:g1968193-d1899963,super_com,,51042,Borgo Di Gallano,43.031586,12.780283,4.63,0.171,not found,2026-12-23T09:47:51+00:00
-ta:g1973356-d4570632,super_com,,56721,Il Fienile Della Nonna,45.693935,7.179115,0.39,0.163,not found,2026-12-09T14:55:51+00:00
+ta:g1973356-d4570632,super_com,,56721,Il Fienile Della Nonna,45.693935,7.179115,0.39,0.163,not found,2026-12-23T13:38:29+00:00
 ta:g198407-d234682,super_com,7jdYe0PG,52660|parkhotel-frank-oberstdorf,Parkhotel Frank,47.40417,10.27859,0.05,0.5,ok,2026-12-09T03:23:58+00:00
 ta:g198414-d1107424,super_com,VGDzZNdl,68834|bio-thermalhotel-falkenhof-bad-fussing,Bio Thermalhotel Falkenhof,48.35,13.321652,0.0,1.0,ok,2026-11-25T00:10:49+00:00
 ta:g198442-d1630312,super_com,,40418,Best Western Plus Parkhotel Erding,48.30459,11.912629,1.22,0.381,not found,2026-12-23T02:05:33+00:00
@@ -6415,11 +6418,11 @@ ta:g274707-d667752,super_com,,37711,Eurostars Thalia,50.081806,14.416466,0.08,0.
 ta:g274707-d782524,super_com,LlMOa0G6,37711|hotel-general-old-town-prague-prague,Hotel General Old Town Prague,50.070305,14.409192,0.02,0.519,ok,2026-11-24T20:19:47+00:00
 ta:g274707-d8501421,super_com,RjbPQbNW,37711|boho-prague-hotel-small-luxury-hotels-prague,"BoHo Prague Hotel, Small Luxury Hotels",50.08604,14.42923,0.01,0.885,ok,2026-11-24T20:19:47+00:00
 ta:g274718-d1783064,super_com,RG60vPle,67262|nh-collection-olomouc-congress-olomouc,NH Collection Olomouc Congress,49.601192,17.246569,0.03,1.0,ok,2026-12-23T02:05:33+00:00
-ta:g274863-d3221974,super_com,,92336,Penzion Berc,46.364925,14.108969,0.06,0.636,not found,2026-12-09T14:55:51+00:00
+ta:g274863-d3221974,super_com,,92336,Penzion Berc,46.364925,14.108969,0.06,0.636,not found,2026-12-23T13:38:29+00:00
 ta:g274863-d613563,super_com,jbgewn7G,92336|penzion-berc-bled,Penzion Berc,46.364925,14.108969,0.04,0.6,ok,2026-11-25T19:25:50+00:00
-ta:g274870-d3825312,super_com,,92344,Hotel Lipa,46.48679,13.786246,0.08,0.316,not found,2026-12-09T14:55:51+00:00
-ta:g274873-d12637551,super_com,,29116,Feel Ljubljana Centre,46.048496,14.504207,0.05,0.356,not found,2026-12-09T14:55:51+00:00
-ta:g274873-d2642343,super_com,,29116,Apartment Tatjana,46.119255,14.459629,0.26,0.32,not found,2026-12-09T14:55:51+00:00
+ta:g274870-d3825312,super_com,,92344,Apartmaji Kranjska Gora,46.48824,13.79245,0.43,0.278,not found,2026-12-23T13:38:29+00:00
+ta:g274873-d12637551,super_com,,29116,AB Ljubljana - The Residence,46.048454,14.504848,0.04,0.217,not found,2026-12-23T13:38:29+00:00
+ta:g274873-d2642343,super_com,,29116,Apartment Tatjana,46.119255,14.459629,0.26,0.32,not found,2026-12-23T13:38:29+00:00
 ta:g274873-d3547110,super_com,6jxvBN2W,29116|g-design-hotel-ljubljana,G Design Hotel,46.027985,14.434669,0.09,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g274884-d26146311,super_com,,39211,Balaton Panzio Fured,46.961292,17.900284,0.21,0.2,not found,2026-12-23T02:05:33+00:00
 ta:g274887-d11889085,super_com,,31041,Hapimag Resort Budapest,47.504147,19.030655,0.06,0.37,not found,2026-12-23T02:05:33+00:00
@@ -6464,12 +6467,12 @@ ta:g274924-d1592032,super_com,rW5OnYjg,58151|sheraton-bratislava-hotel-bratislav
 ta:g274924-d276296,super_com,xWe90JW1,58151|marrol-s-boutique-hotel-bratislava,Marrol's Boutique Hotel,48.14135,17.113478,0.0,0.636,ok,2026-11-25T19:25:50+00:00
 ta:g274924-d669692,super_com,PjmYyXjg,58151|arcadia-boutique-hotel-bratislava,Arcadia Boutique Hotel,48.145092,17.108185,0.01,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g274940-d1189448,super_com,,76269,Apartmanove Domy Kaskady,48.62663,19.104374,0.01,0.432,not found,2026-12-09T14:55:51+00:00
-ta:g285716-d11019402,super_com,,76356,Penzion Slalom,49.165436,20.278524,0.14,0.3,not found,2026-12-09T14:55:51+00:00
+ta:g285716-d11019402,super_com,,76356,Penzion Slalom,49.165436,20.278524,0.14,0.3,not found,2026-12-23T13:38:29+00:00
 ta:g294450-d8321681,super_com,,516,Hotel Sokak,43.85986,18.426846,0.04,0.0,not found,2026-12-22T03:00:10+00:00
 ta:g294454-d301428,super_com,klPdAYlZ,13920|hotel-esplanade-zagreb-zagreb,Hotel Esplanade Zagreb,45.805405,15.975918,0.02,1.0,ok,2026-11-25T00:10:49+00:00
 ta:g294472-d10753006,super_com,Bj1wO45W,3493|saint-ten-hotel-small-luxury-hotels-belgrade,"SAINT TEN Hotel, Small Luxury Hotels",44.801403,20.467043,0.01,0.485,ok,2026-11-25T19:25:50+00:00
 ta:g294472-d1231714,super_com,MjKmXvWO,3493|boutique-hotel-townhouse-27-belgrade,Boutique Hotel Townhouse 27,44.81645,20.45363,0.0,1.0,ok,2026-11-25T19:25:50+00:00
-ta:g294472-d2144871,super_com,,3493,Courtyard Marriott Belgrade City Center,44.817093,20.460176,0.08,0.305,not found,2026-12-09T14:55:51+00:00
+ta:g294472-d2144871,super_com,,3493,Courtyard Marriott Belgrade City Center,44.817093,20.460176,0.08,0.305,not found,2026-12-23T13:38:29+00:00
 ta:g294472-d6707465,super_com,7jd1w7qG,3493|radisson-collection-hotel-old-mill-belgrade-belgrade,"Radisson Collection Hotel, Old Mill Belgrade",44.797333,20.4476,0.01,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g294472-d7980706,super_com,LlY4mJXW,3493|hotel-mint-belgrade,Hotel Mint,44.79562,20.44787,0.01,1.0,ok,2026-11-25T19:25:50+00:00
 ta:g295370-d10060468,super_com,,73820,Studio Apt Orchard On Rokova St,43.508366,16.444733,0.02,0.341,not found,2026-12-23T02:05:33+00:00
@@ -6526,7 +6529,7 @@ ta:g580116-d575322,super_com,,36508,Hapimag Resort Bad Gastein,47.12028,13.14083
 ta:g580182-d289833,super_com,,98286,Residence Pierre & Vacances Les Ravines,45.396614,6.566247,0.04,0.255,not found,2026-12-23T02:05:33+00:00
 ta:g580201-d1443321,super_com,,41350,Il Principe Resort,40.631104,14.542076,0.04,0.316,not found,2026-12-23T05:57:19+00:00
 ta:g580201-d15018173,super_com,,41350,La Cascina Camere,40.625187,14.540388,0.39,0.357,not found,2026-12-23T05:57:19+00:00
-ta:g580201-d2182917,super_com,,41350,Rabbit,40.628155,14.546389,0.2,0.2,not found,2026-12-09T14:55:51+00:00
+ta:g580201-d2182917,super_com,WpLJYeRW,41350|divina-costiera-pianillo,Divina Costiera,40.626186,14.546077,0.04,1.0,ok,2026-12-23T13:38:29+00:00
 ta:g580201-d7052249,super_com,lXaPvDkj,41350|bb-santalucia-agerola,BB Santalucia,40.628216,14.572317,0.04,1.0,ok,2026-11-25T07:52:20+00:00
 ta:g580223-d1554785,super_com,,64823,Appartamento Sole&mare,44.175224,9.619195,0.46,0.516,not found,2026-12-23T09:47:51+00:00
 ta:g580223-d3139976,super_com,,64823,Appartamento Sole&mare,44.175224,9.619195,0.8,0.353,not found,2026-12-23T02:05:33+00:00
@@ -6632,7 +6635,7 @@ ta:g608934-d3452597,super_com,,26596,Agriturismo Belagaggio,43.13469,11.734213,3
 ta:g608936-d1648487,super_com,,30525,Agriturismo Corte Dainelli,43.582504,10.917516,1.45,0.308,not found,2026-12-23T02:05:33+00:00
 ta:g608939-d1918959,super_com,,51026,Il Casale Di Famiglia,42.862778,12.697237,2.27,0.3,not found,2026-12-23T02:05:33+00:00
 ta:g608939-d2181703,super_com,,51026,Nuovo Mondo,42.893322,12.6416,1.5,0.105,not found,2026-12-23T02:05:33+00:00
-ta:g608963-d1160720,super_com,,92343,Hotel Bellevue,46.24366,14.336873,15.31,0.235,not found,2026-12-09T14:55:51+00:00
+ta:g608963-d1160720,super_com,,92343,Hotel Bellevue,46.24366,14.336873,15.31,0.235,not found,2026-12-23T13:38:29+00:00
 ta:g612437-d1022344,super_com,,79712,Hotel Garni La Roccia,46.16346,11.00162,0.31,0.296,not found,2026-12-23T09:47:51+00:00
 ta:g612437-d1099062,super_com,,79712,Hotel Garni La Roccia,46.16346,11.00162,0.24,0.273,not found,2026-12-23T09:47:51+00:00
 ta:g612437-d1114303,super_com,,79712,Hotel Garni La Roccia,46.16346,11.00162,0.2,0.176,not found,2026-12-23T09:47:51+00:00
@@ -6659,8 +6662,8 @@ ta:g635546-d571954,super_com,QG7q1wwl,36472|rauriserhof-rauris,Rauriserhof,47.23
 ta:g635593-d2385493,super_com,,98280,CGH Residences & Spas Les Chalets d'Angele,46.269585,6.83766,0.55,0.291,not found,2026-12-23T02:05:33+00:00
 ta:g635619-d1544880,super_com,,41348,,,,,,not found,2026-12-23T05:57:19+00:00
 ta:g635621-d2184505,super_com,,41345,B&B Le Olive,40.619835,14.574305,0.12,0.4,not found,2026-12-23T05:57:19+00:00
-ta:g635621-d2557790,super_com,,41345,B&B Le Olive,40.619835,14.574305,0.25,0.16,not found,2026-12-09T14:55:51+00:00
-ta:g635622-d646421,super_com,,41349,Il Rifugio Di Ela,40.618965,14.553146,0.33,0.5,not found,2026-12-09T14:55:51+00:00
+ta:g635621-d2557790,super_com,,41345,B&B Le Olive,40.619835,14.574305,0.25,0.16,not found,2026-12-23T13:38:29+00:00
+ta:g635622-d646421,super_com,,41349,Il Rifugio Di Ela,40.618965,14.553146,0.33,0.5,not found,2026-12-23T13:38:29+00:00
 ta:g635623-d1174904,super_com,,50869,Hotel Villa Rosa,43.979664,12.70055,0.1,0.4,not found,2026-12-23T09:47:51+00:00
 ta:g635623-d1457875,super_com,,50869,Hotel Stefania,43.98231,12.687045,0.05,0.125,not found,2026-12-23T09:47:51+00:00
 ta:g635626-d229044,super_com,,54433,Residence Celeste,45.981033,9.200448,2.2,0.207,not found,2026-12-23T09:47:51+00:00
@@ -6720,8 +6723,8 @@ ta:g644054-d3748473,super_com,,71262,Hotel Stubaierhof,47.11322,11.310998,0.23,0
 ta:g644054-d500371,super_com,VGDorbgj,71262|activehotel-bergkonig-neustift,Activehotel Bergkonig,47.113228,11.309655,0.02,0.851,ok,2026-12-22T03:00:10+00:00
 ta:g644054-d500767,super_com,5XWzM3GM,71262|hotel-stubaierhof-neustift,Hotel Stubaierhof,47.11322,11.310998,0.03,0.88,ok,2026-11-24T16:05:42+00:00
 ta:g644071-d12874631,super_com,,65987,House Osana,44.97125,15.652814,0.04,0.476,not found,2026-12-23T02:05:33+00:00
-ta:g644245-d275671,super_com,,76892,Maison Cipriani,40.608253,14.379709,0.11,0.296,not found,2026-12-09T14:55:51+00:00
-ta:g644245-d529585,super_com,,76892,Maison Cipriani,40.608253,14.379709,0.69,0.261,not found,2026-12-09T14:55:51+00:00
+ta:g644245-d275671,super_com,,76892,Maison Cipriani,40.608253,14.379709,0.11,0.296,not found,2026-12-23T13:38:29+00:00
+ta:g644245-d529585,super_com,,76892,Villa Annabelle,40.60821,14.37839,0.59,0.261,not found,2026-12-23T13:38:29+00:00
 ta:g644248-d641323,super_com,,37415,Park Hotel Villaferrata,41.79351,12.665786,0.89,0.207,not found,2026-12-23T09:47:51+00:00
 ta:g644253-d638171,super_com,,54458,,,,,,not found,2026-12-23T02:05:33+00:00
 ta:g644254-d589302,super_com,,59532,Hotel Ristorante Lepanto,45.606556,10.532037,0.15,0.273,not found,2026-12-23T09:47:51+00:00
@@ -6796,8 +6799,8 @@ ta:g668546-d3836197,super_com,,79700,mySHH Smart,46.41861,11.67401,0.48,0.211,no
 ta:g668546-d633921,super_com,,79700,mySHH Smart,46.41861,11.67401,0.28,0.2,not found,2026-12-23T05:57:19+00:00
 ta:g669639-d5291539,super_com,XWzKNYMl,98240|lodji-hotel-saint-martin-de-belleville,Lodji Hotel,45.37754,6.50379,0.07,1.0,ok,2026-12-09T03:23:58+00:00
 ta:g670544-d645367,super_com,,69480,Landhaus Bromm,47.360107,10.177355,0.17,0.095,not found,2026-12-22T03:00:10+00:00
-ta:g670568-d1149798,super_com,,52157,Le Sette Perle,38.578976,14.834304,0.09,0.222,not found,2026-12-09T14:55:51+00:00
-ta:g670568-d628484,super_com,,52157,Le Sette Perle,38.578976,14.834304,0.41,0.214,not found,2026-12-09T14:55:51+00:00
+ta:g670568-d1149798,super_com,,52157,Le Sette Perle,38.578976,14.834304,0.09,0.222,not found,2026-12-23T13:38:29+00:00
+ta:g670568-d628484,super_com,,52157,Le Sette Perle,38.578976,14.834304,0.41,0.214,not found,2026-12-23T13:38:29+00:00
 ta:g670607-d3673918,super_com,,19937,Camping Zogghof,46.815884,11.240922,0.92,0.345,not found,2026-12-23T09:47:51+00:00
 ta:g670610-d1054000,super_com,,19919,Vidora Apartments,46.52842,11.419159,1.01,0.375,not found,2026-12-22T06:51:05+00:00
 ta:g670610-d17647663,super_com,jB10eMel,19919|adler-ritten-renon,ADLER Ritten,46.53464,11.439567,0.01,1.0,ok,2026-11-25T11:43:22+00:00
@@ -6807,7 +6810,7 @@ ta:g672390-d1181126,super_com,,43058,Ecolodges En Provence,43.469444,5.899431,3.
 ta:g672717-d2439430,super_com,jB10Ma6l,51028|terra-dei-santi-country-house-spello,Terra Dei Santi Country House,42.99108,12.658608,0.09,0.847,ok,2026-11-25T04:01:32+00:00
 ta:g674096-d667084,super_com,j9g671YW,43050|la-villa-provencale-lorgues,La Villa Provencale,43.49224,6.36034,0.04,0.516,ok,2026-11-25T00:10:49+00:00
 ta:g674317-d672216,super_com,,84785,Berggasthof Hochproller,49.02466,12.82429,3.83,0.238,not found,2026-12-23T02:05:33+00:00
-ta:g676086-d673603,super_com,,64667,B&B Da Marta,43.88036,7.659141,0.11,0.19,not found,2026-12-09T14:55:51+00:00
+ta:g676086-d673603,super_com,,64667,B&B Da Marta,43.88036,7.659141,0.11,0.19,not found,2026-12-23T13:38:29+00:00
 ta:g676125-d866526,super_com,NWE4YOPG,46544|hotel-tyrol-am-haldensee-haldensee,Hotel Tyrol Am Haldensee,47.492767,10.560114,0.06,1.0,ok,2026-12-08T04:18:15+00:00
 ta:g676128-d15679289,super_com,GwqMkvol,74946|hotel-interlaken-lounge-bar-spa-xonrupt-longemer,Hotel Interlaken Lounge Bar & SPA,48.082787,6.923854,0.01,1.0,ok,2026-12-09T03:23:58+00:00
 ta:g676139-d1221381,super_com,,37622,Fiori E Frutti Agriresort,45.534214,12.217143,2.83,0.235,not found,2026-12-23T02:05:33+00:00
@@ -6826,7 +6829,7 @@ ta:g775302-d1993151,super_com,,97999,Albergo Ristorante Iris,46.5473,12.454491,0
 ta:g776159-d588925,super_com,,72871,Grand Hotel Europa,41.873043,14.067573,1.87,0.381,not found,2026-12-23T05:57:19+00:00
 ta:g776244-d650210,super_com,,36234,Gastehaus Barwald,46.81624,13.516231,0.17,0.087,not found,2026-12-22T03:00:10+00:00
 ta:g780652-d12986998,super_com,,37614,Hotel Ca' Tron,45.427177,12.086148,0.36,0.2,not found,2026-12-23T02:05:33+00:00
-ta:g780819-d3326309,super_com,,64684,Agriturismo Nonni Devia,43.967316,7.963956,1.71,0.353,not found,2026-12-09T14:55:51+00:00
+ta:g780819-d3326309,super_com,,64684,,,,,,not found,2026-12-23T13:38:29+00:00
 ta:g780934-d2534140,super_com,,80545,,,,,,not found,2026-12-23T02:05:33+00:00
 ta:g784829-d1805979,super_com,jBORYpdG,19936|terra-the-magic-place-sarentino,Terra - The Magic Place,46.65151,11.322353,0.01,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g790182-d4162085,super_com,EW0MezVl,67225|hotel-davidek-trutnov,Hotel Davidek,50.57609,15.89553,0.04,1.0,ok,2026-11-25T00:10:49+00:00
@@ -7178,6 +7181,7 @@ ta:g187782-d969689,trip_com,3079940,3653|106,Hotel Prestige,40.612342,14.400559,
 ta:g187785-d10067502,trip_com,5707266,1262|106,Santa Chiara Boutique Hotel,40.848038,14.254029,0.0,1.0,ok,2026-11-25T00:10:35+00:00
 ta:g187785-d10127783,trip_com,12012284,1262|106,La Gemma,40.849613,14.25058,0.01,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d10163434,trip_com,6633692,1262|106,B&B Colori e Note,40.854716,14.244195,0.01,1.0,ok,2026-11-24T15:33:00+00:00
+ta:g187785-d11657505,trip_com,6351773,1262|106,Le Villanelle B&B,40.854314,14.270885,0.19,1.0,ok,2026-12-23T13:38:21+00:00
 ta:g187785-d12139291,trip_com,10776518,1262|106,PizzaSleep B&B,40.848737,14.246259,0.01,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d12686661,trip_com,10178721,1262|106,Borgo Vergini Garden B&B,40.856625,14.253657,0.0,1.0,ok,2026-11-24T15:33:00+00:00
 ta:g187785-d12724877,trip_com,9948764,1262|106,The Dante House by House in Naples,40.849545,14.250452,0.0,0.571,ok,2026-11-24T15:33:00+00:00
@@ -8772,6 +8776,7 @@ ta:g187782-d969689,vio,9935700,,Hotel Prestige,40.61229,14.40039,0.02,0.667,ok,2
 ta:g187785-d10067502,vio,2948556,,Santa Chiara Boutique Hotel,40.84802,14.25406,0.0,1.0,ok,2026-11-25T04:01:06+00:00
 ta:g187785-d10127783,vio,83608786,,La Casa di Gemma B&B,42.61201,13.76173,200.12,0.7,not found,2026-11-24T20:19:13+00:00
 ta:g187785-d10163434,vio,44899884,,Colori e Note,40.8549,14.24417,0.02,1.0,ok,2026-11-24T20:19:13+00:00
+ta:g187785-d11657505,vio,3196616,,Le Villanelle B&B,40.85422,14.27096,0.2,1.0,ok,2026-12-23T13:38:13+00:00
 ta:g187785-d12139291,vio,3280119,,PizzaSleep B&B,40.84874,14.24626,0.01,1.0,ok,2026-11-24T20:19:13+00:00
 ta:g187785-d12686661,vio,3646779,,Borgo Vergini Garden B&B,40.85669,14.25367,0.01,1.0,ok,2026-11-24T20:19:13+00:00
 ta:g187785-d12724877,vio,3755952,,The Dante House B&B by House In Naples,40.849,14.247,0.3,0.571,not found,2026-11-24T20:19:13+00:00
