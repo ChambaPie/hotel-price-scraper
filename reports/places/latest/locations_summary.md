@@ -1,6 +1,6 @@
 ## Hotel positions
 
-Located 2 of 2 due; coverage 1500/1500. Status: confirmed 849, listing only 645, check 4, corrected 2. Source: osm 749, listing 649, photon 102. Photon searches 2 (0 failed).
+Located 331 of 513 due; coverage 1500/1500. Status: confirmed 881, listing only 611, check 6, corrected 2. Source: osm 749, listing 617, photon 134. Photon searches 331 (0 failed).
 
 Moved furthest from the listed position:
 
@@ -9,8 +9,10 @@ Moved furthest from the listed position:
 
 Still in the water (sea side of the coastline, no better position found): 0
 
-To check (a same-name place elsewhere, not moved): 4
+To check (a same-name place elsewhere, not moved): 6
 - Hotel Oberwirt (ta:g1194203-d2282791): Hotel Oberwirt
 - Alla Marina (ta:g187821-d2323647): Alla Marina
 - Castel Sant'Angelo Inn (ta:g187791-d3478675): Castel Sant’Angelo
 - Naplesuite (ta:g187785-d14003708): Napoli Suite
+- Casa Gilda (ta:g194863-d1069391): Casa Gilda
+- La Scogliera (ta:g635619-d1544880): Bar La Scogliera
