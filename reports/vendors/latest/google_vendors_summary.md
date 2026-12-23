@@ -1,56 +1,56 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 605/1500; official site listed for 310, website address known for 785.
+Checked 169 of 300 due (16 with a list of sellers); coverage 603/1500; official site listed for 310, website address known for 783.
 
 | vendor | hotels |
 |---|---|
 | Booking.com | 470 |
-| Priceline | 353 |
+| Priceline | 349 |
 | Expedia | 340 |
-| Hotels.com | 329 |
+| Hotels.com | 331 |
 | Official site | 310 |
-| Super.com | 304 |
-| Travelocity.com | 285 |
-| Agoda | 249 |
-| Orbitz.com | 247 |
+| Super.com | 300 |
+| Travelocity.com | 283 |
 | Bluepillow.com | 247 |
-| CheapTickets.com | 247 |
-| Trip.com | 245 |
-| Etrip.net | 231 |
-| eDreams | 227 |
-| Hotel Booking Zone | 222 |
-| Vio.com | 214 |
-| Tripadvisor.com | 195 |
-| goseek.com | 187 |
-| dealbase.com | 175 |
-| Reserving | 161 |
-| Qantas Hotels | 142 |
+| CheapTickets.com | 244 |
+| Agoda | 244 |
+| Trip.com | 243 |
+| Orbitz.com | 243 |
+| eDreams | 229 |
+| Etrip.net | 227 |
+| Vio.com | 212 |
+| Hotel Booking Zone | 211 |
+| Tripadvisor.com | 190 |
+| goseek.com | 184 |
+| dealbase.com | 177 |
+| Reserving | 159 |
+| Qantas Hotels | 141 |
 | trivago DEALS | 125 |
 | TravelUp | 107 |
-| Evendo | 104 |
-| Wego.com | 100 |
-| Kiwi.com | 94 |
+| Wego.com | 106 |
+| Evendo | 105 |
 | Traveluro | 93 |
-| Clicktrip.com | 77 |
-| Closest Hotel | 69 |
-| KAYAK.com | 67 |
+| Kiwi.com | 92 |
+| Clicktrip.com | 78 |
+| Closest Hotel | 68 |
 | Stayforlong | 66 |
+| KAYAK.com | 64 |
 | klook | 63 |
-| momondo.com | 62 |
-| Catchit.com | 59 |
-| Hotelscombined.com | 55 |
+| Catchit.com | 58 |
+| Tripening Hotels | 56 |
+| momondo.com | 55 |
 | ZenHotels.com | 54 |
-| Tripening Hotels | 46 |
+| Hotelscombined.com | 51 |
 | CHECK24.de | 44 |
-| HolidayCheck.at | 43 |
 | Best Hotel Deals | 40 |
+| HolidayCheck.at | 36 |
 | HomeToGo | 34 |
 | Skyscanner | 29 |
 | Reservation Day | 29 |
 | Prestigia.com | 29 |
 | Tablet Hotels | 28 |
-| Bookhotel.direct | 26 |
-| Michelin Guide Hotels | 25 |
+| Michelin Guide Hotels | 24 |
+| Bookhotel.direct | 24 |
 | BusinessHotels.com | 19 |
 | HolidayCheck.de | 17 |
 | Bed-and-Breakfast.it | 17 |
@@ -83,27 +83,27 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=accommodation.edreams.net | 62 |
-| Visit site=bluepillow.com | 47 |
+| Visit site=bluepillow.com | 53 |
 | Visit site=h-en.reserving.com | 37 |
 | Visit site=hotelbookingzone.com | 36 |
 | Visit site=cheaptickets.com | 32 |
-| Visit site=deals.etrip.net | 25 |
-| Visit site=deals.tripening.com | 20 |
-| Visit site=super.com | 19 |
+| Visit site=deals.etrip.net | 26 |
+| Visit site=deals.tripening.com | 25 |
+| Visit site=super.com | 20 |
 | Visit site=clicktrip.com | 19 |
+| Visit site=hotelscombined.com | 16 |
 | Visit site=agoda.com | 16 |
-| Visit site=hotelscombined.com | 15 |
 | Visit site=deals.dealbase.com | 15 |
 | Visit site=evendo.com | 13 |
 | Visit site=booking.com | 13 |
 | Visit site=wego.com | 13 |
-| Visit site=priceline.com | 11 |
+| Visit site=priceline.com | 12 |
+| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 11 |
 | Visit site=zenhotels.com | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=upps.at | 6 |
 | Visit site=catchit.com | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
-| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 6 |
 | Visit site=bed-and-breakfast.it | 5 |
 | Visit site=reservationday.com | 4 |
 | Featured in WHERE TO STAY on the AMALFI COAST (including Capri) for 2022Visit site=thetourguy.com | 4 |
@@ -123,6 +123,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=always.bookhotel.direct | 2 |
 | Featured in The Best Ski Resorts in Europe: 2021 Readers’ Choice AwardsVisit site=cntraveler.com | 2 |
 | Visit site=muvtravel.com | 2 |
+| Visit site=as-db.rategain.com | 2 |
 | Featured in Top 20 Luxury Hotels in Dolomites - Sara Lind's Guide 2022Visit site=luxuryhotel.guru | 2 |
 | Super.com€110 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€100€100€110=super.com | 2 |
 | Featured in The 20 best boutique hotels in Strasbourg – BoutiqueHotel.meVisit site=boutiquehotel.me | 2 |
@@ -161,4 +162,3 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total=api.mews.com | 2 |
 | Featured in The 6 Best Hotels in Prague for Incredible ViewsVisit site=fodors.com | 2 |
 | Featured in Top 20 Hotel Bars in Budapest - Ingrid Holm's Guide 2022Visit site=hotelbars.guide | 2 |
-| Featured in Best Hotels in Budapest with a View — The Most Perfect ViewVisit site=themostperfectview.com | 2 |
