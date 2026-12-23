@@ -1,5 +1,13 @@
-13:38:22 id Le Villanelle B&B: ok 6351773 Le Villanelle B&B 0.19 km
-13:38:48 Wellness- & Sporthotel Jagdhof 2027-10-17: not in the answer ([])
-13:39:19 B&B Country House Poggio Del D 2027-09-06: not in the answer ([])
-13:39:42 Casa Fabbrini Agriturismo 2026-12-28: not in the answer ([])
-14:08:29 trip.com: {'ids_due': 1, 'ids_found': 1, 'ids_missed': 0, 'calls': 124, 'priced': 49, 'available': 21, 'errors': 0, 'missing': 75, 'stored_nights': 1219, 'ids_coverage': '1259/1500'}
+17:30:09 Regia Rosetta - Royal Rooms Bo 2027-03-12: not in the answer ([])
+17:30:30 Regia Rosetta - Royal Rooms Bo 2027-09-10: not in the answer ([])
+17:30:56 Alpinhotel Monte Superior - Si 2027-10-03: not in the answer ([])
+17:32:43 Schlosshotel Kronberg - Hotel  2027-08-09: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=273
+17:33:56 B&B Sul Ponte 2027-03-05: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=491
+17:50:56 L'Alpen Roc 2027-07-03: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=891
+18:00:07 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 101, 'priced': 30, 'available': 15, 'errors': 3, 'missing': 71, 'stored_nights': 1200, 'ids_coverage': '1259/1500'}
