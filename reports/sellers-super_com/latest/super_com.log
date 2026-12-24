@@ -1,9 +1,7 @@
-01:11:40 id Villa Paganini B&B: not found RjbJZA9j Palm Gallery Hotel 0.07 km (2515 hotels in the area)
-01:12:07 21 searches, 13 hotel-nights priced
-01:12:43 41 searches, 20 hotel-nights priced
-01:13:28 61 searches, 34 hotel-nights priced
-01:14:13 81 searches, 52 hotel-nights priced
-01:14:37 area 98436 2027-04-05: Error: recommender.checkJobStatus HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"dat
-01:14:46 100 searches, 61 hotel-nights priced
-01:15:31 120 searches, 90 hotel-nights priced
-01:15:34 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 120, 'priced': 90, 'available': 90, 'errors': 1, 'stored_nights': 2599, 'ids_coverage': '642/1500'}
+05:02:29 20 searches, 14 hotel-nights priced
+05:02:37 area 19934 2027-11-21: Error: recommender.checkJobStatus HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"dat
+05:03:01 43 searches, 32 hotel-nights priced
+05:03:45 63 searches, 46 hotel-nights priced
+05:04:24 83 searches, 53 hotel-nights priced
+05:05:09 103 searches, 70 hotel-nights priced
+05:05:42 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 83, 'available': 83, 'errors': 1, 'stored_nights': 2592, 'ids_coverage': '642/1500'}
