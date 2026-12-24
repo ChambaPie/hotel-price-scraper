@@ -1,3 +1,3 @@
 Problems found by the daily health check:
 
-- `sellers.yml` last succeeded 24 h ago (limit 8 h)
+- `sellers.yml` last succeeded 48 h ago (limit 8 h)
