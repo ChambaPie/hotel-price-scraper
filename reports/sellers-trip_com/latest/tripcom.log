@@ -1,37 +1,4 @@
-12:45:06 Hotel Moresco 2027-08-03: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-12:45:32 Corte di Gabriela 2027-08-01: not in the answer ([])
-12:46:23 Hotel Al Ponte Mocenigo 2027-07-20: not in the answer ([])
-12:47:02 Residenza Corte Antica B&B 2027-06-14: not in the answer ([])
-12:52:01 Villa Cora 2027-08-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-12:53:05 Hotel Lungarno - Lungarno Coll 2027-09-30: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-13:00:23 Nun Assisi Relais & Spa Museum 2027-07-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=362
-13:01:50 Bellevue Palace 2027-04-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=834
-13:03:01 Hotel D Geneva 2027-05-19: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
-13:04:51 Swiss Luxury Apartments – Serv 2027-09-29: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
-13:06:01 Hotel Schweizerhof Luzern 2027-11-01: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
-13:07:12 Art Deco Hotel Montana 2027-09-16: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
-13:08:27 Le Grand Bellevue 2027-02-16: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
-13:14:37 Cresta Palace Hotel 2027-02-05: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=401
-13:14:46 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 171, 'priced': 140, 'available': 97, 'errors': 11, 'missing': 31, 'stored_nights': 1306, 'ids_coverage': '1267/1500'}
+16:35:06 Villa Fontana Relais Suite & S 2026-12-31: not in the answer ([])
+16:35:28 Villa Fontana Relais Suite & S 2027-07-01: not in the answer ([])
+16:35:50 Der Mohrenwirt 2027-04-02: not in the answer ([])
+17:05:07 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 112, 'priced': 35, 'available': 18, 'errors': 0, 'missing': 77, 'stored_nights': 1201, 'ids_coverage': '1267/1500'}
