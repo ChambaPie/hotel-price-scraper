@@ -1,22 +1,37 @@
-08:53:16 QuodLibet 2027-11-28: not in the answer ([])
-08:54:18 Suites Trastevere 2027-07-16: Page.goto: Timeout 60000ms exceeded.
+12:45:06 Hotel Moresco 2027-08-03: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-08:55:00 Alloggio Per Uso Turistico d'A 2027-06-14: not in the answer ([])
-08:55:22 Alloggio Per Uso Turistico d'A 2027-12-13: not in the answer ([])
-09:04:31 Sophie Terrace Hotel 2027-08-24: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
+12:45:32 Corte di Gabriela 2027-08-01: not in the answer ([])
+12:46:23 Hotel Al Ponte Mocenigo 2027-07-20: not in the answer ([])
+12:47:02 Residenza Corte Antica B&B 2027-06-14: not in the answer ([])
+12:52:01 Villa Cora 2027-08-23: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-09:05:36 Hotel Santa Maria 2027-07-31: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
+12:53:05 Hotel Lungarno - Lungarno Coll 2027-09-30: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-09:09:34 Casa Eli Roma B&B 2027-02-15: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
+13:00:23 Nun Assisi Relais & Spa Museum 2027-07-12: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-09:12:16 Villa Spalletti Trivelli - Sma 2026-12-26: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=362
+13:01:50 Bellevue Palace 2027-04-22: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-09:14:20 Assunta Domus 2027-12-21: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=834
+13:03:01 Hotel D Geneva 2027-05-19: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-09:22:57 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 130, 'priced': 77, 'available': 48, 'errors': 6, 'missing': 53, 'stored_nights': 1243, 'ids_coverage': '1266/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
+13:04:51 Swiss Luxury Apartments – Serv 2027-09-29: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=666
+13:06:01 Hotel Schweizerhof Luzern 2027-11-01: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
+13:07:12 Art Deco Hotel Montana 2027-09-16: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
+13:08:27 Le Grand Bellevue 2027-02-16: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
+13:14:37 Cresta Palace Hotel 2027-02-05: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=401
+13:14:46 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 171, 'priced': 140, 'available': 97, 'errors': 11, 'missing': 31, 'stored_nights': 1306, 'ids_coverage': '1267/1500'}
