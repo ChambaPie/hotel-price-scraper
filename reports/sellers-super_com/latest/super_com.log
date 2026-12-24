@@ -1,9 +1,7 @@
-12:44:08 id Grand-Hôtel du Cap-Ferrat, A Four S: not found G8RymqLl St JEAN CAP FERRAT CENTRAL CON 1.12 km (2 hotels in the area)
-12:44:08 id Villa Oriana Relais: not found 7jdAp9Gd Gardenia Sorrento Coast, Ascen 0.25 km (102 hotels in the area)
-12:45:29 22 searches, 213 hotel-nights priced
-12:46:34 42 searches, 396 hotel-nights priced
-12:47:20 62 searches, 411 hotel-nights priced
-12:47:51 82 searches, 427 hotel-nights priced
-12:48:33 102 searches, 449 hotel-nights priced
-12:49:11 122 searches, 490 hotel-nights priced
-12:49:14 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 490, 'available': 490, 'errors': 0, 'stored_nights': 2999, 'ids_coverage': '642/1500'}
+16:35:57 20 searches, 21 hotel-nights priced
+16:36:50 40 searches, 55 hotel-nights priced
+16:37:28 60 searches, 67 hotel-nights priced
+16:38:02 80 searches, 77 hotel-nights priced
+16:38:40 100 searches, 86 hotel-nights priced
+16:39:07 120 searches, 91 hotel-nights priced
+16:39:10 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 91, 'available': 91, 'errors': 0, 'stored_nights': 2600, 'ids_coverage': '642/1500'}
