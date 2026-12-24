@@ -1,7 +1,22 @@
-05:02:21 DolceVita Ambiez B&B 2027-03-09: not in the answer ([])
-05:02:43 DolceVita Ambiez B&B 2027-09-07: not in the answer ([])
-05:03:05 Hotel Opinione Dimora Storica 2027-05-11: not in the answer ([])
-05:27:38 Le Hameau Albert 1er 2027-01-04: Page.goto: Timeout 60000ms exceeded.
+08:53:16 QuodLibet 2027-11-28: not in the answer ([])
+08:54:18 Suites Trastevere 2027-07-16: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=253
-05:32:02 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 151, 'priced': 85, 'available': 51, 'errors': 1, 'missing': 66, 'stored_nights': 1251, 'ids_coverage': '1266/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+08:55:00 Alloggio Per Uso Turistico d'A 2027-06-14: not in the answer ([])
+08:55:22 Alloggio Per Uso Turistico d'A 2027-12-13: not in the answer ([])
+09:04:31 Sophie Terrace Hotel 2027-08-24: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:05:36 Hotel Santa Maria 2027-07-31: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:09:34 Casa Eli Roma B&B 2027-02-15: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:12:16 Villa Spalletti Trivelli - Sma 2026-12-26: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:14:20 Assunta Domus 2027-12-21: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+09:22:57 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 130, 'priced': 77, 'available': 48, 'errors': 6, 'missing': 53, 'stored_nights': 1243, 'ids_coverage': '1266/1500'}
