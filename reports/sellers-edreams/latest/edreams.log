@@ -1,59 +1,23 @@
-05:01:52 id Hotel Firefly: not found 23395825 Firefly Resort 7606.69 km
-05:01:53 id Matterhorn FOCUS Design Hotel: not found    km
-05:01:55 id Hotel Sonne: not found 11217118 Hotel Sonne Zermatt 0.22 km
-05:01:57 id Coeur des Alpes: not found 30332435 Au coeur des Alpes 38.36 km
-05:01:57 id Silvana Mountain Hotel: ok 9111148 Silvana Mountain Hotel 2.3 km
-05:01:58 id Hotel Zeit & Traum: not found 13655332 Hotel Zeit & Traum 3.27 km
-05:01:59 id LeCrans Hotel & Spa: not found 9051498 Aïda Hôtel & Spa (Adults Only) 1.28 km
-05:02:00 id MAISON HORNBERG: not found    km
-05:02:00 id La Couronne Hotel: ok 9148218 La Couronne Atelier Dependance 0.03 km
-05:02:01 id Hotel de l’Ours Preles: not found    km
-05:02:02 id Hôtel des Trois Couronnes - The Lea: not found    km
-05:02:04 id Auberge de la Gare: not found 32864972 Magnifique Studio au bord de l 416.19 km
-05:02:04 id Ambassador Boutique Hotel: ok 198329 Ambassador Boutique Hotel 0.11 km
-05:02:06 id Hotel D'angleterre: not found 30960 Hôtel d'Angleterre 222.15 km
-05:02:07 id The Ritz-Carlton Hotel de la Paix, : not found 40598 The Ritz-Carlton 0.25 km
-05:02:07 id Hôtel Bristol Genève: not found    km
-05:02:08 position 11448147: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-05:02:09 id La Reserve - Hotel, Spa And Villa: not found 16780514 Large Pool/spa Balcony With Vi 7622.9 km
-05:02:09 id HOLIDAY HOME - Pension: not found    km
-05:02:10 id House at the Big Boot: not found    km
-05:02:10 id Chateau Heralec - Boutique Hotel & : not found    km
-05:02:11 id Hotel Karlštejn & Spa: not found    km
-05:02:11 id Revelton Studios Mariánské Lázně: ok 13915558 Revelton Studios Marianske Laz 0.14 km
-05:02:12 id Boutique hotel RADUN: not found    km
-05:02:14 id Hotel Julian: not found 30217708 Apartment 189 in Julianadorp a 739.57 km
-05:02:16 id Hotel Cube: not found 9061093 Hôtel Le Splendid 775.98 km
-05:02:18 id Residence Karolina - Prague City Ap: not found    km
-05:02:18 id Andaz Prague, By Hyatt: not found 17044839 ANDAZ PRAGUE 1.31 km
-05:02:19 id The Julius Prague: ok 23124020 The Julius Prague 1.34 km
-05:02:19 id Appia Hotel Residences: ok 44789 Appia Hotel Residences 0.66 km
-05:02:20 id BoHo Prague Hotel - Small Luxury Ho: not found    km
-05:02:21 id Hotel Golden Star: not found 33592731 Gladiola Star Hotel 1283.55 km
-05:02:22 id Kings Court Prague Deluxe Hotel: not found    km
-05:02:23 id Allure Hotel Prague: ok 27287310 Allure Hotel & Residence Pragu 0.84 km
-05:02:24 id Revelton Studios Františkovy Lázně: ok 12241830 Revelton Studios Frantiskovy L 0.16 km
-05:03:22 20 searches, 504 hotel-nights priced
-05:03:59 40 searches, 654 hotel-nights priced
-05:04:32 60 searches, 716 hotel-nights priced
-05:05:05 80 searches, 816 hotel-nights priced
-05:05:52 100 searches, 1007 hotel-nights priced
-05:06:34 120 searches, 1175 hotel-nights priced
-05:07:03 140 searches, 1240 hotel-nights priced
-05:07:36 160 searches, 1459 hotel-nights priced
-05:08:14 180 searches, 1742 hotel-nights priced
-05:08:49 200 searches, 2019 hotel-nights priced
-05:09:23 220 searches, 2246 hotel-nights priced
-05:10:04 240 searches, 2485 hotel-nights priced
-05:10:49 260 searches, 2863 hotel-nights priced
-05:11:31 280 searches, 3240 hotel-nights priced
-05:12:05 300 searches, 3408 hotel-nights priced
-05:12:37 320 searches, 3479 hotel-nights priced
-05:13:10 340 searches, 3605 hotel-nights priced
-05:13:42 360 searches, 3651 hotel-nights priced
-05:14:11 380 searches, 3719 hotel-nights priced
-05:14:38 400 searches, 3796 hotel-nights priced
-05:15:02 420 searches, 3863 hotel-nights priced
-05:15:32 440 searches, 3916 hotel-nights priced
-05:15:37 443 searches, 3919 hotel-nights priced
-05:15:40 edreams: {'ids_due': 34, 'ids_found': 8, 'ids_missed': 26, 'calls': 443, 'priced': 3919, 'available': 3919, 'errors': 0, 'stored_nights': 38647, 'ids_coverage': '659/1500'}
+08:53:15 20 searches, 116 hotel-nights priced
+08:53:48 40 searches, 405 hotel-nights priced
+08:54:22 60 searches, 671 hotel-nights priced
+08:54:54 80 searches, 790 hotel-nights priced
+08:55:28 100 searches, 859 hotel-nights priced
+08:56:01 120 searches, 964 hotel-nights priced
+08:56:33 140 searches, 1005 hotel-nights priced
+08:57:08 160 searches, 1117 hotel-nights priced
+08:57:38 180 searches, 1180 hotel-nights priced
+08:58:15 200 searches, 1290 hotel-nights priced
+08:58:50 220 searches, 1458 hotel-nights priced
+08:59:21 240 searches, 1546 hotel-nights priced
+09:00:09 260 searches, 1741 hotel-nights priced
+09:00:53 280 searches, 1925 hotel-nights priced
+09:01:25 300 searches, 2014 hotel-nights priced
+09:02:01 320 searches, 2100 hotel-nights priced
+09:02:35 340 searches, 2221 hotel-nights priced
+09:03:09 360 searches, 2271 hotel-nights priced
+09:03:43 380 searches, 2305 hotel-nights priced
+09:04:10 400 searches, 2374 hotel-nights priced
+09:04:39 420 searches, 2458 hotel-nights priced
+09:05:12 440 searches, 2521 hotel-nights priced
+09:05:29 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 445, 'priced': 2549, 'available': 2549, 'errors': 0, 'stored_nights': 37890, 'ids_coverage': '659/1500'}
