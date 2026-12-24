@@ -1,3 +1,3 @@
 ## HRS (and hotel.de)
 
-Hotels found on HRS: 932/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 246 calls, 6054 hotel-nights answered, 1304 available; 95240 nights stored; 0 errors.
+Hotels found on HRS: 939/1500 (this pass: 7 found, 202 not found of 300 looked up). Prices: 246 calls, 6096 hotel-nights answered, 1306 available; 95282 nights stored; 0 errors.
