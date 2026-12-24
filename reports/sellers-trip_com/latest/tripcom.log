@@ -1,4 +1,7 @@
-16:35:06 Villa Fontana Relais Suite & S 2026-12-31: not in the answer ([])
-16:35:28 Villa Fontana Relais Suite & S 2027-07-01: not in the answer ([])
-16:35:50 Der Mohrenwirt 2027-04-02: not in the answer ([])
-17:05:07 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 112, 'priced': 35, 'available': 18, 'errors': 0, 'missing': 77, 'stored_nights': 1201, 'ids_coverage': '1267/1500'}
+20:25:42 The Box Riccione - Adults Only 2027-01-16: not in the answer ([])
+20:26:04 The Box Riccione - Adults Only 2027-07-17: not in the answer ([])
+20:26:30 Hotel Tenerife 2027-04-17: not in the answer ([])
+20:27:52 Hotel Augustus 2027-05-02: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=364
+20:55:29 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 12, 'errors': 1, 'missing': 74, 'stored_nights': 1199, 'ids_coverage': '1267/1500'}
