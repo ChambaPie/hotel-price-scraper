@@ -1,10 +1,13 @@
-17:41:21 download.geofabrik.de: try 1 failed: <urlopen error [Errno 101] Network is unreachable>
-17:41:27 download.geofabrik.de: try 2 failed: <urlopen error [Errno 111] Connection refused>
-17:41:38 download.geofabrik.de: try 3 failed: <urlopen error [Errno 111] Connection refused>
-17:41:53 extract index not reachable: https://download.geofabrik.de/index-v1.json: <urlopen error [Errno 111] Connection refused>
+17:34:05 nord-est: 50 properties, 71850 feature points, 17 cities, 119 s
+17:34:55 centro: 16 properties, 55175 feature points, 18 cities, 50 s
+17:36:18 nord-ovest: 13 properties, 97279 feature points, 24 cities, 83 s
+17:38:04 sud: 10 properties, 22151 feature points, 4 cities, 106 s
+17:38:39 isole: 3 properties, 1621 feature points, 0 cities, 35 s
+17:39:19 serbia: 1 properties, 362 feature points, 2 cities, 40 s
+17:40:10 slovenia: 1 properties, 225 feature points, 0 cities, 51 s
 ## Type of place
 
-Processed 0 of 32 due from 0 OpenStreetMap extracts (0 MB, -1 failed); coverage 1468/1500.
+Processed 94 of 94 due from 7 OpenStreetMap extracts (2822 MB, 0 failed); coverage 1500/1500.
 
-Tags: 
+Tags: mountain 547, city 498, vineyards 427, ski 383, beach 358, old_town 355, major_city 314, sea 277, countryside 212, thermal 140, lake 137
 
