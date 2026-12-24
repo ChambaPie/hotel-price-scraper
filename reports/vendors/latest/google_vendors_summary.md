@@ -1,27 +1,27 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 129 of 300 due (94 with a list of sellers); coverage 579/1500; official site listed for 296, website address known for 754.
+Checked 153 of 254 due (2 with a list of sellers); coverage 581/1500; official site listed for 297, website address known for 755.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 469 |
+| Booking.com | 470 |
 | Priceline | 347 |
 | Expedia | 343 |
 | Hotels.com | 336 |
-| Official site | 296 |
+| Official site | 297 |
 | Super.com | 286 |
 | Travelocity.com | 270 |
-| Bluepillow.com | 242 |
+| Bluepillow.com | 243 |
 | Orbitz.com | 234 |
 | Trip.com | 233 |
 | CheapTickets.com | 230 |
-| Etrip.net | 224 |
-| Agoda | 218 |
+| Etrip.net | 225 |
+| Agoda | 219 |
 | eDreams | 217 |
-| Vio.com | 210 |
-| goseek.com | 194 |
-| Tripadvisor.com | 186 |
-| dealbase.com | 183 |
+| Vio.com | 211 |
+| goseek.com | 195 |
+| Tripadvisor.com | 187 |
+| dealbase.com | 184 |
 | Reserving | 172 |
 | Hotel Booking Zone | 160 |
 | Wego.com | 149 |
@@ -31,7 +31,7 @@ Checked 129 of 300 due (94 with a list of sellers); coverage 579/1500; official 
 | Evendo | 107 |
 | Traveluro | 94 |
 | Kiwi.com | 84 |
-| Tripening Hotels | 80 |
+| Tripening Hotels | 81 |
 | KAYAK.com | 77 |
 | Clicktrip.com | 74 |
 | Stayforlong | 70 |
@@ -45,7 +45,7 @@ Checked 129 of 300 due (94 with a list of sellers); coverage 579/1500; official 
 | CHECK24.de | 42 |
 | HolidayCheck.at | 39 |
 | Prestigia.com | 37 |
-| HomeToGo | 33 |
+| HomeToGo | 34 |
 | Skyscanner | 28 |
 | Reservation Day | 26 |
 | BusinessHotels.com | 26 |
@@ -93,7 +93,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotelbookingzone.com | 32 |
 | Visit site=h-en.reserving.com | 30 |
 | Visit site=cheaptickets.com | 27 |
-| Visit site=deals.etrip.net | 26 |
+| Visit site=deals.etrip.net | 27 |
 | Visit site=deals.dealbase.com | 18 |
 | Visit site=super.com | 18 |
 | Visit site=clicktrip.com | 18 |
