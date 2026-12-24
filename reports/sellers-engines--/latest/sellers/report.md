@@ -2,29 +2,29 @@
 
 ## Official websites: booking engines
 
-1006 of 1500 watched hotels have an official website in OpenStreetMap; 894 answered.
+997 of 1500 watched hotels have an official website in OpenStreetMap; 877 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 408 |
+| (not recognised) | 401 |
 | simplebooking | 104 |
-| synxis | 68 |
+| synxis | 64 |
 | seekda | 63 |
-| bookingexpert | 30 |
 | d_edge | 29 |
+| bookingexpert | 28 |
 | vertical_booking | 24 |
 | blastness | 18 |
 | hotelnetsolutions | 14 |
-| krossbooking | 10 |
+| krossbooking | 11 |
 | octorate | 10 |
 | ericsoft | 10 |
 | feratel | 9 |
 | casablanca | 9 |
-| mews | 9 |
-| bookassist | 9 |
 | easybooking | 8 |
-| wubook | 8 |
-| dirs21 | 7 |
+| mews | 8 |
+| bookassist | 7 |
+| wubook | 7 |
+| dirs21 | 6 |
 | reservit | 6 |
 | passepartout | 6 |
 | siteminder | 5 |
@@ -63,6 +63,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - dachsteinkoenig-familux.samera.one: 1
 - krallerhof.hotelcockpit.at: 1
 - derpostwirt.at: 1
+- booking.laschensky.at: 1
 - buchen.hotel-muhr.at: 1
 - reservierung-vital.reduce.at: 1
 - reservierung-thermal.reduce.at: 1
@@ -80,8 +81,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
 - booking.luganodante.com: 1
+- tbooking.toubiz.de: 1
 - booking.schluessel-beckenried.ch: 1
-- spa.parkhotel-vitznau.ch: 1
-- bookings.balances.ch: 1
 
-Sites not answering 200: 403 x65, 503 x11, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, error: timed out x4, 202 x3, 500 x2
+Sites not answering 200: 403 x67, 503 x11, 404 x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: timed out x6, 202 x3, error: [Errno 101] Network is unreachable x2
