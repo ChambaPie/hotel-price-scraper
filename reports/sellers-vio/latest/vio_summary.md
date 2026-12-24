@@ -1,3 +1,3 @@
 ## Vio.com (and Etrip, goSeek...)
 
-Hotels found on Vio: 1211/1500 (this pass: 7 found, 188 not found of 195 looked up). Prices: 167 calendar calls, 20724 hotel-nights answered, 7467 sold by Vio itself; 129602 nights stored; 6 errors.
+Hotels found on Vio: 1211/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 280 calendar calls, 16329 hotel-nights answered, 4651 sold by Vio itself; 130797 nights stored; 0 errors.
