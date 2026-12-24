@@ -1,10 +1,10 @@
 ## Agoda (ids)
 
-- ids_due: 0
-- ids_found: 0
-- ids_missed: 0
+- ids_due: 150
+- ids_found: 36
+- ids_missed: 114
 - calls: 0
 - priced: 0
 - available: 0
-- errors: 0
-- ids_coverage: 1004/1500
+- errors: 82
+- ids_coverage: 1040/1500
