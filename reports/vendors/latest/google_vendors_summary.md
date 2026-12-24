@@ -1,65 +1,65 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 153 of 254 due (2 with a list of sellers); coverage 581/1500; official site listed for 297, website address known for 755.
+Checked 102 of 102 due (1 with a list of sellers); coverage 582/1500; official site listed for 298, website address known for 748.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 470 |
-| Priceline | 347 |
-| Expedia | 343 |
-| Hotels.com | 336 |
-| Official site | 297 |
-| Super.com | 286 |
-| Travelocity.com | 270 |
-| Bluepillow.com | 243 |
-| Orbitz.com | 234 |
-| Trip.com | 233 |
-| CheapTickets.com | 230 |
-| Etrip.net | 225 |
-| Agoda | 219 |
-| eDreams | 217 |
-| Vio.com | 211 |
-| goseek.com | 195 |
+| Booking.com | 471 |
+| Priceline | 348 |
+| Expedia | 344 |
+| Hotels.com | 337 |
+| Official site | 298 |
+| Super.com | 287 |
+| Travelocity.com | 271 |
+| Bluepillow.com | 244 |
+| Orbitz.com | 235 |
+| Trip.com | 234 |
+| CheapTickets.com | 231 |
+| Etrip.net | 226 |
+| Agoda | 220 |
+| eDreams | 218 |
+| Vio.com | 212 |
+| goseek.com | 196 |
 | Tripadvisor.com | 187 |
-| dealbase.com | 184 |
-| Reserving | 172 |
+| dealbase.com | 185 |
+| Reserving | 173 |
 | Hotel Booking Zone | 160 |
-| Wego.com | 149 |
+| Wego.com | 150 |
 | Qantas Hotels | 140 |
-| trivago DEALS | 122 |
+| trivago DEALS | 123 |
 | TravelUp | 108 |
 | Evendo | 107 |
 | Traveluro | 94 |
-| Kiwi.com | 84 |
-| Tripening Hotels | 81 |
-| KAYAK.com | 77 |
+| Kiwi.com | 85 |
+| Tripening Hotels | 82 |
+| KAYAK.com | 78 |
 | Clicktrip.com | 74 |
 | Stayforlong | 70 |
 | Catchit.com | 66 |
-| Closest Hotel | 63 |
+| Closest Hotel | 64 |
 | klook | 60 |
 | ZenHotels.com | 51 |
-| momondo.com | 49 |
+| momondo.com | 50 |
+| Hotelscombined.com | 43 |
 | Best Hotel Deals | 43 |
-| Hotelscombined.com | 42 |
 | CHECK24.de | 42 |
 | HolidayCheck.at | 39 |
 | Prestigia.com | 37 |
 | HomeToGo | 34 |
-| Skyscanner | 28 |
+| Skyscanner | 29 |
 | Reservation Day | 26 |
 | BusinessHotels.com | 26 |
 | Tablet Hotels | 26 |
 | Hotel prive | 24 |
 | müv AI | 23 |
+| Michelin Guide Hotels | 22 |
 | CHECK24 | 22 |
-| Michelin Guide Hotels | 21 |
 | Volemos.com hotels | 19 |
 | Bed-and-Breakfast.it | 17 |
 | HolidayCheck.de | 16 |
+| Bookhotel.direct | 15 |
 | mrandmrssmith.com | 15 |
 | upps | 14 |
-| Bookhotel.direct | 14 |
 | trivago.com | 13 |
 | Hotelsnest.com | 11 |
 | hutchgo (Hutchison Travel Limited) | 9 |
@@ -89,7 +89,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |---|---|
 | Visit site=accommodation.edreams.net | 65 |
 | Visit site=bluepillow.com | 60 |
-| Visit site=deals.tripening.com | 36 |
+| Visit site=deals.tripening.com | 37 |
 | Visit site=hotelbookingzone.com | 32 |
 | Visit site=h-en.reserving.com | 30 |
 | Visit site=cheaptickets.com | 27 |
