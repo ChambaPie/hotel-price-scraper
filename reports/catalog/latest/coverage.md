@@ -1,4 +1,4 @@
-## Coverage: 3965 of 5919 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3972 of 5919 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -20,7 +20,6 @@
 | Salzburg | AT | 7 |
 | Seefeld in Tirol | AT | 7 |
 | Banja Luka | BA | 7 |
-| Genève | CH | 7 |
 | Strasbourg | FR | 7 |
 | Lido di Iesolo | IT | 7 |
 | Wien | AT | 6 |
@@ -42,3 +41,4 @@
 | Ischgl | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
 | Zürich | CH | 4 |
+| Genève | CH | 4 |
