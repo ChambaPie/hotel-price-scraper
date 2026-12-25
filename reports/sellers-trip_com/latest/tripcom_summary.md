@@ -1,3 +1,3 @@
 ## Trip.com
 
-Hotels found on Trip.com: 1267/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 107 calls, 33 hotel-nights answered, 12 available; 1199 nights stored; 1 errors.
+Hotels found on Trip.com: 1268/1500 (this pass: 1 found, 7 not found of 8 looked up). Prices: 114 calls, 37 hotel-nights answered, 13 available; 1201 nights stored; 0 errors.

@@ -1,7 +1,12 @@
-20:25:42 The Box Riccione - Adults Only 2027-01-16: not in the answer ([])
-20:26:04 The Box Riccione - Adults Only 2027-07-17: not in the answer ([])
-20:26:30 Hotel Tenerife 2027-04-17: not in the answer ([])
-20:27:52 Hotel Augustus 2027-05-02: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=364
-20:55:29 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 107, 'priced': 33, 'available': 12, 'errors': 1, 'missing': 74, 'stored_nights': 1199, 'ids_coverage': '1267/1500'}
+00:16:02 id Hotel Aurora: ok 10105156 Hotel Aurora 0.07 km
+00:16:06 id Casa Gregorio Culinary Holiday Vaca: not found 107818750 Casa de Aluguel Gregório 10036.03 km
+00:16:09 id Hermitage Hotel & Spa: not found 4424836 Sport Hotel Hermitage & Spa 603.44 km
+00:16:13 id La Maison Du Pont Relais | B&B Hote: not found 715866 Le Relais de La Malmaison, A M 1309.85 km
+00:16:16 id Au Coeur des Neiges: not found 4045103 Au Coeur des Neiges Resort Spa 2.68 km
+00:16:20 id Magi House Relais: not found 56216221 Relais la Magioca 611.32 km
+00:16:23 id Pri Lenart Hotel: not found 106379825 Pri Martinovih 46.49 km
+00:16:27 id Al Colonnato di San Pietro Bed and : not found 10958201 Fornaci Guest House 0.18 km
+00:16:49 Albadamare Boutique Hotel 2027-02-06: not in the answer ([])
+00:17:11 Albadamare Boutique Hotel 2027-08-07: not in the answer ([])
+00:17:33 B&B la Barbera 2027-01-19: not in the answer ([])
+00:46:20 trip.com: {'ids_due': 8, 'ids_found': 1, 'ids_missed': 7, 'calls': 114, 'priced': 37, 'available': 13, 'errors': 0, 'missing': 77, 'stored_nights': 1201, 'ids_coverage': '1268/1500'}
