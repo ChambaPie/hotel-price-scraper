@@ -1,67 +1,23 @@
-11:48:41 position 9054408: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-11:48:42 id Hotel Castello di Sinio: not found    km
-11:48:42 id Saint Hubertus Resort: ok 9108382 Saint Hubertus Resort 0.39 km
-11:48:44 id Hermitage Hotel & Spa: not found 403966 Sport Hotel Hermitage & Spa 603.57 km
-11:48:45 id Les Neiges d'Antan: not found 9081688 Les Neiges d'Antan 3.21 km
-11:48:45 id Le Reve Charmant: ok 10302551 Le Reve Charmant 0.46 km
-11:48:46 id La Maison Du Pont Relais | B&B Hote: not found    km
-11:48:47 id Relais du Paradis Chambres d'Hotes : not found    km
-11:48:47 id Relais Del Nazionale: not found    km
-11:48:48 id Apricus Locanda: not found 28715101 Apricus Suites 1725.32 km
-11:48:51 id Au Coeur des Neiges: not found 100582 Hotel Au Coeur Des Neiges Spa  3.37 km
-11:48:51 id Hotel Bouton d'Or - Courmayeur: not found    km
-11:48:52 id Gran Baita Hotel & Wellness Resort: not found    km
-11:48:52 id Borgobeltrani: ok 11689109 Borgobeltrani 0.39 km
-11:48:55 id It's Room Naples: not found 13234174 Sonevi Rooms Napoli 0.76 km
-11:48:56 id Hotel Etoile Des Neiges: ok 11337736 Chalet Etoile Des Neiges 0.95 km
-11:48:57 id La Tuja Relais Du Parc: ok 31081720 La Tuja Relais Du Parc 0.84 km
-11:48:59 id Hotel Villa Garden: not found 31716090 Urban Villa 7283.55 km
-11:49:00 id Hotel Caravel Sorrento: not found    km
-11:49:01 id Hotel Lorelei Londres: ok 13455733 Hotel Lorelei Londres 0.56 km
-11:49:02 id Anna Belle Elegant Agriresort: ok 11976136 Anna Belle Elegant  Agriresort 0.34 km
-11:49:02 id Romantic Relais Sorrento: ok 12405502 Romantic Relais Sorrento 0.22 km
-11:49:03 id Divina Costiera: ok 126367 Divina Costiera 1.16 km
-11:49:04 id Hotel Prestige Sorrento: not found 52591 Hotel Prestige 2.59 km
-11:49:07 id Holidays Fico d'India: not found 13566573 Holiday N Holiday Beach Resort 8100.24 km
-11:49:07 id Monastero Santa Rosa Hotel & Spa: ok 187003 Monastero Santa Rosa Hotel & S 0.5 km
-11:49:10 id Hotel Sant'Agata: not found 9033950 Dor'Hôtel 1636.66 km
-11:49:10 id Hotel Tramonto D'oro: not found    km
-11:49:11 id Albadamare Boutique Hotel: ok 11593130 Albadamare Boutique Hotel 0.37 km
-11:49:11 id Punta Barone: ok 10352377 Hotel Punta Barone 0.21 km
-11:49:12 id L'Ariana Isole Eolie - UNA Esperien: not found    km
-11:49:13 id Radisson Collection Hotel, Old Mill: not found 20850346 Radisson Collection Hotel 1.15 km
-11:49:15 id Hotel Mint: not found 10596613 Minturnae Hotel 671.16 km
-11:49:17 id SAINT TEN Hotel: not found 11339761 Saint Ten Boutique Hotel 0.66 km
-11:49:18 id Pri Lenart Hotel: not found 9259800 Hôtel Restaurant le Prieuré 809.64 km
-11:49:20 id G Design Hotel: not found 37274 La Cour Des Augustins Boutique 638.83 km
-11:49:20 id Barbo Palace Apartments and Rooms: not found    km
-11:49:21 id Dvor Tacen Bed and Breakfast: not found    km
-11:49:22 id Garni Hotel Berc: not found 253280 Garni Weiherbach Mit Ferienwoh 163.94 km
-11:49:23 id Boutique Skipass Hotel: not found    km
-11:49:24 id Hotel Marrol's: not found 30312714 L'escale Hôtel & Spa By 7AV HO 2390.27 km
-11:49:25 id Hotel Danubia Gate Bratislava: not found 23184 Danubia Gate 1.64 km
-11:49:26 id Kontakt Wellness Hotel: ok 63668 Kontakt wellness hotel 2.23 km
-11:49:27 id B&B A Picture of Rome: not found 33149376 Keys of the Vatican by A Pictu 2.03 km
-11:49:28 id Al Colonnato di San Pietro Bed and : not found    km
-11:50:02 20 searches, 79 hotel-nights priced
-11:50:36 40 searches, 116 hotel-nights priced
-11:51:24 60 searches, 333 hotel-nights priced
-11:52:15 80 searches, 596 hotel-nights priced
-11:53:07 100 searches, 814 hotel-nights priced
-11:53:58 120 searches, 1081 hotel-nights priced
-11:54:49 140 searches, 1334 hotel-nights priced
-11:55:47 160 searches, 1772 hotel-nights priced
-11:56:52 180 searches, 2282 hotel-nights priced
-11:57:53 200 searches, 2683 hotel-nights priced
-11:58:57 220 searches, 3182 hotel-nights priced
-11:59:56 240 searches, 3631 hotel-nights priced
-12:00:57 260 searches, 4120 hotel-nights priced
-12:01:53 280 searches, 4560 hotel-nights priced
-12:02:26 300 searches, 4621 hotel-nights priced
-12:02:59 320 searches, 4706 hotel-nights priced
-12:03:32 340 searches, 4784 hotel-nights priced
-12:04:13 360 searches, 4962 hotel-nights priced
-12:05:00 380 searches, 5178 hotel-nights priced
-12:05:41 400 searches, 5337 hotel-nights priced
-12:06:14 420 searches, 5457 hotel-nights priced
-12:06:41 edreams: {'ids_due': 44, 'ids_found': 13, 'ids_missed': 31, 'calls': 433, 'priced': 5505, 'available': 5505, 'errors': 0, 'stored_nights': 39996, 'ids_coverage': '835/1500'}
+15:40:40 20 searches, 330 hotel-nights priced
+15:41:19 40 searches, 647 hotel-nights priced
+15:41:56 60 searches, 894 hotel-nights priced
+15:42:34 80 searches, 1229 hotel-nights priced
+15:43:11 100 searches, 1438 hotel-nights priced
+15:43:51 120 searches, 1729 hotel-nights priced
+15:44:35 140 searches, 2144 hotel-nights priced
+15:45:17 160 searches, 2540 hotel-nights priced
+15:45:55 180 searches, 2799 hotel-nights priced
+15:46:28 200 searches, 2902 hotel-nights priced
+15:46:59 220 searches, 3006 hotel-nights priced
+15:47:31 240 searches, 3105 hotel-nights priced
+15:48:05 260 searches, 3170 hotel-nights priced
+15:48:35 280 searches, 3261 hotel-nights priced
+15:49:05 300 searches, 3334 hotel-nights priced
+15:49:33 320 searches, 3419 hotel-nights priced
+15:50:03 340 searches, 3460 hotel-nights priced
+15:50:35 360 searches, 3595 hotel-nights priced
+15:51:10 380 searches, 3887 hotel-nights priced
+15:51:43 400 searches, 4137 hotel-nights priced
+15:52:17 420 searches, 4264 hotel-nights priced
+15:52:51 440 searches, 4386 hotel-nights priced
+15:52:54 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 440, 'priced': 4386, 'available': 4386, 'errors': 0, 'stored_nights': 38919, 'ids_coverage': '835/1500'}
