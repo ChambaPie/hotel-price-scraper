@@ -1,22 +1,244 @@
-20:26:08 20 searches, 97 hotel-nights priced
-20:26:41 40 searches, 139 hotel-nights priced
-20:27:16 60 searches, 194 hotel-nights priced
-20:28:00 80 searches, 314 hotel-nights priced
-20:28:56 100 searches, 555 hotel-nights priced
-20:29:47 120 searches, 739 hotel-nights priced
-20:30:39 140 searches, 975 hotel-nights priced
-20:31:30 160 searches, 1220 hotel-nights priced
-20:32:39 180 searches, 1738 hotel-nights priced
-20:33:40 200 searches, 2163 hotel-nights priced
-20:34:44 220 searches, 2670 hotel-nights priced
-20:35:46 240 searches, 3170 hotel-nights priced
-20:36:48 260 searches, 3621 hotel-nights priced
-20:37:24 280 searches, 3713 hotel-nights priced
-20:37:57 300 searches, 3785 hotel-nights priced
-20:38:33 320 searches, 3894 hotel-nights priced
-20:39:20 340 searches, 4089 hotel-nights priced
-20:40:02 360 searches, 4243 hotel-nights priced
-20:40:33 380 searches, 4309 hotel-nights priced
-20:41:09 400 searches, 4558 hotel-nights priced
-20:41:45 420 searches, 4846 hotel-nights priced
-20:42:17 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 435, 'priced': 5050, 'available': 5050, 'errors': 0, 'stored_nights': 39184, 'ids_coverage': '660/1500'}
+00:16:19 id Karlsbad Grande Madonna Spa & Welln: not found    km
+00:16:20 id B&B bei Taferners: not found    km
+00:16:20 id Panorama Allgäu Spa Resort: not found 31749181 Panorama Allgäu Spa Resort 3.71 km
+00:16:21 id Alm- & Wellnesshotel Alpenhof: not found 34249 Alm- & Wellnesshotel Alpenhof 9.38 km
+00:16:22 id Alpenhotel Zechmeisterlehen: not found    km
+00:16:23 id Hotel Edelweiss Berchtesgaden: not found 10495414 Edelweiss 0.24 km
+00:16:24 position 156675: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:16:24 id Schloss Elmau: not found 10431392 Schloss Elmau Luxury Spa Retre 0.47 km
+00:16:24 id Bio Thermalhotel Falkenhof: not found    km
+00:16:25 id Das König Ludwig: ok 9059959 Das König Ludwig - Adult Only 0.37 km
+00:16:25 id Hotel Muenchen Palace: not found    km
+00:16:27 id The Charles Hotel: not found 37722 Rocco Forte The Charles Hotel 0.43 km
+00:16:28 id Wellness & Naturresort Reischlhof: not found 13855450 Wellness & Naturresort Reischl 7.17 km
+00:16:28 id Hotel Restaurant VILLINO: not found    km
+00:16:29 id Wellnesshotel Zum Bräu: not found    km
+00:16:29 id Domresidenz: not found 10565078 Domresidenz Regensburg 0.28 km
+00:16:30 id Karls Hotel: ok 15683651 Karls Hotel 1.12 km
+00:16:31 id Hotel VICTORIA: not found 12382 Chateau Victoria Hotel and Sui 8290.14 km
+00:16:32 id Bomonti Hotel Nuremberg-West: not found    km
+00:16:33 id Aribo Hotel: not found 10283897 ARIBO Hotel Erbendorf 0.64 km
+00:16:34 id Mövenpick Hotel Stuttgart Airport: not found 317050 Mövenpick Hotel Stuttgart Airp 3.94 km
+00:16:36 id Hotel Kral: not found 35494 Apartment Hotel Kral 1.11 km
+00:16:38 id Hotel Boehler: not found 28862220 Hotelzimmer in Wesseling Brühl 279.52 km
+00:16:38 id Historikhotel Gotisches Haus: not found    km
+00:16:38 id Hotel herrnschlösschen: not found    km
+00:16:39 id Neumühle Resort & Spa: not found 9156944 Neumühle Resort & Spa 4.91 km
+00:16:40 id Kunzmann's Hotel | Spa: not found    km
+00:16:41 id René Bohn: ok 10276355 Hotel René Bohn 0.81 km
+00:16:43 id Hotel Suitess: not found 38790 Suitess - An der Frauenkirche 0.33 km
+00:16:43 id The Grand Green - Familux Resort: not found    km
+00:16:44 id Kimpton Main Frankfurt by IHG: ok 30777763 Kimpton Main Frankfurt by IHG 0.5 km
+00:16:45 id The Guest House & Ski Lodge: not found    km
+00:16:45 id Ski Breezy - Chalet D'Ile: not found    km
+00:16:46 id Chalet Les Trois Canards: not found    km
+00:16:46 id Chalet Marie Stuart: not found    km
+00:16:47 id Cairn Lodge: not found 20131 Cairn Bay Lodge 1284.62 km
+00:16:48 id AliKats Mountain Holidays - Ferme à: not found    km
+00:16:48 id Chalet Fourmiliere Morzine: not found    km
+00:16:49 id Vista Azzurra: not found 13584116 Casa Azzurra con vista by Wond 156.68 km
+00:16:50 id Chalet Savoie Faire: not found    km
+00:16:50 id La Bousquetiere: not found    km
+00:16:51 id Maison d'Hôtes Bleu Azur: not found    km
+00:16:52 id Au Nid Cosy D'Isa: not found 32393551 Cozy Room Close To Danube Rive 646.61 km
+00:16:53 id L'alpen Roc: not found 13618692 Gîte Les Deux Roches 19.95 km
+00:16:54 id Mas la Jaina: not found 13718307 Chambres d'Hôtes Mas La Jaïna 0.8 km
+00:16:55 id Villa Bacchus maison d’hote Gay onl: not found    km
+00:16:56 id Les Aurochs: not found 10375995 Twardokus 1134.54 km
+00:16:57 id Chut ! c'est ici: not found 31740679 Ch Cara com Piscina Churrasq e 9210.09 km
+00:16:58 id Couette d'Azur: not found 30406435 Apartment Azuri By Alouette Ho 8816.49 km
+00:16:58 id La Demeure Insoupçonnée: ok 10454343 La Demeure Insoupconnée 0.93 km
+00:17:00 id Hotel Gabriel: not found 10491 Hôtel Gabriel - Nouveauté 2025 0.81 km
+00:17:00 id L'Aiguille Grive Chalets Hotel: not found    km
+00:17:01 id Armancette Hôtel, Chalets & Spa: not found 13158409 Armancette Hotel 4.48 km
+00:17:02 id Simply Morzine - Chalet des Montagn: not found    km
+00:17:03 id Hotel La Bergerie: not found 10578689 Hôtel La Bergerie 14.32 km
+00:17:04 id Hotel Le Samoyede: ok 9061081 Hotel Le Samoyede 0.4 km
+00:17:04 id Chalet Hotel Fleur des Neiges: not found    km
+00:17:05 id Hôtel Saint-Georges: ok 9054606 Hôtel Saint-Georges Relais & C 0.19 km
+00:17:06 id Aparthotel AMMI Vieux Nice: not found    km
+00:17:06 id La Maison Des Tetes - Relais & Chât: not found    km
+00:17:07 id Hotel Le Bouclier D'or: not found    km
+00:17:08 id Hotel Tandem: not found 9063100 Hotel Tandem - Boutique Hotel 0.37 km
+00:17:08 id Lodji Hotel: ok 9004849 Lodji Hotel 0.38 km
+00:17:09 id Hotel 16|150: ok 9080967 Hotel 16 - 150 2.67 km
+00:17:10 id Villa St Maxime, Hotel Saint Paul d: not found 10612579 Villa St. Maxime 0.45 km
+00:17:10 id St-Alban Hotel & Spa: ok 12621625 St-Alban Hotel & Spa 0.54 km
+00:17:11 id Suites de la Tour: not found 9149595 Les Suites de la Potinière 35.49 km
+00:17:12 id Hotel Les Grillons: ok 11080202 Hôtel Les Grillons 1.14 km
+00:17:12 id Auberge du Pere Bise - Jean Sulpice: not found    km
+00:17:13 id Villa Rene Lalique: not found    km
+00:17:13 id Unique Hôtel & Residence: ok 11305270 Unique Hotel & Residence 0.22 km
+00:17:14 id Villa Cosy Hôtel & Spa: not found 9123509 Villa Cosy hotel & spa - Saint 0.58 km
+00:17:15 id Hotel Le Griffon d'Or: not found    km
+00:17:15 id TRIBE Lyon Croix Rousse: ok 28618498 TRIBE Lyon Croix Rousse 0.61 km
+00:17:16 position 10520110: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:16 id Les Loges du Théâtre: not found    km
+00:17:17 id Hotel Victoria: ok 13399210 Hôtel Victoria 0.37 km
+00:17:17 id La Casa Di Matiki: not found 9141449 Grecotel Casa Marron 997.82 km
+00:17:19 id Zrinka House: not found 11367260 House Branka 75.58 km
+00:17:19 id Plitvice Villa Verde: not found 10946852 Guest house Plitvice Villa Ver 1.93 km
+00:17:21 id B&B Kuća Bajlo: not found 7973 Hotel Buca di Bacco 391.17 km
+00:17:21 id Hotel Peteani: ok 11203630 Hotel Peteani 0.41 km
+00:17:22 id Hyatt Regency Zadar: ok 31155455 Hyatt Regency Zadar 0.99 km
+00:17:22 id Art Hotel Kalelarga: ok 9013372 Art Hotel Kalelarga 0.13 km
+00:17:23 id Heritage Hotel Tisno: ok 62900 Heritage Hotel Tisno 0.49 km
+00:17:23 id Golden Palace Split: ok 31375783 Luxury rooms Golden Palace Cit 0.11 km
+00:17:24 id Heritage Hotel Antique Split: ok 20716448 Heritage Hotel Antique Split 0.24 km
+00:17:24 id Abuelas Beach House: ok 9000942 Abuela's Beach House 2.56 km
+00:17:25 id Aparthotel Tamaris: not found 10708173 ApartHotel Idafe 3350.69 km
+00:17:26 id St. Joseph's Boutique Hotel: not found    km
+00:17:26 position 10113493: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:27 id Parliament Penthouse Budapest B&B: not found    km
+00:17:28 id Wellness Hotel Katalin: not found    km
+00:17:28 id Mala Garden Design Hotel: not found    km
+00:17:29 id Hotel Vision Budapest: not found 13986441 Hotel Vision 1.32 km
+00:17:30 id Matild Palace, a Luxury Collection : not found 16282003 Matild Palace 1.11 km
+00:17:30 id Emerald Hotel & Suites: ok 23379178 Emerald Downtown Suites 0.81 km
+00:17:31 id Hotel Collect: not found 33612408 Meridian Collection Hotel 4911.8 km
+00:17:32 id Cortile Hotel - Adults Only: not found    km
+00:17:33 id Hotel BoHo Budapest, an SLH Hotel: not found    km
+00:17:33 id Casati Hotel - Adults Only: not found    km
+00:17:34 id Kozmo Hotel Suites & Spa  - Small L: not found    km
+00:17:35 id Up Hotel Budapest: ok 13978934 Up Hotel Budapest 0.59 km
+00:17:35 id Silvanus Hotel Visegrad: not found 178174 Silvanus Hotel 1.45 km
+00:17:36 id 4 Evszak Hegyihotel: not found    km
+00:17:37 id Avalon Resort & Spa: not found 32826253 Britannia Resort & SPA 850.67 km
+00:17:38 id B&B Atelier Lidia Polla: not found    km
+00:17:39 position 10374497: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:39 id Sotto Il Faro B&B: not found 31471561 Il Giardino delle farfalle by  125.31 km
+00:17:40 id Alloggio Agrituristico Albafiorita: not found 9001825 Alloggio Agrituristico Albafio 3.21 km
+00:17:40 id Residenza de l'Osmarin Suites Guest: not found    km
+00:17:41 id 3C B&B: not found 32373226 Meissnera 3C   Pozna     Brigh 844.42 km
+00:17:42 position 14528422: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:43 id Bed and Breakfast You and Me: not found 11033218 Ana Bed and Breakfast 963.73 km
+00:17:44 id Al Teatro Bed & Breakfast: not found 9282962 Almaran Bed & Breakfast 824.79 km
+00:17:45 position 11220717: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:45 id Venice-BB-Venezia: not found 155714 Eco BB Venice 7.98 km
+00:17:46 id Residenza Corte Antica: ok 10748272 B&B Residenza Corte Antica 0.55 km
+00:17:47 id B&B Vanessa House: not found 22677924 Immaculate 2-bed House in Dar  6400.28 km
+00:17:48 id B&B Casa Camilla: not found 13158462 B&B La Casa di Zio Lupo 233.73 km
+00:17:50 id B&B Il Melo: not found 30806018 Holiday Home Meloneras Hills 3099.4 km
+00:17:50 id Locanda in Borgo 1775: not found    km
+00:17:51 id Mountain Chalet Pra Ronch: not found    km
+00:17:51 id Agriturismo b&b Vista Parco: not found 11121184 Agriturismo B&B Vista Parco 11.84 km
+00:17:53 id B&b Pigiotto: not found 32491173 Giotto B&B 96.78 km
+00:17:53 id Casa & Natura Breviglieri: not found    km
+00:17:54 id B&B Villa Beatrice: not found 9164084 Bed & Breakfast Villa Beatrice 1.86 km
+00:17:56 position 16086784: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:17:56 id B&B Santo Stefano: not found 12093932 Bed&Breakfast Santo Stefano 1.09 km
+00:17:57 id B&B Corte delle Pigne: not found 31810203 Barefoot Bliss Tropical Retrea 8124.51 km
+00:17:58 id Il Borgo di Via Chiesa: not found 12022840 Cheeva Dee Hotel 8365.79 km
+00:17:58 id Hotel Opinione: not found    km
+00:17:59 id Dolcevita Ambiez Room & Breakfast S: not found    km
+00:17:59 id Bologna Nel Cuore B&B E Suites Di C: not found    km
+00:18:00 id Antica Residenza d'Azeglio: ok 11220947 B&Bt Antica Residenza Dazeglio 1.13 km
+00:18:00 position 9277734: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:01 position 12076112: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:01 id Bed & Breakfast Santa Lucia: not found 200037 Bed & Breakfast Caravaggio 1008.42 km
+00:18:02 id Tenne Lodges: not found 30748643 Trailhead Lodges 7508.75 km
+00:18:03 id Alle Pendici del Conero: ok 10715430 Alle Pendici Del Conero 2.27 km
+00:18:03 id Jolly B&B - Affittacamere: not found    km
+00:18:04 id Viverenumana: not found    km
+00:18:05 id Airone House: not found 134923 Airone Country House 5.23 km
+00:18:05 id Bellafiora Affittacamere: ok 12489618 Bellafiora Affittacamere 2.27 km
+00:18:07 id Rooms Il Punto...: not found 10545564 Rooms & Breakfast Il Punto... 1.14 km
+00:18:08 id B&B Gallo delle Pille: not found 32699280 The Gallery Suites by Fragola  866.41 km
+00:18:09 id Massoni Bed & Breakfast: not found 9085836 Massoni Bed And Breakfast 2.76 km
+00:18:10 id Sweet Life: not found 16028693 Apartments Sweet Life 521.04 km
+00:18:11 id B&B Antica Maison: not found 32905262 Maison Dang Boutique Hotel 8220.35 km
+00:18:12 id B&B A Portata di Mare: ok 10424842 B&B A Portata di Mare 0.16 km
+00:18:12 position 10408052: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:13 id B&B Le Noci di Feo: not found    km
+00:18:14 id Agriturismo Il Casale: not found 10503690 Agriturismo Il Casale 67.33 km
+00:18:15 position 10293677: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:15 id Bed & Breakfast Brigi: not found 10176938 Victorian Bed & Breakfast 6912.66 km
+00:18:16 position 10356385: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:17 id B&B Villa Cardeto: not found 13414419 B&B Villa Bucceri 352.66 km
+00:18:18 position 13115840: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:18 id Agriturismo Savernano: not found 9109330 Agriturismo Savernano 3.76 km
+00:18:20 id Il Giglio d'Oro: not found 9071494 Ikaros Star Hotel 1423.57 km
+00:18:20 id Palazzo Gozzi Bed & Beauty: not found    km
+00:18:21 id Relais Villa Antea: ok 52304 Relais Villa Antea 0.56 km
+00:18:22 position 30660782: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:22 id Cà Merlo: not found 23265276 Casa Merlot in Caslano 101.34 km
+00:18:22 id B&b Il Grappolo Valtellina: not found    km
+00:18:23 id Gourmet Giglio Bianco B&B: not found    km
+00:18:24 id Agriturismo Torre Morgana: not found    km
+00:18:24 id B&B Country House Poggio Del Drago: not found 9132480 B&B Country House Poggio del D 8.81 km
+00:18:26 position 157985: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:26 id Fiorenza B&B: not found 29994295 Florence Belvedere by MMega 2.88 km
+00:18:27 id Casa Portagioia - Tuscany Bed and B: not found    km
+00:18:28 id Boutique Hotel Leone & Retreat Cent: not found    km
+00:18:28 id La terrazza Sulle Vigne B&B: not found    km
+00:18:29 id Locanda San Marco - Palazzo Caluri: not found    km
+00:18:30 id La Locanda dei Fiori: not found 28596732 Campo Dei Fiori - Grotte 259.65 km
+00:18:30 id Ancora del Chianti Country B&B - Re: not found    km
+00:18:31 id Alla Maison di Alessia: not found    km
+00:18:31 id Assisium Agriturismo: ok 11113055 Assisium Agriturismo 1.34 km
+00:18:32 position 11444250: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:33 position 10863206: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:33 id Isole e Tramonti: not found 55090 Apartamentos Tramuntana 1020.91 km
+00:18:34 id Casa Bellavista B&B: not found 15808776 Casa Angiolina Bellavista 385.46 km
+00:18:34 id Residence Terra Dei Santi Country H: not found    km
+00:18:36 id Villa Fortezza: not found 9016889 Villa Fortezza Antique Rooms 0.42 km
+00:18:36 id Casa La Pace Bed and Breakfast: not found    km
+00:18:37 id Locanda Le Boscarecce: not found 351554 Locanda Le Boscarecce 3.36 km
+00:18:37 id FonteAntica: not found    km
+00:18:38 id Castello delle Serre: ok 10630745 Castello delle Serre 0.41 km
+00:18:40 id Siena House: not found 32692813 House in Siena for 2 people wi 37.69 km
+00:18:42 id Like Home: not found 10826472 Like Home - Boutique Hotel 1.08 km
+00:18:42 id Agriturismo i Mille Ulivi: not found    km
+00:18:43 position 10370453: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:44 id B&B Casa Laura: not found 30405754 LA CASA DI LAURA B&B 128.48 km
+00:18:44 id Antico Sipario Boutique Hotel: ok 32796175 Antico Sipario Boutique Hotel 0.48 km
+00:18:45 position 9140314: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:45 id Follonico: not found 12886878 Acquamarina 85.22 km
+00:18:46 id Tenuta delle Rose: not found 353699 Rodeway Inn Norcross 7857.77 km
+00:18:47 id Bed and Breakfast Il Ceppo: not found    km
+00:18:47 id Locanda San Francesco: ok 9077255 La Locanda di San Francesco 0.68 km
+00:18:48 id Torraccia di Chiusi: not found 9162880 Torraccia di Chiusi 4.02 km
+00:18:49 position 26194705: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:49 id Total Tuscany: not found 11455750 Altaluna Nisporto in Nisporto 114.94 km
+00:18:50 id Agriturismo Podere Grotta Antica: ok 32908055 Agriturismo Podere Grotta Anti 1.57 km
+00:18:50 id Al Porto di Lucca B&B: ok 158410 Al Porto di Lucca B&B 0.64 km
+00:18:51 id Il Canto del Sole: ok 10050292 Il Canto del Sole 2.98 km
+00:18:51 id La Chiusa delle Monache: ok 10111469 B&B La Chiusa Delle Monache 0.44 km
+00:18:52 position 10308113: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:52 position 94741: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
+00:18:53 id Bed and Breakfast San Francesco: not found 10562451 San Francesco Bed & Breakfast 586.98 km
+00:18:53 id Residenza d’Epoca La Rosa: not found    km
+00:18:54 id Tenuta La Santissima: not found    km
+00:18:54 id B&B Il Cuore: ok 10844772 B&B Il Cuore 0.27 km
+00:18:55 id Casa Fabbrini Val D'Orcia: not found    km
+00:18:55 id B&B Guerrazzi: ok 10642133 B&B Guerrazzi 1.63 km
+00:18:56 id Villa Tres Jolie: ok 11213864 Villa Très Jolie 0.31 km
+00:18:56 id B&B Ripa Medici Rooms And Suites: not found    km
+00:18:57 id B&B Le City: not found 27344 Hôtel Les Menuires Les Bruyère 686.46 km
+00:18:58 id Bed & Breakfast Oasi: not found 9016334 Bed & Breakfast Le Oasi 491.5 km
+00:18:59 id Le Eriche B&B: not found 9104385 Résidence Boutique Le Centaure 196.17 km
+00:19:00 id Rosso Segnale Milano: not found    km
+00:19:01 id B&B Bronzino House: not found 15297843 House Yanina 62.78 km
+00:19:02 id Nest on the Lake: not found 9016530 Nest on the Lake Lezzeno 1.66 km
+00:19:35 20 searches, 99 hotel-nights priced
+00:20:07 40 searches, 179 hotel-nights priced
+00:20:41 60 searches, 288 hotel-nights priced
+00:21:15 80 searches, 423 hotel-nights priced
+00:21:49 100 searches, 525 hotel-nights priced
+00:22:22 120 searches, 591 hotel-nights priced
+00:22:54 140 searches, 663 hotel-nights priced
+00:23:28 160 searches, 702 hotel-nights priced
+00:24:08 180 searches, 862 hotel-nights priced
+00:24:53 200 searches, 1111 hotel-nights priced
+00:25:34 220 searches, 1292 hotel-nights priced
+00:26:18 240 searches, 1530 hotel-nights priced
+00:27:07 260 searches, 1840 hotel-nights priced
+00:28:03 280 searches, 2295 hotel-nights priced
+00:28:55 300 searches, 2747 hotel-nights priced
+00:29:47 320 searches, 3238 hotel-nights priced
+00:30:39 340 searches, 3752 hotel-nights priced
+00:31:29 360 searches, 4162 hotel-nights priced
+00:31:57 380 searches, 4213 hotel-nights priced
+00:32:28 400 searches, 4275 hotel-nights priced
+00:33:04 420 searches, 4386 hotel-nights priced
+00:33:42 edreams: {'ids_due': 200, 'ids_found': 40, 'ids_missed': 160, 'calls': 436, 'priced': 4540, 'available': 4540, 'errors': 0, 'stored_nights': 38948, 'ids_coverage': '700/1500'}
