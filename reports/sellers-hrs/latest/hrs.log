@@ -1,2 +1,33 @@
-20:25:29 took HRS's own hotel search from its results page
-20:35:03 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6108, 'available': 1277, 'errors': 0, 'stored_nights': 95294, 'ids_coverage': '942/1500'}
+00:16:18 id Relais 155: not found 748949 Home 16 Relais 1.2 km
+00:16:20 id Hotel Santa Maria: ok 80567 Santa Maria 0.01 km
+00:16:25 id Hotel Aurora: not found 965371 Hotel Montemerlo 4.01 km
+00:16:29 id Casa Gregorio Culinary Holiday Vaca: not found    km
+00:16:34 id Hotel Castello di Sinio: not found 1150262 Castello Argile Hotel 260.07 km
+00:16:39 id Saint Hubertus Resort: not found 82473 Dalmeny Resort Hotel 1154.72 km
+00:16:44 id Les Neiges d'Antan: not found 445583 Les Neiges Antan 3.28 km
+00:16:49 id Turin Palace Hotel True Stay: not found 689884 Turim Aveiro Palace Hotel 1415.92 km
+00:16:53 id Hotel Liliana Diano Marina: not found 83858 Liliana 1.92 km
+00:17:00 id La Maison Du Pont Relais | B&B Hote: not found 2695635 B&b Home La Ciotat 792.79 km
+00:17:04 id Relais du Paradis Chambres d'Hotes : not found 454232 B&b Hotel Park Hotel Cassano 181.66 km
+00:17:09 id Au Coeur des Neiges: not found 8163 Hotel Des Neiges 47.48 km
+00:17:14 id Hotel Bouton d'Or - Courmayeur: not found 445605 Bouton Or 0.68 km
+00:17:18 id Borgobeltrani: not found    km
+00:17:23 id It's Room Naples: not found 2408765 Sun Art Naples Rooms 0.16 km
+00:17:27 id Hotel Etoile Des Neiges: not found 965118 Hotel Des Amis 0.28 km
+00:17:32 id Magi House Relais: not found 571541 Relais Amore 0.56 km
+00:17:36 id Palazzo Marziale: not found 546554 Palazzo Tasso 0.22 km
+00:17:41 id Palazzo Jannuzzi Relais: not found 471219 Palazzo Montefusco Relais 0.09 km
+00:17:45 id Divina Costiera: not found 392179 Due Torri 0.06 km
+00:17:49 id Borgo Santandrea: not found 1585860 Borgo Di Conca 0.27 km
+00:17:54 id L'Ariana Isole Eolie - UNA Esperien: not found 219670 Palace Catania Una Esperienze 117.66 km
+00:17:59 id Boutique Hotel Townhouse 27: not found 399720 Boutique Hotel Stari Grad 306.54 km
+00:18:04 id Selection Apartments & Rooms: not found 801518 Dubrovnik Selection Apartments 306.89 km
+00:18:09 id Pri Lenart Hotel: not found 1159481 Hotel Pok Garni 24.5 km
+00:18:13 id G Design Hotel: not found 1025386 Art House Basel Member Of Desi 547.81 km
+00:18:18 id Dvor Tacen Bed and Breakfast: not found 1069614 Brunswick Bed Breakfast 1342.07 km
+00:18:23 id Wellness & Spa Hotel Kaskady: not found 55410 Duna Wellness Hotel*** 272.65 km
+00:18:28 id Kontakt Wellness Hotel: not found 520305 Wellness Hotel Opava 194.68 km
+00:18:32 id Hotel Lomnica: not found 1159070 Hotel Stobex Loznica 518.47 km
+00:18:38 id B&B A Picture of Rome: not found 762718 Best Vatican B&b 0.33 km
+00:18:40 took HRS's own hotel search from its results page
+00:28:55 hrs: {'ids_due': 31, 'ids_found': 1, 'ids_missed': 30, 'calls': 246, 'priced': 6114, 'available': 1295, 'errors': 0, 'stored_nights': 95300, 'ids_coverage': '943/1500'}
