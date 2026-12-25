@@ -1,9 +1,7 @@
-00:16:11 id Une Campagne En Provence: not found jbg62o1G Ecolodges En Provence 3.71 km (3 hotels in the area)
-00:16:11 id Hôtel Des Berges: not found    km (0 hotels in the area)
-00:16:56 22 searches, 15 hotel-nights priced
-00:17:39 42 searches, 22 hotel-nights priced
-00:18:09 62 searches, 37 hotel-nights priced
-00:18:36 82 searches, 59 hotel-nights priced
-00:19:13 102 searches, 74 hotel-nights priced
-00:19:45 122 searches, 93 hotel-nights priced
-00:19:47 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 93, 'available': 93, 'errors': 0, 'stored_nights': 2600, 'ids_coverage': '642/1500'}
+04:07:55 20 searches, 21 hotel-nights priced
+04:08:50 40 searches, 43 hotel-nights priced
+04:09:28 60 searches, 50 hotel-nights priced
+04:09:57 80 searches, 61 hotel-nights priced
+04:10:38 100 searches, 71 hotel-nights priced
+04:11:24 120 searches, 80 hotel-nights priced
+04:11:27 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 80, 'available': 80, 'errors': 0, 'stored_nights': 2587, 'ids_coverage': '642/1500'}
