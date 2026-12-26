@@ -1,4 +1,20 @@
-23:21:55 Sportpension Aichholzer 2026-12-31: not in the answer ([])
-23:22:17 Sportpension Aichholzer 2027-07-01: not in the answer ([])
-23:22:39 Palazzo Malaspina B&B 2027-04-28: not in the answer ([])
-23:51:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 114, 'priced': 38, 'available': 17, 'errors': 0, 'missing': 76, 'stored_nights': 1202, 'ids_coverage': '1268/1500'}
+03:12:28 id Inn Urbe Vaticano: not found 764141 Inn Urbe Colosseo 2.84 km
+03:12:50 PizzaSleep B&B 2027-01-26: not in the answer ([])
+03:13:13 PizzaSleep B&B 2027-07-27: not in the answer ([])
+03:13:39 Borgo Vergini Garden B&B 2027-11-20: not in the answer ([])
+03:21:54 Hotel Monte Cenci 2027-08-02: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+03:23:41 Singer Palace Hotel Roma 2027-08-25: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+03:33:25 Sophie Terrace Hotel 2027-03-07: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+03:36:27 Inn Urbe Colosseo 2027-02-08: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+03:42:45 Lifestyle Suites Rome 2027-11-21: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+03:42:50 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 145, 'priced': 91, 'available': 57, 'errors': 5, 'missing': 54, 'stored_nights': 1253, 'ids_coverage': '1268/1500'}
