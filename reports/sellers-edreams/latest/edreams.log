@@ -1,23 +1,30 @@
-11:01:14 20 searches, 450 hotel-nights priced
-11:01:43 40 searches, 501 hotel-nights priced
-11:02:17 60 searches, 571 hotel-nights priced
-11:02:48 80 searches, 613 hotel-nights priced
-11:03:22 100 searches, 722 hotel-nights priced
-11:03:55 120 searches, 816 hotel-nights priced
-11:04:33 140 searches, 955 hotel-nights priced
-11:05:10 160 searches, 1176 hotel-nights priced
-11:05:44 180 searches, 1294 hotel-nights priced
-11:06:14 200 searches, 1352 hotel-nights priced
-11:06:47 220 searches, 1390 hotel-nights priced
-11:07:17 240 searches, 1462 hotel-nights priced
-11:07:44 260 searches, 1508 hotel-nights priced
-11:08:15 280 searches, 1577 hotel-nights priced
-11:08:54 300 searches, 1665 hotel-nights priced
-11:09:24 320 searches, 1766 hotel-nights priced
-11:09:58 340 searches, 1839 hotel-nights priced
-11:10:39 360 searches, 1966 hotel-nights priced
-11:11:20 380 searches, 2095 hotel-nights priced
-11:11:53 400 searches, 2188 hotel-nights priced
-11:12:25 420 searches, 2290 hotel-nights priced
-11:12:55 440 searches, 2371 hotel-nights priced
-11:13:23 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 2496, 'available': 2496, 'errors': 0, 'stored_nights': 37715, 'ids_coverage': '836/1500'}
+14:51:49 20 searches, 72 hotel-nights priced
+14:52:28 40 searches, 235 hotel-nights priced
+14:53:03 60 searches, 378 hotel-nights priced
+14:53:40 80 searches, 476 hotel-nights priced
+14:54:15 100 searches, 562 hotel-nights priced
+14:54:50 120 searches, 700 hotel-nights priced
+14:55:24 140 searches, 793 hotel-nights priced
+14:55:57 160 searches, 825 hotel-nights priced
+14:56:29 180 searches, 918 hotel-nights priced
+14:56:35 You & Me Beach Hotel 2027-02-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+14:56:35 You & Me Beach Hotel 2027-06-24: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+14:56:35 You & Me Beach Hotel 2027-10-24: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+14:56:35 7132 Hotel 2027-01-31: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+14:56:35 180 searches, 918 hotel-nights priced
+14:57:07 200 searches, 998 hotel-nights priced
+14:57:44 220 searches, 1106 hotel-nights priced
+14:58:18 240 searches, 1193 hotel-nights priced
+14:58:50 260 searches, 1309 hotel-nights priced
+14:59:21 280 searches, 1408 hotel-nights priced
+14:59:52 300 searches, 1559 hotel-nights priced
+15:00:25 Quellenhof See Lodge 2027-01-17: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+15:00:25 Quellenhof See Lodge 2027-05-19: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+15:00:30 322 searches, 1717 hotel-nights priced
+15:01:02 342 searches, 1800 hotel-nights priced
+15:01:38 362 searches, 1950 hotel-nights priced
+15:02:06 382 searches, 2008 hotel-nights priced
+15:02:40 402 searches, 2084 hotel-nights priced
+15:03:16 422 searches, 2217 hotel-nights priced
+15:03:52 442 searches, 2358 hotel-nights priced
+15:03:56 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 442, 'priced': 2358, 'available': 2358, 'errors': 6, 'stored_nights': 37892, 'ids_coverage': '836/1500'}
