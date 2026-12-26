@@ -1,30 +1,22 @@
-14:51:49 20 searches, 72 hotel-nights priced
-14:52:28 40 searches, 235 hotel-nights priced
-14:53:03 60 searches, 378 hotel-nights priced
-14:53:40 80 searches, 476 hotel-nights priced
-14:54:15 100 searches, 562 hotel-nights priced
-14:54:50 120 searches, 700 hotel-nights priced
-14:55:24 140 searches, 793 hotel-nights priced
-14:55:57 160 searches, 825 hotel-nights priced
-14:56:29 180 searches, 918 hotel-nights priced
-14:56:35 You & Me Beach Hotel 2027-02-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-14:56:35 You & Me Beach Hotel 2027-06-24: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
-14:56:35 You & Me Beach Hotel 2027-10-24: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-14:56:35 7132 Hotel 2027-01-31: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
-14:56:35 180 searches, 918 hotel-nights priced
-14:57:07 200 searches, 998 hotel-nights priced
-14:57:44 220 searches, 1106 hotel-nights priced
-14:58:18 240 searches, 1193 hotel-nights priced
-14:58:50 260 searches, 1309 hotel-nights priced
-14:59:21 280 searches, 1408 hotel-nights priced
-14:59:52 300 searches, 1559 hotel-nights priced
-15:00:25 Quellenhof See Lodge 2027-01-17: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-15:00:25 Quellenhof See Lodge 2027-05-19: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
-15:00:30 322 searches, 1717 hotel-nights priced
-15:01:02 342 searches, 1800 hotel-nights priced
-15:01:38 362 searches, 1950 hotel-nights priced
-15:02:06 382 searches, 2008 hotel-nights priced
-15:02:40 402 searches, 2084 hotel-nights priced
-15:03:16 422 searches, 2217 hotel-nights priced
-15:03:52 442 searches, 2358 hotel-nights priced
-15:03:56 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 442, 'priced': 2358, 'available': 2358, 'errors': 6, 'stored_nights': 37892, 'ids_coverage': '836/1500'}
+18:42:55 20 searches, 116 hotel-nights priced
+18:43:28 40 searches, 188 hotel-nights priced
+18:44:03 60 searches, 260 hotel-nights priced
+18:44:39 80 searches, 307 hotel-nights priced
+18:45:23 100 searches, 466 hotel-nights priced
+18:46:14 120 searches, 740 hotel-nights priced
+18:47:07 140 searches, 973 hotel-nights priced
+18:47:59 160 searches, 1247 hotel-nights priced
+18:48:51 180 searches, 1525 hotel-nights priced
+18:49:48 200 searches, 1889 hotel-nights priced
+18:50:51 220 searches, 2424 hotel-nights priced
+18:51:53 240 searches, 2903 hotel-nights priced
+18:52:56 260 searches, 3312 hotel-nights priced
+18:53:59 280 searches, 3771 hotel-nights priced
+18:55:02 300 searches, 4269 hotel-nights priced
+18:56:04 320 searches, 4748 hotel-nights priced
+18:56:38 340 searches, 4804 hotel-nights priced
+18:57:14 360 searches, 4914 hotel-nights priced
+18:57:46 380 searches, 4963 hotel-nights priced
+18:58:25 400 searches, 5122 hotel-nights priced
+18:59:16 420 searches, 5356 hotel-nights priced
+18:59:49 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 5501, 'available': 5501, 'errors': 0, 'stored_nights': 39507, 'ids_coverage': '836/1500'}
