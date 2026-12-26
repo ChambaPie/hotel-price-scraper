@@ -1,22 +1,25 @@
-23:22:09 20 searches, 92 hotel-nights priced
-23:22:44 40 searches, 179 hotel-nights priced
-23:23:14 60 searches, 239 hotel-nights priced
-23:23:42 80 searches, 276 hotel-nights priced
-23:24:08 100 searches, 302 hotel-nights priced
-23:24:39 120 searches, 590 hotel-nights priced
-23:25:14 140 searches, 1149 hotel-nights priced
-23:25:48 160 searches, 1711 hotel-nights priced
-23:26:21 180 searches, 2313 hotel-nights priced
-23:26:53 200 searches, 2722 hotel-nights priced
-23:27:22 220 searches, 2961 hotel-nights priced
-23:27:53 240 searches, 3428 hotel-nights priced
-23:28:23 260 searches, 3825 hotel-nights priced
-23:28:52 280 searches, 4276 hotel-nights priced
-23:29:21 300 searches, 4367 hotel-nights priced
-23:29:53 320 searches, 4437 hotel-nights priced
-23:30:23 340 searches, 4484 hotel-nights priced
-23:30:56 360 searches, 4574 hotel-nights priced
-23:31:30 380 searches, 4681 hotel-nights priced
-23:32:11 400 searches, 4817 hotel-nights priced
-23:32:45 420 searches, 5023 hotel-nights priced
-23:33:08 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 432, 'priced': 5123, 'available': 5123, 'errors': 0, 'stored_nights': 38345, 'ids_coverage': '835/1500'}
+03:12:41 id Three Corners Avenue Hotel: ok 31085311 Three Corners Avenue Hotel 0.74 km
+03:12:41 id Inn Urbe Vaticano: not found    km
+03:13:09 20 searches, 91 hotel-nights priced
+03:13:33 40 searches, 158 hotel-nights priced
+03:14:01 60 searches, 211 hotel-nights priced
+03:14:30 80 searches, 287 hotel-nights priced
+03:15:03 100 searches, 567 hotel-nights priced
+03:15:35 120 searches, 850 hotel-nights priced
+03:16:07 140 searches, 1007 hotel-nights priced
+03:16:38 160 searches, 1163 hotel-nights priced
+03:17:08 180 searches, 1218 hotel-nights priced
+03:17:37 200 searches, 1418 hotel-nights priced
+03:18:11 220 searches, 1565 hotel-nights priced
+03:18:40 240 searches, 1670 hotel-nights priced
+03:19:07 260 searches, 1713 hotel-nights priced
+03:19:38 280 searches, 1862 hotel-nights priced
+03:20:07 300 searches, 1916 hotel-nights priced
+03:20:32 320 searches, 1986 hotel-nights priced
+03:21:04 340 searches, 2123 hotel-nights priced
+03:21:39 360 searches, 2351 hotel-nights priced
+03:22:09 380 searches, 2513 hotel-nights priced
+03:22:39 400 searches, 2678 hotel-nights priced
+03:23:24 420 searches, 2957 hotel-nights priced
+03:24:04 440 searches, 3183 hotel-nights priced
+03:24:12 edreams: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 444, 'priced': 3208, 'available': 3208, 'errors': 0, 'stored_nights': 38500, 'ids_coverage': '836/1500'}
