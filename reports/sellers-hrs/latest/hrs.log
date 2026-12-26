@@ -1,2 +1,4 @@
-23:21:24 took HRS's own hotel search from its results page
-23:31:06 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6114, 'available': 1263, 'errors': 0, 'stored_nights': 95300, 'ids_coverage': '943/1500'}
+03:12:28 id Three Corners Avenue Hotel: not found 1126845 Three Corners Downtown Hotel H 0.83 km
+03:12:33 id Inn Urbe Vaticano: not found 751492 Room Inn Rome 0.75 km
+03:12:35 took HRS's own hotel search from its results page
+03:22:06 hrs: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 246, 'priced': 6114, 'available': 1293, 'errors': 0, 'stored_nights': 95300, 'ids_coverage': '943/1500'}
