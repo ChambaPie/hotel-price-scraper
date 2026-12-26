@@ -1,28 +1,4 @@
-07:11:02 Hotel Heureka 2027-08-18: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-07:11:52 Palazzo San Lorenzo 2027-09-17: not in the answer ([])
-07:12:14 Palazzetto Foscari 2027-04-04: not in the answer ([])
-07:12:36 Palazzetto Foscari 2027-10-03: not in the answer ([])
-07:15:35 H o t e l S A N G A L L O 2027-01-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-07:18:38 Hotel Moresco 2027-02-14: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=688
-07:24:32 Golden Tower Hotel & Spa 2027-05-20: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-07:27:28 The Market Urban Hotel 2027-03-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-07:28:35 Il Tornabuoni Hotel - The Unbo 2027-09-11: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-07:31:35 Four Seasons Hotel Firenze 2027-07-20: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=687
-07:39:08 Art Deco Hotel Montana 2027-03-30: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=400
-07:40:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 200, 'priced': 169, 'available': 120, 'errors': 8, 'missing': 31, 'stored_nights': 1331, 'ids_coverage': '1268/1500'}
+11:00:59 The Little Guesthouse 2027-10-10: not in the answer ([])
+11:03:26 Hotel Chesa Staila 2027-05-23: not in the answer ([])
+11:03:48 Hotel Chesa Staila 2027-11-21: not in the answer ([])
+11:30:44 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 140, 'priced': 68, 'available': 47, 'errors': 0, 'missing': 72, 'stored_nights': 1230, 'ids_coverage': '1268/1500'}
