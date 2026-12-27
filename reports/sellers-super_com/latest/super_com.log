@@ -1,10 +1,7 @@
-02:24:00 id Chalet Blanche: not found j1D2mq8l Appart'hotel Bellamy Chamonix 0.28 km (55 hotels in the area)
-02:24:00 id Quisisana Hotel Terme: not found VWNZJnW0 Hotel Aqua 0.25 km (42 hotels in the area)
-02:24:00 id ArtHotel Anterleghes: not found 4jAK3MAW Villa Insam 0.45 km (11 hotels in the area)
-02:24:30 23 searches, 17 hotel-nights priced
-02:24:59 43 searches, 87 hotel-nights priced
-02:26:15 63 searches, 377 hotel-nights priced
-02:27:04 83 searches, 413 hotel-nights priced
-02:27:40 103 searches, 428 hotel-nights priced
-02:28:13 123 searches, 449 hotel-nights priced
-02:28:17 super.com: {'ids_due': 3, 'ids_found': 0, 'ids_missed': 3, 'calls': 123, 'priced': 449, 'available': 449, 'errors': 0, 'stored_nights': 2932, 'ids_coverage': '642/1500'}
+06:15:22 20 searches, 30 hotel-nights priced
+06:15:59 40 searches, 59 hotel-nights priced
+06:16:39 60 searches, 101 hotel-nights priced
+06:17:10 80 searches, 118 hotel-nights priced
+06:17:49 100 searches, 130 hotel-nights priced
+06:18:18 120 searches, 141 hotel-nights priced
+06:18:20 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 141, 'available': 141, 'errors': 0, 'stored_nights': 2624, 'ids_coverage': '642/1500'}
