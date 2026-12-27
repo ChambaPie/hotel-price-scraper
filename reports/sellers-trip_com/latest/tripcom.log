@@ -1,4 +1,7 @@
-06:15:01 Apricus Locanda Boutique Hotel 2027-06-17: not in the answer ([])
-06:15:22 Apricus Locanda Boutique Hotel 2027-12-16: not in the answer ([])
-06:15:44 Hotel Tyrol am Haldensee 2027-01-16: not in the answer ([])
-06:44:45 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 108, 'priced': 30, 'available': 12, 'errors': 0, 'missing': 78, 'stored_nights': 1188, 'ids_coverage': '1268/1500'}
+10:05:42 Hotel Oberwirt - Nahe an Saalb 2027-02-08: not in the answer ([])
+10:06:04 Hotel Oberwirt - Nahe an Saalb 2027-08-09: not in the answer ([])
+10:06:25 Hotel Schöne Aussicht 2027-01-02: not in the answer ([])
+10:24:50 Castello di Monterado 2027-10-16: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=494
+10:35:38 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 99, 'priced': 22, 'available': 9, 'errors': 1, 'missing': 77, 'stored_nights': 1180, 'ids_coverage': '1268/1500'}
