@@ -1,19 +1,19 @@
-11:07:41 engines: 965 watched hotels with an official website
+11:17:19 engines: 962 watched hotels with an official website
 # Sellers' own websites: probe S0
 
 ## Official websites: booking engines
 
-965 of 1500 watched hotels have an official website in OpenStreetMap; 846 answered.
+962 of 1500 watched hotels have an official website in OpenStreetMap; 824 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 378 |
-| simplebooking | 100 |
-| synxis | 65 |
+| (not recognised) | 370 |
+| simplebooking | 94 |
 | seekda | 63 |
-| bookingexpert | 30 |
+| synxis | 63 |
+| bookingexpert | 29 |
 | d_edge | 29 |
-| vertical_booking | 21 |
+| vertical_booking | 17 |
 | blastness | 17 |
 | hotelnetsolutions | 14 |
 | ericsoft | 11 |
@@ -38,7 +38,6 @@
 | iperbooking | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
-| bedzzle | 1 |
 | profitroom | 1 |
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
@@ -75,7 +74,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - oberjoch-familux.samera.one: 1
 - reserve.molzait.com: 1
 - bookings.sanssouci-wien.com: 1
-- booking.waldhaus-sils.ch: 1
 - foratable.com: 1
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
@@ -83,6 +81,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - booking.schluessel-beckenried.ch: 1
 - spa.parkhotel-vitznau.ch: 1
 - bookings.balances.ch: 1
+- booking.viatocrs.de: 1
 
-Sites not answering 200: 403 x65, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x11, 503 x9, 404 x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: timed out x6, 202 x3, 500 x3
+Sites not answering 200: 403 x66, error: timed out x19, 404 x9, 503 x9, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x7, error: [Errno 101] Network is unreachable x6, 202 x3
 
