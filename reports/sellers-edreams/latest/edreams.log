@@ -1,22 +1,25 @@
-06:15:09 20 searches, 47 hotel-nights priced
-06:15:37 40 searches, 131 hotel-nights priced
-06:16:03 60 searches, 195 hotel-nights priced
-06:16:34 80 searches, 251 hotel-nights priced
-06:17:04 100 searches, 357 hotel-nights priced
-06:17:31 120 searches, 379 hotel-nights priced
-06:17:58 140 searches, 410 hotel-nights priced
-06:18:25 160 searches, 549 hotel-nights priced
-06:18:59 180 searches, 1132 hotel-nights priced
-06:19:34 200 searches, 1709 hotel-nights priced
-06:20:07 220 searches, 2241 hotel-nights priced
-06:20:41 240 searches, 2782 hotel-nights priced
-06:21:09 260 searches, 3027 hotel-nights priced
-06:21:40 280 searches, 3494 hotel-nights priced
-06:22:08 300 searches, 3892 hotel-nights priced
-06:22:36 320 searches, 4361 hotel-nights priced
-06:23:03 340 searches, 4597 hotel-nights priced
-06:23:34 360 searches, 4645 hotel-nights priced
-06:24:06 380 searches, 4707 hotel-nights priced
-06:24:37 400 searches, 4757 hotel-nights priced
-06:25:07 420 searches, 4909 hotel-nights priced
-06:25:29 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 431, 'priced': 4925, 'available': 4925, 'errors': 0, 'stored_nights': 38294, 'ids_coverage': '836/1500'}
+10:06:21 20 searches, 126 hotel-nights priced
+10:06:56 40 searches, 371 hotel-nights priced
+10:07:26 60 searches, 472 hotel-nights priced
+10:07:56 80 searches, 534 hotel-nights priced
+10:08:25 100 searches, 572 hotel-nights priced
+10:08:53 120 searches, 645 hotel-nights priced
+10:09:19 140 searches, 694 hotel-nights priced
+10:09:48 160 searches, 763 hotel-nights priced
+10:10:18 180 searches, 856 hotel-nights priced
+10:10:48 200 searches, 972 hotel-nights priced
+10:11:18 220 searches, 1041 hotel-nights priced
+10:11:55 240 searches, 1190 hotel-nights priced
+10:12:02 Castello Banfi - Il Borgo - Re 2027-03-08: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+10:12:02 243 searches, 1213 hotel-nights priced
+10:12:37 263 searches, 1308 hotel-nights priced
+10:13:08 283 searches, 1411 hotel-nights priced
+10:13:37 303 searches, 1518 hotel-nights priced
+10:14:14 323 searches, 1682 hotel-nights priced
+10:14:45 343 searches, 1754 hotel-nights priced
+10:15:22 363 searches, 1907 hotel-nights priced
+10:15:54 383 searches, 2038 hotel-nights priced
+10:16:27 403 searches, 2127 hotel-nights priced
+10:16:58 423 searches, 2205 hotel-nights priced
+10:17:30 443 searches, 2345 hotel-nights priced
+10:17:35 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 2345, 'available': 2345, 'errors': 1, 'stored_nights': 37762, 'ids_coverage': '836/1500'}
