@@ -1,23 +1,25 @@
-13:57:07 20 searches, 94 hotel-nights priced
-13:57:38 40 searches, 125 hotel-nights priced
-13:58:10 60 searches, 238 hotel-nights priced
-13:58:41 80 searches, 321 hotel-nights priced
-13:59:18 100 searches, 428 hotel-nights priced
-13:59:49 120 searches, 511 hotel-nights priced
-14:00:20 140 searches, 622 hotel-nights priced
-14:00:50 160 searches, 715 hotel-nights priced
-14:01:21 180 searches, 861 hotel-nights priced
-14:01:53 200 searches, 990 hotel-nights priced
-14:02:22 220 searches, 1095 hotel-nights priced
-14:02:58 240 searches, 1241 hotel-nights priced
-14:03:29 260 searches, 1285 hotel-nights priced
-14:03:58 280 searches, 1350 hotel-nights priced
-14:04:33 300 searches, 1502 hotel-nights priced
-14:05:07 320 searches, 1624 hotel-nights priced
-14:05:41 340 searches, 1757 hotel-nights priced
-14:06:14 360 searches, 1829 hotel-nights priced
-14:06:46 380 searches, 1890 hotel-nights priced
-14:07:20 400 searches, 1944 hotel-nights priced
-14:07:55 420 searches, 2015 hotel-nights priced
-14:08:43 440 searches, 2260 hotel-nights priced
-14:09:03 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 448, 'priced': 2355, 'available': 2355, 'errors': 0, 'stored_nights': 37736, 'ids_coverage': '836/1500'}
+17:47:56 20 searches, 232 hotel-nights priced
+17:48:48 40 searches, 499 hotel-nights priced
+17:49:39 60 searches, 760 hotel-nights priced
+17:50:33 80 searches, 1139 hotel-nights priced
+17:51:37 100 searches, 1645 hotel-nights priced
+17:52:39 120 searches, 2059 hotel-nights priced
+17:53:41 140 searches, 2498 hotel-nights priced
+17:54:44 160 searches, 2950 hotel-nights priced
+17:55:46 180 searches, 3403 hotel-nights priced
+17:56:45 200 searches, 3845 hotel-nights priced
+17:57:17 220 searches, 3897 hotel-nights priced
+17:57:39 Aqua Hotel 2027-12-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+17:57:39 i-Suite Hotel 2027-10-22: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+17:58:00 242 searches, 4004 hotel-nights priced
+17:58:32 262 searches, 4083 hotel-nights priced
+17:59:13 282 searches, 4273 hotel-nights priced
+18:00:02 302 searches, 4522 hotel-nights priced
+18:00:41 322 searches, 4655 hotel-nights priced
+18:01:13 342 searches, 4766 hotel-nights priced
+18:01:47 362 searches, 4958 hotel-nights priced
+18:02:25 382 searches, 5287 hotel-nights priced
+18:03:02 402 searches, 5595 hotel-nights priced
+18:03:20 Palazzo Keller 2027-03-02: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+18:03:43 421 searches, 5889 hotel-nights priced
+18:04:00 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 427, 'priced': 5998, 'available': 5998, 'errors': 3, 'stored_nights': 39859, 'ids_coverage': '836/1500'}
