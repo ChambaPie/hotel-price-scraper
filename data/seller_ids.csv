@@ -5277,7 +5277,7 @@ ta:g635626-d229044,official,"synxis:{""chain"":""10237"",""code"":""26937"",""ho
 ta:g635770-d626771,official,,,Chateau Mcely,,,,,not found,2026-12-23T02:05:29+00:00
 ta:g641721-d565732,official,"seekda:{""code"":""AT_KLEIN_PRAEGA""}",,Evident Hotel Prägant,,,,,ok,2026-11-24T15:32:22+00:00
 ta:g641736-d1015864,official,"seekda:{""code"":""AT_SALZ_BURGER""}",,Hotel Salzburger Hof,,,,,ok,2026-11-24T15:32:22+00:00
-ta:g641736-d1727918,official,,,Good Life Resort - Riederalm,,,,,not found,2026-12-14T21:53:53+00:00
+ta:g641736-d1727918,official,,,Good Life Resort - Riederalm,,,,,not found,2026-12-28T01:28:14+00:00
 ta:g641748-d1098731,official,"seekda:{""code"":""S000894""}",,Seehotel Einwaller,,,,,ok,2026-11-24T15:32:22+00:00
 ta:g641751-d1371216,official,"seekda:{""code"":""AT_TUX_AUENHOF""}",,Auenhotel,,,,,ok,2026-11-24T15:32:22+00:00
 ta:g641751-d1566846,official,"seekda:{""code"":""AT_TUX_RINDERER""}",,VALARA Alpine Art Hotel,,,,,ok,2026-12-14T21:53:53+00:00
@@ -5784,7 +5784,7 @@ ta:g187859-d2571862,super_com,,22867,Hotel Mayr,46.56626,11.560954,0.16,0.364,no
 ta:g187859-d679198,super_com,,22867,Floris Green Suites,46.545635,11.566203,0.65,0.222,not found,2026-12-23T05:57:19+00:00
 ta:g187860-d293272,super_com,,22855,Centro Storico Di Merano,46.670677,11.166674,0.42,0.194,not found,2026-12-23T09:47:51+00:00
 ta:g187860-d529249,super_com,9W3D6Jkl,22855|windsor-merano-hotel-suites-merano,Windsor Merano Hotel & Suites,46.66924,11.153142,0.0,0.538,ok,2026-11-25T11:43:22+00:00
-ta:g187860-d529259,super_com,,22855,Steinach Townhouse Meran,46.67093,11.1675,0.66,0.258,not found,2026-12-14T21:54:10+00:00
+ta:g187860-d529259,super_com,,22855,Residence Diana,46.67024,11.171442,0.43,0.261,not found,2026-12-28T01:28:45+00:00
 ta:g187860-d600713,super_com,W3oBng8W,22855|hotel-therme-meran-terme-merano-merano,Hotel Therme Meran - Terme Merano,46.6694,11.161942,0.04,0.667,ok,2026-12-23T09:47:51+00:00
 ta:g187861-d19101497,super_com,G6RLNrKG,79676|be-place-trent,Be Place,46.0752,11.137282,0.0,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g187861-d557205,super_com,klPKvaqW,79676|hotel-garni-venezia-trent,Hotel Garni Venezia,46.06781,11.121261,0.0,1.0,ok,2026-11-25T11:43:22+00:00
@@ -6029,7 +6029,7 @@ ta:g194697-d529976,super_com,MjKzNvlO,48939|genzianella-bormio,Genzianella,46.46
 ta:g194697-d619087,super_com,EW052Lal,48939|hotel-baita-dei-pini-bormio,Hotel Baita Dei Pini,46.46436,10.37273,0.13,1.0,ok,2026-11-25T15:34:24+00:00
 ta:g194697-d646774,super_com,,48939,Hotel Baita Dei Pini,46.46436,10.37273,0.08,0.417,not found,2026-12-23T09:47:51+00:00
 ta:g194703-d1161956,super_com,,22854,Santre Dolomythic Home,46.697517,11.676851,1.61,0.296,not found,2026-12-23T05:57:19+00:00
-ta:g194703-d2284073,super_com,,22854,Hotel Pupp,46.71915,11.656322,0.0,0.133,not found,2026-12-14T21:54:10+00:00
+ta:g194703-d2284073,super_com,,22854,Cityhotel Tallero,46.71894,11.65622,0.03,0.222,not found,2026-12-28T01:28:45+00:00
 ta:g194703-d23850786,super_com,jRB63oqj,22854|santre-dolomythic-home-bressanone,Santre Dolomythic Home,46.697517,11.676851,0.26,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g194703-d4374747,super_com,RjbK3MNG,22854|tourist-hotel-brixen,Tourist Hotel,46.71923,11.651114,0.02,1.0,ok,2026-12-23T05:57:19+00:00
 ta:g194708-d529639,super_com,,19158,Hotel La Barcarola,42.74489,10.233281,0.6,0.091,not found,2026-12-23T09:47:51+00:00
@@ -6179,7 +6179,7 @@ ta:g194878-d13516164,super_com,,50862,Hotel Susy,44.0072,12.65248,0.11,0.0,not f
 ta:g194878-d14196988,super_com,,50862,Hotel Mediterraneo,44.003223,12.661861,0.1,0.261,not found,2026-12-23T09:47:51+00:00
 ta:g194878-d17760908,super_com,NWEgXDjY,50862|the-promenade-luxury-wellness-hotel-riccione,The Promenade Luxury Wellness Hotel,44.000507,12.664724,0.01,1.0,ok,2026-11-25T11:43:22+00:00
 ta:g194878-d2101307,super_com,,50862,Christian Hotel,44.015285,12.64216,0.21,0.235,not found,2026-12-23T09:47:51+00:00
-ta:g194878-d24089215,super_com,,50862,Nero d'Avorio Aparthotel & SPA,44.02371,12.624148,0.63,0.261,not found,2026-12-14T21:54:10+00:00
+ta:g194878-d24089215,super_com,,50862,Hotel Mimosa,44.01777,12.639368,0.8,0.258,not found,2026-12-28T01:28:45+00:00
 ta:g194878-d469540,super_com,Pjmqv4jg,50862|hotel-augustus-riccione,Hotel Augustus,43.999187,12.661284,0.03,0.667,ok,2026-11-25T11:43:22+00:00
 ta:g194878-d505100,super_com,,50862,Hotel Ivana,43.98426,12.687419,0.68,0.316,not found,2026-12-23T09:47:51+00:00
 ta:g194878-d567287,super_com,YjBQNglp,50862|hotel-nautico-riccione,Hotel Nautico,44.006172,12.656708,0.03,0.636,ok,2026-11-25T11:43:22+00:00
@@ -6237,14 +6237,14 @@ ta:g194928-d1068730,super_com,RG6JK03G,72862|hotel-rojan-sulmona,Hotel Rojan,42.
 ta:g194928-d1893325,super_com,,72862,Stella CasaBono (B&B),42.04813,13.9245,0.15,0.435,not found,2026-12-23T02:05:33+00:00
 ta:g194928-d3228276,super_com,Nj9Jx0xG,72862|b-b-il-marchese-del-grillo-sulmona,B&B Il Marchese Del Grillo,42.04832,13.9222,0.0,1.0,ok,2026-11-25T04:01:32+00:00
 ta:g194930-d3200664,super_com,,51848,Lumia Hotel,42.00151,14.996853,0.09,0.19,not found,2026-12-23T05:57:19+00:00
-ta:g194933-d1189731,super_com,,22858,Residence Passerhaus,46.685677,11.181405,1.29,0.286,not found,2026-12-14T21:54:10+00:00
+ta:g194933-d1189731,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,1.06,0.217,not found,2026-12-28T01:28:45+00:00
 ta:g194933-d1370749,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,1.43,0.211,not found,2026-12-23T09:47:51+00:00
 ta:g194933-d1414971,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.49,0.222,not found,2026-12-23T09:47:51+00:00
 ta:g194933-d1500149,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.61,0.205,not found,2026-12-22T06:51:05+00:00
 ta:g194933-d1594133,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,1.87,0.205,not found,2026-12-23T09:47:51+00:00
 ta:g194933-d529709,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.03,0.208,not found,2026-12-23T09:47:51+00:00
-ta:g194933-d529712,super_com,,22858,Guesthouse diWINE,46.67372,11.1557,1.47,0.231,not found,2026-12-14T21:54:10+00:00
-ta:g194933-d529713,super_com,,22858,Residence Passerhaus,46.685677,11.181405,1.31,0.286,not found,2026-12-14T21:54:10+00:00
+ta:g194933-d529712,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.49,0.25,not found,2026-12-28T01:28:45+00:00
+ta:g194933-d529713,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.84,0.256,not found,2026-12-28T01:28:45+00:00
 ta:g194933-d572328,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.38,0.244,not found,2026-12-23T09:47:51+00:00
 ta:g194933-d676711,super_com,,22858,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.1,0.162,not found,2026-12-23T09:47:51+00:00
 ta:g194933-d7274286,super_com,RG6Ygxkj,22858|somvita-suites-restaurant-somvino-tirolo,SomVita Suites Restaurant SomVino,46.683403,11.160469,0.01,0.605,ok,2026-11-25T11:43:22+00:00
@@ -6321,7 +6321,7 @@ ta:g2059497-d2188889,super_com,,19153,Il Mirto,42.793743,10.11735,3.82,0.308,not
 ta:g207359-d1379872,super_com,,98245,Village Igloo Morzine Avoriaz,46.188297,6.774705,1.8,0.316,not found,2026-12-23T02:05:33+00:00
 ta:g207359-d1400983,super_com,,98245,Hotel & Spa Le Dahu,46.18372,6.7075,0.86,0.125,not found,2026-12-23T02:05:33+00:00
 ta:g207359-d1958878,super_com,,98245,Les Mazots Des Fees,46.192318,6.686485,0.09,0.3,not found,2026-12-23T02:05:33+00:00
-ta:g207359-d1974095,super_com,,98245,Hotel Rhodos Morzine,46.17889,6.708435,1.19,0.154,not found,2026-12-14T02:40:04+00:00
+ta:g207359-d1974095,super_com,,98245,Hotel Neve,46.18615,6.697867,0.12,0.118,not found,2026-12-28T01:28:45+00:00
 ta:g207359-d2162016,super_com,,98276,Les Mazots Des Fees,46.192318,6.686485,1.15,0.36,not found,2026-12-23T02:05:33+00:00
 ta:g207359-d498391,super_com,,98245,Hotel & Spa Le Dahu,46.18372,6.7075,0.68,0.231,not found,2026-12-23T02:05:33+00:00
 ta:g207359-d500731,super_com,,98245,Hotel & Spa Le Dahu,46.18372,6.7075,0.61,0.316,not found,2026-12-23T02:05:33+00:00
@@ -6697,7 +6697,7 @@ ta:g641748-d566027,super_com,RjbdNzAW,99569|hotel-der-wiesenhof-eben-am-achensee
 ta:g641748-d774934,super_com,1G4V3q3l,99569|sonnenhof-genusshotel-appartements-eben-am-achensee,Sonnenhof Genusshotel & Appartements,47.440063,11.689449,0.03,1.0,ok,2026-11-24T16:05:42+00:00
 ta:g641749-d638536,super_com,xWe5yyW1,53841|hotel-strasserwirt-ansitz-zu-tirol-strassen,Hotel Strasserwirt Ansitz Zu Tirol,46.7503,12.485341,0.0,1.0,ok,2026-11-24T16:05:42+00:00
 ta:g641751-d1371216,super_com,,99594,Hotel Tirolerhof,47.16048,11.736228,0.11,0.316,not found,2026-12-22T03:00:10+00:00
-ta:g641751-d1566846,super_com,,99594,Kinder- & Gletscherhotel Hintertuxerhof,47.110107,11.675722,0.34,0.204,not found,2026-12-14T21:54:10+00:00
+ta:g641751-d1566846,super_com,,99594,Thermal Badhotel Kirchler,47.114193,11.681662,0.96,0.368,not found,2026-12-28T01:28:45+00:00
 ta:g641751-d1735722,super_com,,99594,Aparthotel Dorfplatzl,47.16238,11.744975,0.12,0.27,not found,2026-12-22T03:00:10+00:00
 ta:g641751-d1744344,super_com,PjmLwDBl,99594|alpinhotel-berghaus-tux,Alpinhotel Berghaus,47.126606,11.696247,0.04,1.0,ok,2026-12-08T04:18:15+00:00
 ta:g641751-d2456419,super_com,,99594,Hotel Tirolerhof,47.16048,11.736228,1.09,0.429,not found,2026-12-22T03:00:10+00:00
