@@ -1,7 +1,9 @@
-09:11:36 20 searches, 224 hotel-nights priced
-09:12:43 40 searches, 237 hotel-nights priced
-09:13:28 60 searches, 253 hotel-nights priced
-09:13:51 area 43120 2027-09-23: Error: recommender.getUnauthMapView HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"d
-09:14:29 83 searches, 277 hotel-nights priced
-09:15:21 103 searches, 314 hotel-nights priced
-09:16:01 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 336, 'available': 336, 'errors': 1, 'stored_nights': 2814, 'ids_coverage': '642/1500'}
+13:01:14 id Grand Park Hotel Rovinj: not found Gqew9O0G Sunset Residence Rovinj 0.29 km (53 hotels in the area)
+13:01:14 id Hotel Centrale: not found EW23omol Hotel Nuova Flavia 0.42 km (7 hotels in the area)
+13:02:09 22 searches, 34 hotel-nights priced
+13:02:46 42 searches, 51 hotel-nights priced
+13:03:37 62 searches, 63 hotel-nights priced
+13:04:12 82 searches, 74 hotel-nights priced
+13:04:48 102 searches, 77 hotel-nights priced
+13:05:37 122 searches, 89 hotel-nights priced
+13:05:39 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 89, 'available': 89, 'errors': 0, 'stored_nights': 2567, 'ids_coverage': '641/1500'}
