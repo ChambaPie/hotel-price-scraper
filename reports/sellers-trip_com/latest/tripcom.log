@@ -1,10 +1,4 @@
-21:37:57 Suitenhotel Panorama Ski Lodge 2027-02-26: not in the answer ([])
-21:38:19 Suitenhotel Panorama Ski Lodge 2027-08-27: not in the answer ([])
-21:39:04 Das-Schmidt Privathotel 2027-01-05: not in the answer ([])
-21:42:17 Hotel Stefanie - Vienna's Olde 2027-11-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
-21:43:43 Hotel Capricorno 2027-05-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=651
-22:07:59 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 144, 'priced': 79, 'available': 54, 'errors': 2, 'missing': 65, 'stored_nights': 1237, 'ids_coverage': '1268/1500'}
+01:28:47 FonteAntica Agriturismo 2027-05-17: not in the answer ([])
+01:29:09 FonteAntica Agriturismo 2027-11-15: not in the answer ([])
+01:29:32 Viverenumana 2027-05-17: not in the answer ([])
+01:59:11 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 130, 'priced': 54, 'available': 24, 'errors': 0, 'missing': 76, 'stored_nights': 1208, 'ids_coverage': '1268/1500'}
