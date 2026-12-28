@@ -1,7 +1,7 @@
-05:20:04 20 searches, 94 hotel-nights priced
-05:20:53 40 searches, 141 hotel-nights priced
-05:21:41 60 searches, 170 hotel-nights priced
-05:22:15 80 searches, 181 hotel-nights priced
-05:22:54 100 searches, 194 hotel-nights priced
-05:23:50 120 searches, 355 hotel-nights priced
-05:23:54 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 355, 'available': 355, 'errors': 0, 'stored_nights': 2833, 'ids_coverage': '642/1500'}
+09:11:36 20 searches, 224 hotel-nights priced
+09:12:43 40 searches, 237 hotel-nights priced
+09:13:28 60 searches, 253 hotel-nights priced
+09:13:51 area 43120 2027-09-23: Error: recommender.getUnauthMapView HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"d
+09:14:29 83 searches, 277 hotel-nights priced
+09:15:21 103 searches, 314 hotel-nights priced
+09:16:01 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 336, 'available': 336, 'errors': 1, 'stored_nights': 2814, 'ids_coverage': '642/1500'}
