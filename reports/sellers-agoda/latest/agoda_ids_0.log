@@ -1,6 +1,1 @@
-13:26:40 Grand Park Hotel Rovinj Rovinj: Locator.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("[data-selenium='autosugg
-13:27:01 id Grand Park Hotel Rovinj: ok 6542866 Grand Park Hotel Rovinj by Mai 0.05 km
-13:27:03 id Hotel Centrale: ok 1211920 Hotel Centrale 0.02 km
-13:27:05 agoda: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '1129/1500'}
+17:16:44 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '1129/1500'}
