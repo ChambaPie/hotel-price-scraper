@@ -1,24 +1,23 @@
-13:00:52 id Grand Park Hotel Rovinj: not found 6526 Grand Park Hotel Rovinj by Mai 0.64 km
-13:00:53 id Hotel Centrale: ok 21278510 Hotel Centrale 0.15 km
-13:01:25 20 searches, 33 hotel-nights priced
-13:01:56 40 searches, 65 hotel-nights priced
-13:02:26 60 searches, 102 hotel-nights priced
-13:03:06 80 searches, 698 hotel-nights priced
-13:03:42 100 searches, 1281 hotel-nights priced
-13:04:17 120 searches, 1846 hotel-nights priced
-13:04:51 140 searches, 2428 hotel-nights priced
-13:05:24 160 searches, 2596 hotel-nights priced
-13:05:56 180 searches, 3042 hotel-nights priced
-13:06:28 200 searches, 3494 hotel-nights priced
-13:06:59 220 searches, 3929 hotel-nights priced
-13:07:31 240 searches, 4211 hotel-nights priced
-13:08:02 260 searches, 4248 hotel-nights priced
-13:08:35 280 searches, 4322 hotel-nights priced
-13:09:09 300 searches, 4359 hotel-nights priced
-13:09:40 320 searches, 4495 hotel-nights priced
-13:10:12 340 searches, 4550 hotel-nights priced
-13:10:53 360 searches, 4693 hotel-nights priced
-13:11:30 380 searches, 4972 hotel-nights priced
-13:12:01 400 searches, 5052 hotel-nights priced
-13:12:32 420 searches, 5100 hotel-nights priced
-13:12:52 edreams: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 431, 'priced': 5121, 'available': 5121, 'errors': 0, 'stored_nights': 38028, 'ids_coverage': '835/1500'}
+16:52:18 20 searches, 70 hotel-nights priced
+16:52:48 40 searches, 108 hotel-nights priced
+16:53:21 60 searches, 189 hotel-nights priced
+16:53:55 80 searches, 253 hotel-nights priced
+16:54:29 100 searches, 358 hotel-nights priced
+16:55:03 120 searches, 437 hotel-nights priced
+16:55:45 140 searches, 573 hotel-nights priced
+16:56:23 160 searches, 684 hotel-nights priced
+16:56:58 180 searches, 771 hotel-nights priced
+16:57:32 200 searches, 880 hotel-nights priced
+16:58:03 220 searches, 952 hotel-nights priced
+16:58:48 240 searches, 1140 hotel-nights priced
+16:59:29 260 searches, 1224 hotel-nights priced
+17:00:11 280 searches, 1394 hotel-nights priced
+17:00:48 300 searches, 1524 hotel-nights priced
+17:01:25 320 searches, 1582 hotel-nights priced
+17:02:01 340 searches, 1673 hotel-nights priced
+17:02:36 360 searches, 1793 hotel-nights priced
+17:03:10 380 searches, 1846 hotel-nights priced
+17:03:43 400 searches, 1883 hotel-nights priced
+17:04:16 420 searches, 1997 hotel-nights priced
+17:04:48 440 searches, 2071 hotel-nights priced
+17:05:09 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 448, 'priced': 2128, 'available': 2128, 'errors': 0, 'stored_nights': 37482, 'ids_coverage': '835/1500'}
