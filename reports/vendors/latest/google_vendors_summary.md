@@ -1,6 +1,6 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 2 of 2 due (1 with a list of sellers); coverage 510/1500; official site listed for 270, website address known for 711.
+Checked 0 of 0 due (0 with a list of sellers); coverage 510/1500; official site listed for 270, website address known for 711.
 
 | vendor | hotels |
 |---|---|
@@ -86,10 +86,10 @@ Checked 2 of 2 due (1 with a list of sellers); coverage 510/1500; official site 
 | Slevomat.cz | 1 |
 | Zlavomat.sk | 1 |
 | Szallas.hu | 1 |
+| Travelminit.ro | 1 |
 | Kurzwego.de Mehr als eine Übernachtung | 1 |
 | Terra The Magic Place | 1 |
 | Travelcircus | 1 |
-| Travelminit.ro | 1 |
 
 Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
