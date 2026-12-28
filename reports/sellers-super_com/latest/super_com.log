@@ -1,7 +1,15 @@
-21:38:07 20 searches, 7 hotel-nights priced
-21:38:55 40 searches, 21 hotel-nights priced
-21:39:38 60 searches, 38 hotel-nights priced
-21:40:19 80 searches, 47 hotel-nights priced
-21:41:02 100 searches, 69 hotel-nights priced
-21:41:46 120 searches, 86 hotel-nights priced
-21:41:49 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 86, 'available': 86, 'errors': 0, 'stored_nights': 2569, 'ids_coverage': '642/1500'}
+01:28:52 id VALARA Alpine Art Hotel: not found 0GqMBakG Thermal Badhotel Kirchler 0.96 km (5 hotels in the area)
+01:28:52 id Chalet Aux Joux: not found VGJ6Jm4G Hotel Neve 0.12 km (14 hotels in the area)
+01:28:52 id Soley Suites: not found PlOngR1W Cityhotel Tallero 0.03 km (44 hotels in the area)
+01:28:52 id Club Family Hotel Riccione Village: not found WeV95kdl Hotel Mimosa 0.8 km (74 hotels in the area)
+01:29:06 id Hotel Villa Irma: not found jxvp11JW Residence Diana 0.43 km (49 hotels in the area)
+01:29:06 id Feel good Resort Johannis: not found RG6Ygxkj SomVita Suites Restaurant SomV 1.06 km (27 hotels in the area)
+01:29:06 id Golserhof: not found RG6Ygxkj SomVita Suites Restaurant SomV 0.84 km (27 hotels in the area)
+01:29:06 id Spa & Relax Hotel Erika: not found RG6Ygxkj SomVita Suites Restaurant SomV 0.49 km (27 hotels in the area)
+01:29:19 20 searches, 6 hotel-nights priced
+01:29:52 40 searches, 18 hotel-nights priced
+01:30:46 60 searches, 35 hotel-nights priced
+01:31:36 80 searches, 41 hotel-nights priced
+01:32:28 100 searches, 58 hotel-nights priced
+01:33:03 120 searches, 70 hotel-nights priced
+01:33:30 super.com: {'ids_due': 8, 'ids_found': 0, 'ids_missed': 8, 'calls': 128, 'priced': 149, 'available': 149, 'errors': 0, 'stored_nights': 2627, 'ids_coverage': '642/1500'}
