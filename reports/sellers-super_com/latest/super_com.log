@@ -1,9 +1,7 @@
-13:01:14 id Grand Park Hotel Rovinj: not found Gqew9O0G Sunset Residence Rovinj 0.29 km (53 hotels in the area)
-13:01:14 id Hotel Centrale: not found EW23omol Hotel Nuova Flavia 0.42 km (7 hotels in the area)
-13:02:09 22 searches, 34 hotel-nights priced
-13:02:46 42 searches, 51 hotel-nights priced
-13:03:37 62 searches, 63 hotel-nights priced
-13:04:12 82 searches, 74 hotel-nights priced
-13:04:48 102 searches, 77 hotel-nights priced
-13:05:37 122 searches, 89 hotel-nights priced
-13:05:39 super.com: {'ids_due': 2, 'ids_found': 0, 'ids_missed': 2, 'calls': 122, 'priced': 89, 'available': 89, 'errors': 0, 'stored_nights': 2567, 'ids_coverage': '641/1500'}
+16:52:47 20 searches, 25 hotel-nights priced
+16:53:35 40 searches, 38 hotel-nights priced
+16:54:15 60 searches, 53 hotel-nights priced
+16:54:53 80 searches, 74 hotel-nights priced
+16:55:46 100 searches, 91 hotel-nights priced
+16:56:32 120 searches, 105 hotel-nights priced
+16:56:36 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 105, 'available': 105, 'errors': 0, 'stored_nights': 2583, 'ids_coverage': '641/1500'}
