@@ -1,8 +1,18 @@
-09:01:07   overpass attempt 1 via overpass-api.de failed after 0s: HTTP Error 502: Bad Gateway
-09:01:28 tile (40.463, 17.8806, 42.463, 19.8806): 3 properties, 34277 feature points
+09:47:04 tile (44.463, 11.8806, 46.463, 13.8806): 4061 properties, 15239 feature points
+09:47:17 tile (44.463, 13.8806, 46.463, 15.8806): 2754 properties, 52702 feature points
+09:47:29 tile (46.463, 11.8806, 48.463, 13.8806): 7185 properties, 17460 feature points
+09:47:39 tile (46.463, 13.8806, 48.463, 15.8806): 1922 properties, 6605 feature points
+09:47:51 tile (44.463, 9.8806, 46.463, 11.8806): 5781 properties, 15315 feature points
+09:48:02 tile (44.463, 15.8806, 46.463, 17.8806): 774 properties, 3951 feature points
+09:48:13 tile (42.463, 11.8806, 44.463, 13.8806): 6466 properties, 7023 feature points
+09:48:27 tile (42.463, 13.8806, 44.463, 15.8806): 1578 properties, 37828 feature points
+09:48:40 tile (46.463, 9.8806, 48.463, 11.8806): 8519 properties, 22452 feature points
+09:48:52 tile (46.463, 15.8806, 48.463, 17.8806): 2698 properties, 13145 feature points
+09:49:02 tile (42.463, 9.8806, 44.463, 11.8806): 5575 properties, 26775 feature points
+09:49:14 tile (42.463, 15.8806, 44.463, 17.8806): 2891 properties, 40095 feature points
 ## Landscape tags
 
-Tiles this run: 1; never processed: 0. Elevations: 99282 of 99826.
+Tiles this run: 12; never processed: 0. Elevations: 99852 of 100401.
 
-Tags: city 26127, beach 22977, mountain 22245, countryside 21164, sea 18373, ski 16531,  14118, lake 7270
+Tags: city 30791, beach 27058, countryside 25731, mountain 23375, sea 20675, ski 18809, lake 9178,  1131
 
