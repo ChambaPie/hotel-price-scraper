@@ -1,2 +1,4 @@
-09:09:51 took HRS's own hotel search from its results page
-09:20:24 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6114, 'available': 1334, 'errors': 0, 'stored_nights': 95300, 'ids_coverage': '943/1500'}
+13:00:59 id Grand Park Hotel Rovinj: ok 1072290 Grand Park Hotel Rovinj 0.03 km
+13:01:00 id Hotel Centrale: ok 1153551 Hotel Centrale 0.02 km
+13:01:02 took HRS's own hotel search from its results page
+13:13:55 hrs: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 246, 'priced': 6126, 'available': 1332, 'errors': 0, 'stored_nights': 95312, 'ids_coverage': '943/1500'}
