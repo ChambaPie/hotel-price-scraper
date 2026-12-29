@@ -1,34 +1,34 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 51 of 51 due (2 with a list of sellers); coverage 515/1500; official site listed for 270, website address known for 718.
+Checked 2 of 2 due (1 with a list of sellers); coverage 516/1500; official site listed for 271, website address known for 719.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 433 |
-| Priceline | 317 |
-| Hotels.com | 313 |
-| Official site | 270 |
-| Expedia | 265 |
-| Bluepillow.com | 237 |
-| Etrip.net | 233 |
+| Booking.com | 434 |
+| Priceline | 318 |
+| Hotels.com | 314 |
+| Official site | 271 |
+| Expedia | 266 |
+| Bluepillow.com | 238 |
+| Etrip.net | 234 |
 | Vio.com | 232 |
-| goseek.com | 228 |
-| Agoda | 221 |
-| Super.com | 210 |
+| goseek.com | 229 |
+| Agoda | 222 |
+| Super.com | 211 |
 | Trip.com | 201 |
-| Travelocity.com | 199 |
-| dealbase.com | 174 |
+| Travelocity.com | 200 |
+| dealbase.com | 175 |
 | Reserving | 166 |
 | Tripening Hotels | 160 |
-| eDreams | 156 |
-| CheapTickets.com | 153 |
-| Orbitz.com | 150 |
+| eDreams | 157 |
+| CheapTickets.com | 154 |
+| Orbitz.com | 151 |
 | Wego.com | 146 |
 | Tripadvisor.com | 127 |
 | Qantas Hotels | 117 |
 | trivago DEALS | 113 |
 | Evendo | 92 |
-| Traveluro | 84 |
+| Traveluro | 85 |
 | TravelUp | 84 |
 | Catchit.com | 73 |
 | Clicktrip.com | 67 |
@@ -96,7 +96,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=deals.tripening.com | 88 |
-| Visit site=bluepillow.com | 63 |
+| Visit site=bluepillow.com | 64 |
 | Visit site=deals.etrip.net | 42 |
 | Visit site=cheaptickets.com | 34 |
 | Visit site=accommodation.edreams.net | 28 |
