@@ -1,2 +1,4 @@
-08:15:08 took HRS's own hotel search from its results page
-08:24:57 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6126, 'available': 1350, 'errors': 0, 'stored_nights': 90322, 'ids_coverage': '943/1500'}
+12:05:52 id Ausonia Hungaria: ok 32407 Ausonia Hungaria Wellness Life 0.01 km
+12:05:56 id Hotel et Spa du Castellet: not found 168773 Castello Di Carimate Hotel Spa 379.66 km
+12:05:58 took HRS's own hotel search from its results page
+12:16:21 hrs: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 246, 'priced': 6132, 'available': 1335, 'errors': 0, 'stored_nights': 95318, 'ids_coverage': '943/1500'}
