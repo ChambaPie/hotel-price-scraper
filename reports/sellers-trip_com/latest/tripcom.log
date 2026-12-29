@@ -1,4 +1,8 @@
-20:42:42 RockyPop Flaine Hotel & Spa 2027-07-16: not in the answer ([])
-20:43:03 Abbadia San Giorgio 2027-04-13: not in the answer ([])
-20:43:25 Abbadia San Giorgio 2027-10-12: not in the answer ([])
-21:12:22 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 132, 'priced': 58, 'available': 24, 'errors': 0, 'missing': 74, 'stored_nights': 1212, 'ids_coverage': '1268/1500'}
+00:33:30 id Chalet Blanche: not found 2133661 Chalet Hôtel le Prieuré & Spa 0.65 km
+00:33:52 Hotel Gesser 2027-05-10: not in the answer ([])
+00:34:14 Hotel Gesser 2027-11-08: not in the answer ([])
+00:34:36 Stock Resort 2027-02-04: not in the answer ([])
+00:53:56 Wellness Hotel Chopok 2027-01-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=954
+01:04:12 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 115, 'priced': 39, 'available': 19, 'errors': 1, 'missing': 76, 'stored_nights': 1192, 'ids_coverage': '1268/1500'}
