@@ -1,2 +1,3 @@
-20:42:25 took HRS's own hotel search from its results page
-20:52:36 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6126, 'available': 1332, 'errors': 0, 'stored_nights': 95312, 'ids_coverage': '943/1500'}
+00:33:13 id Chalet Blanche: not found 967319 Chalet Pele 0.31 km
+00:33:16 took HRS's own hotel search from its results page
+00:43:10 hrs: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 246, 'priced': 6126, 'available': 1376, 'errors': 0, 'stored_nights': 92596, 'ids_coverage': '943/1500'}
