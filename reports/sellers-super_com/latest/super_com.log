@@ -1,9 +1,7 @@
-12:05:58 id Ausonia Hungaria: not found RjbdRMmW Hotel Cristallo 0.03 km (624 hotels in the area)
-12:05:58 id Hotel et Spa du Castellet: ok EW2gzxbl Hotel & Spa Du Castellet 0.03 km (7 hotels in the area)
-12:06:34 22 searches, 11 hotel-nights priced
-12:07:17 42 searches, 18 hotel-nights priced
-12:08:03 62 searches, 34 hotel-nights priced
-12:08:56 82 searches, 59 hotel-nights priced
-12:09:34 102 searches, 76 hotel-nights priced
-12:10:13 122 searches, 92 hotel-nights priced
-12:10:16 super.com: {'ids_due': 2, 'ids_found': 1, 'ids_missed': 1, 'calls': 122, 'priced': 92, 'available': 92, 'errors': 0, 'stored_nights': 2556, 'ids_coverage': '641/1500'}
+15:57:59 20 searches, 11 hotel-nights priced
+15:59:02 40 searches, 18 hotel-nights priced
+15:59:55 60 searches, 34 hotel-nights priced
+16:01:00 80 searches, 62 hotel-nights priced
+16:01:54 100 searches, 79 hotel-nights priced
+16:02:59 120 searches, 96 hotel-nights priced
+16:03:03 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 96, 'available': 96, 'errors': 0, 'stored_nights': 2560, 'ids_coverage': '641/1500'}
