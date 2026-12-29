@@ -1,16 +1,4 @@
-04:24:36 Hotel Castello di Sinio 2027-01-26: not in the answer ([])
-04:24:59 Hotel Castello di Sinio 2027-07-27: not in the answer ([])
-04:25:21 Cascina Sant'Eufemia 2027-06-21: not in the answer ([])
-04:32:22 La Rosa Gialla Bio Apartments  2027-08-01: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=649
-04:38:01 Bellafiora Affittacamere 2027-02-09: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=319
-04:46:59 La Val Hotel & Spa 2027-01-13: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=398
-04:50:56 Hôtel le Griffon d'Or 2027-06-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=227
-04:54:54 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 102, 'priced': 37, 'available': 17, 'errors': 4, 'missing': 65, 'stored_nights': 1190, 'ids_coverage': '1268/1500'}
+08:15:56 B&B Orsini 46 2027-05-14: not in the answer ([])
+08:16:18 B&B Orsini 46 2027-11-12: not in the answer ([])
+08:16:40 319 Al Duomo 2027-05-19: not in the answer ([])
+08:45:54 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 174, 'priced': 107, 'available': 64, 'errors': 0, 'missing': 67, 'stored_nights': 1260, 'ids_coverage': '1268/1500'}
