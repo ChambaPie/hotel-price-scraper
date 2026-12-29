@@ -1,4 +1,4 @@
-## Coverage: 3973 of 5931 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3974 of 5931 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -33,7 +33,6 @@
 | Cannes | FR | 5 |
 | Porec | HR | 5 |
 | Bibione | IT | 5 |
-| Venezia | IT | 5 |
 | Rifiano | IT | 5 |
 | Florence | IT | 5 |
 | Krakow | PL | 5 |
@@ -42,3 +41,4 @@
 | Sölden | AT | 4 |
 | Ischgl | AT | 4 |
 | St. Anton am Arlberg | AT | 4 |
+| Zürich | CH | 4 |
