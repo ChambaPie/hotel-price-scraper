@@ -1,23 +1,23 @@
-20:42:51 20 searches, 87 hotel-nights priced
-20:43:23 40 searches, 197 hotel-nights priced
-20:43:55 60 searches, 316 hotel-nights priced
-20:44:31 80 searches, 457 hotel-nights priced
-20:45:05 100 searches, 583 hotel-nights priced
-20:45:35 120 searches, 696 hotel-nights priced
-20:46:10 140 searches, 830 hotel-nights priced
-20:46:43 160 searches, 879 hotel-nights priced
-20:47:13 180 searches, 964 hotel-nights priced
-20:47:52 200 searches, 1110 hotel-nights priced
-20:48:27 220 searches, 1221 hotel-nights priced
-20:49:05 240 searches, 1364 hotel-nights priced
-20:49:39 260 searches, 1451 hotel-nights priced
-20:50:11 280 searches, 1521 hotel-nights priced
-20:50:47 300 searches, 1585 hotel-nights priced
-20:51:25 320 searches, 1621 hotel-nights priced
-20:52:20 340 searches, 1885 hotel-nights priced
-20:53:11 360 searches, 2151 hotel-nights priced
-20:54:04 380 searches, 2347 hotel-nights priced
-20:54:57 400 searches, 2605 hotel-nights priced
-20:55:53 420 searches, 2864 hotel-nights priced
-20:56:57 440 searches, 3387 hotel-nights priced
-20:57:27 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 446, 'priced': 3549, 'available': 3549, 'errors': 0, 'stored_nights': 38292, 'ids_coverage': '835/1500'}
+00:33:31 id Chalet Blanche: not found 9247963 Chalet Hôtel Aiguille Blanche 30.97 km
+00:34:33 20 searches, 495 hotel-nights priced
+00:35:33 40 searches, 1011 hotel-nights priced
+00:36:34 60 searches, 1489 hotel-nights priced
+00:37:34 80 searches, 2025 hotel-nights priced
+00:38:36 100 searches, 2542 hotel-nights priced
+00:39:18 120 searches, 2731 hotel-nights priced
+00:39:53 140 searches, 2812 hotel-nights priced
+00:40:27 160 searches, 2877 hotel-nights priced
+00:41:03 180 searches, 3018 hotel-nights priced
+00:41:47 200 searches, 3217 hotel-nights priced
+00:42:33 220 searches, 3463 hotel-nights priced
+00:43:06 240 searches, 3543 hotel-nights priced
+00:43:36 260 searches, 3641 hotel-nights priced
+00:44:14 280 searches, 3921 hotel-nights priced
+00:44:50 300 searches, 4229 hotel-nights priced
+00:45:26 320 searches, 4487 hotel-nights priced
+00:46:03 340 searches, 4786 hotel-nights priced
+00:46:38 360 searches, 4975 hotel-nights priced
+00:47:19 380 searches, 5245 hotel-nights priced
+00:48:04 400 searches, 5661 hotel-nights priced
+00:48:47 420 searches, 6063 hotel-nights priced
+00:49:24 edreams: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 433, 'priced': 6340, 'available': 6340, 'errors': 0, 'stored_nights': 39976, 'ids_coverage': '835/1500'}
