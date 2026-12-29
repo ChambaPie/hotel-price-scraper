@@ -1,29 +1,29 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 510/1500; official site listed for 270, website address known for 711.
+Checked 147 of 198 due (3 with a list of sellers); coverage 513/1500; official site listed for 270, website address known for 713.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 429 |
-| Priceline | 314 |
+| Booking.com | 431 |
+| Priceline | 315 |
 | Hotels.com | 312 |
 | Official site | 270 |
 | Expedia | 264 |
-| Bluepillow.com | 234 |
-| Etrip.net | 229 |
-| Vio.com | 228 |
-| goseek.com | 225 |
-| Agoda | 218 |
+| Bluepillow.com | 235 |
+| Etrip.net | 231 |
+| Vio.com | 230 |
+| goseek.com | 226 |
+| Agoda | 219 |
 | Super.com | 210 |
 | Trip.com | 200 |
 | Travelocity.com | 198 |
-| dealbase.com | 172 |
+| dealbase.com | 173 |
 | Reserving | 166 |
-| Tripening Hotels | 157 |
+| Tripening Hotels | 158 |
 | eDreams | 155 |
 | CheapTickets.com | 153 |
 | Orbitz.com | 150 |
-| Wego.com | 144 |
+| Wego.com | 145 |
 | Tripadvisor.com | 125 |
 | Qantas Hotels | 116 |
 | trivago DEALS | 112 |
@@ -42,8 +42,8 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 510/1500; official site 
 | Expedia.ca | 49 |
 | Closest Hotel | 47 |
 | müv AI | 45 |
+| HolidayCheck.at | 43 |
 | Bluepillow.ca | 41 |
-| HolidayCheck.at | 41 |
 | ZenHotels.com | 37 |
 | Prestigia.com | 33 |
 | BusinessHotels.com | 30 |
@@ -96,15 +96,15 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=deals.tripening.com | 87 |
-| Visit site=bluepillow.com | 62 |
-| Visit site=deals.etrip.net | 41 |
+| Visit site=bluepillow.com | 63 |
+| Visit site=deals.etrip.net | 42 |
 | Visit site=cheaptickets.com | 34 |
 | Visit site=accommodation.edreams.net | 28 |
-| Visit site=deals.dealbase.com | 16 |
+| Visit site=deals.dealbase.com | 17 |
 | Visit site=h-en.reserving.com | 16 |
 | Visit site=evendo.com | 13 |
 | Visit site=clicktrip.com | 12 |
-| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 11 |
+| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 12 |
 | Visit site=hotelbookingzone.com | 10 |
 | Visit site=hotelscombined.com | 9 |
 | Visit site=hotelprive.net | 9 |
