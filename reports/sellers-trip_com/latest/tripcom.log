@@ -1,11 +1,4 @@
-12:05:49 id Ausonia Hungaria: ok 2956954 Ausonia Hungaria Wellness & Li 0.0 km
-12:06:21 Domus Alberti Bed & Breakfast 2027-08-30: not in the answer ([])
-12:06:44 Inn Urbe Colosseo 2027-03-04: not in the answer ([])
-12:07:06 Inn Urbe Colosseo 2027-09-02: not in the answer ([])
-12:09:11 Casa Eli Roma B&B 2027-03-23: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-12:21:03 Aqua Hotel 2027-02-14: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=142
-12:36:00 trip.com: {'ids_due': 1, 'ids_found': 1, 'ids_missed': 0, 'calls': 166, 'priced': 108, 'available': 71, 'errors': 2, 'missing': 58, 'stored_nights': 1261, 'ids_coverage': '1268/1500'}
+15:57:22 Domus Alberti Bed & Breakfast 2027-08-30: not in the answer ([])
+15:57:44 Inn Urbe Colosseo 2027-03-04: not in the answer ([])
+15:58:06 Inn Urbe Colosseo 2027-09-02: not in the answer ([])
+16:27:35 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 178, 'priced': 108, 'available': 91, 'errors': 0, 'missing': 70, 'stored_nights': 1261, 'ids_coverage': '1268/1500'}
