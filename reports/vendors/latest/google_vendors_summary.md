@@ -1,28 +1,28 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 168 of 300 due (15 with a list of sellers); coverage 520/1500; official site listed for 275, website address known for 724.
+Checked 136 of 136 due (2 with a list of sellers); coverage 522/1500; official site listed for 275, website address known for 724.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 438 |
-| Priceline | 318 |
-| Hotels.com | 315 |
+| Booking.com | 439 |
+| Priceline | 319 |
+| Hotels.com | 316 |
 | Official site | 275 |
-| Expedia | 267 |
-| Bluepillow.com | 245 |
-| Etrip.net | 236 |
-| Vio.com | 235 |
-| goseek.com | 232 |
+| Expedia | 268 |
+| Bluepillow.com | 247 |
+| Etrip.net | 237 |
+| Vio.com | 236 |
+| goseek.com | 233 |
 | Agoda | 225 |
 | Super.com | 208 |
-| Trip.com | 204 |
-| Travelocity.com | 202 |
+| Trip.com | 205 |
+| Travelocity.com | 203 |
 | dealbase.com | 175 |
 | Reserving | 168 |
-| Tripening Hotels | 165 |
-| eDreams | 158 |
-| CheapTickets.com | 156 |
-| Orbitz.com | 153 |
+| Tripening Hotels | 166 |
+| eDreams | 159 |
+| CheapTickets.com | 157 |
+| Orbitz.com | 154 |
 | Wego.com | 147 |
 | Tripadvisor.com | 132 |
 | Qantas Hotels | 118 |
@@ -96,9 +96,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | vendor = site | hotels |
 |---|---|
 | Visit site=deals.tripening.com | 92 |
-| Visit site=bluepillow.com | 67 |
+| Visit site=bluepillow.com | 68 |
 | Visit site=deals.etrip.net | 43 |
-| Visit site=cheaptickets.com | 35 |
+| Visit site=cheaptickets.com | 36 |
 | Visit site=accommodation.edreams.net | 27 |
 | Visit site=deals.dealbase.com | 17 |
 | Visit site=h-en.reserving.com | 16 |
