@@ -1,7 +1,8 @@
-23:38:58 20 searches, 16 hotel-nights priced
-23:39:30 40 searches, 25 hotel-nights priced
-23:40:07 60 searches, 45 hotel-nights priced
-23:40:41 80 searches, 62 hotel-nights priced
-23:41:07 100 searches, 69 hotel-nights priced
-23:41:43 120 searches, 85 hotel-nights priced
-23:41:46 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 85, 'available': 85, 'errors': 0, 'stored_nights': 2598, 'ids_coverage': '641/1500'}
+03:29:43 id Vitigliano Tuscan Relais & Spa: not found lVznx1Vl Torrione Apartment 1.77 km (20 hotels in the area)
+03:30:14 21 searches, 9 hotel-nights priced
+03:30:50 41 searches, 24 hotel-nights priced
+03:31:20 61 searches, 41 hotel-nights priced
+03:31:54 81 searches, 101 hotel-nights priced
+03:32:44 101 searches, 214 hotel-nights priced
+03:33:39 121 searches, 259 hotel-nights priced
+03:33:42 super.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 121, 'priced': 259, 'available': 259, 'errors': 0, 'stored_nights': 2752, 'ids_coverage': '641/1500'}
