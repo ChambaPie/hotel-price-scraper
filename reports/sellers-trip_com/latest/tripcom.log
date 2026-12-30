@@ -1,11 +1,4 @@
-03:29:30 id Chalet Aux Joux: not found 58036654 Chalet Sur les Monts Morzine 1.89 km
-03:29:57 Hotel Resmairhof 2027-01-13: not in the answer ([])
-03:30:19 Hotel Resmairhof 2027-07-14: not in the answer ([])
-03:30:45 Hotel Hohenwart 2027-12-23: not in the answer ([])
-03:47:50 Hotel Sonnbichl 2027-02-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
-03:49:59 Hotel Gartner 2027-06-12: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
-04:00:02 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 96, 'priced': 23, 'available': 9, 'errors': 2, 'missing': 73, 'stored_nights': 1352, 'ids_coverage': '1268/1500'}
+07:22:09 Maximilian Hotel 2027-11-30: not in the answer ([])
+07:23:31 Clementin 2027-12-22: not in the answer ([])
+07:24:52 Aparthotel City 5 2027-01-15: not in the answer ([])
+07:50:59 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 270, 'priced': 214, 'available': 158, 'errors': 0, 'missing': 56, 'stored_nights': 1543, 'ids_coverage': '1268/1500'}
