@@ -1,8 +1,8 @@
 ## Google ratings
 
-- due: 144
-- checked: 135
-- found: 77
-- also_filled: 17
+- due: 176
+- checked: 129
+- found: 118
+- also_filled: 22
 - errors: 0
-- coverage: 1142/1500
+- coverage: 1136/1500

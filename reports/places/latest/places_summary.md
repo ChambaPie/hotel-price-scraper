@@ -1,5 +1,5 @@
 ## Type of place
 
-Processed 1 of 1 due from 1 OpenStreetMap extracts (629 MB, 0 failed); coverage 1500/1500.
+Processed 5 of 5 due from 2 OpenStreetMap extracts (1057 MB, 0 failed); coverage 1500/1500.
 
-Tags: mountain 547, city 497, vineyards 427, ski 383, beach 358, old_town 354, major_city 314, sea 278, countryside 213, thermal 140, lake 137
+Tags: mountain 543, city 500, vineyards 429, ski 377, beach 361, old_town 357, major_city 316, sea 279, countryside 213, thermal 138, lake 136
