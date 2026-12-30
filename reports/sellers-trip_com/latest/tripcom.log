@@ -1,4 +1,10 @@
-19:48:49 IQ Hotel Firenze 2027-08-23: not in the answer ([])
-19:49:40 Fiorenza B&B 2027-06-21: not in the answer ([])
-19:50:02 Fiorenza B&B 2027-12-20: not in the answer ([])
-20:18:36 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 238, 'priced': 179, 'available': 123, 'errors': 0, 'missing': 59, 'stored_nights': 1332, 'ids_coverage': '1268/1500'}
+23:38:43 Hotel Fischer 2027-03-08: not in the answer ([])
+23:39:05 Hotel Fischer 2027-09-06: not in the answer ([])
+23:39:27 Soley Suites - Adults Only 2027-05-05: not in the answer ([])
+23:44:28 A Corte 2027-08-10: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=945
+23:45:54 Hotel Gambrinus Mare 2027-04-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=363
+00:08:29 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 25, 'available': 9, 'errors': 2, 'missing': 73, 'stored_nights': 1357, 'ids_coverage': '1268/1500'}
