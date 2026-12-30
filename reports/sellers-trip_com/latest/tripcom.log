@@ -1,4 +1,10 @@
-18:52:55 Hotel Bismarck 2027-04-28: not in the answer ([])
-18:53:17 Hotel Bismarck 2027-10-27: not in the answer ([])
-18:53:39 Hotel Salzburger Hof Leogang 2027-04-12: not in the answer ([])
-19:22:38 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 126, 'priced': 51, 'available': 20, 'errors': 0, 'missing': 75, 'stored_nights': 1380, 'ids_coverage': '1268/1500'}
+22:43:44 B&B Boutiquehotel Clara 2027-01-18: not in the answer ([])
+22:44:07 B&B Boutiquehotel Clara 2027-07-19: not in the answer ([])
+22:44:31 Hotel Rudolf 2027-08-28: not in the answer ([])
+22:54:02 Hotel Alpenhof 2027-03-26: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=579
+22:55:06 Das Achental Resort 2027-03-14: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=966
+23:13:28 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 110, 'priced': 39, 'available': 15, 'errors': 2, 'missing': 71, 'stored_nights': 1368, 'ids_coverage': '1268/1500'}
