@@ -1,11 +1,7 @@
-15:02:11 id Hotel Villa Monica: not found 7lk2ZrLW Hotel Stauder 0.19 km (26 hotels in the area)
-15:02:11 id Hotel Chalet S - Dolomites Design -: not found XWzVr0gW Garni Waltoy 0.39 km (20 hotels in the area)
-15:02:11 id Hotel Alpenhof: not found WQDPE8VG Hotel Sportalmmm 0.06 km (23 hotels in the area)
-15:02:11 id Bellevue Syrene: not found WQDKkXgG La Dimora Di Cornelia 0.17 km (122 hotels in the area)
-15:02:38 20 searches, 10 hotel-nights priced
-15:03:04 40 searches, 19 hotel-nights priced
-15:03:45 60 searches, 23 hotel-nights priced
-15:04:11 80 searches, 29 hotel-nights priced
-15:05:04 100 searches, 48 hotel-nights priced
-15:05:45 120 searches, 70 hotel-nights priced
-15:05:56 super.com: {'ids_due': 4, 'ids_found': 0, 'ids_missed': 4, 'calls': 124, 'priced': 74, 'available': 74, 'errors': 0, 'stored_nights': 2608, 'ids_coverage': '645/1500'}
+18:53:11 20 searches, 16 hotel-nights priced
+18:54:00 40 searches, 36 hotel-nights priced
+18:54:52 60 searches, 51 hotel-nights priced
+18:55:52 80 searches, 68 hotel-nights priced
+18:56:40 100 searches, 77 hotel-nights priced
+18:57:21 120 searches, 86 hotel-nights priced
+18:57:23 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 86, 'available': 86, 'errors': 0, 'stored_nights': 2591, 'ids_coverage': '645/1500'}
