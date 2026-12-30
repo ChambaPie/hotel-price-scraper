@@ -2,55 +2,59 @@
 
 ## Official websites: booking engines
 
-967 of 1500 watched hotels have an official website in OpenStreetMap; 797 answered.
+974 of 1500 watched hotels have an official website in OpenStreetMap; 874 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 406 |
-| simplebooking | 71 |
-| synxis | 57 |
-| seekda | 51 |
-| d_edge | 26 |
-| bookingexpert | 25 |
-| vertical_booking | 18 |
-| blastness | 18 |
-| hotelnetsolutions | 13 |
-| ericsoft | 11 |
+| (not recognised) | 401 |
+| simplebooking | 99 |
+| seekda | 64 |
+| synxis | 63 |
+| bookingexpert | 30 |
+| d_edge | 30 |
+| vertical_booking | 21 |
+| blastness | 19 |
+| hotelnetsolutions | 14 |
+| ericsoft | 13 |
+| krossbooking | 11 |
+| casablanca | 9 |
 | mews | 9 |
-| casablanca | 8 |
-| feratel | 7 |
-| octorate | 7 |
+| feratel | 8 |
+| easybooking | 8 |
+| octorate | 8 |
+| bookassist | 7 |
 | wubook | 7 |
-| easybooking | 6 |
 | dirs21 | 6 |
-| bookassist | 6 |
 | reservit | 6 |
-| krossbooking | 6 |
-| passepartout | 6 |
-| scidoo | 5 |
+| scidoo | 6 |
+| passepartout | 5 |
 | capcorn | 4 |
 | zimres | 4 |
 | siteminder | 4 |
+| iperbooking | 4 |
 | cloudbeds | 3 |
-| iperbooking | 2 |
-| slope | 2 |
-| mirai | 2 |
+| mirai | 3 |
+| slope | 3 |
+| bedzzle | 2 |
+| gastrodat | 1 |
 | reconline | 1 |
+| profitroom | 1 |
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 6
-- book2.nozio.com: 2
+- secure-reservation.cloud: 8
+- book2.nozio.com: 3
+- hospitality-guest.teamsystem.cloud: 3
+- booking.ireservation.it: 2
 - bookingsuedtirol.com: 2
-- hospitality-guest.teamsystem.cloud: 2
 - reservations.fontanellestate.com: 2
-- vio.com: 1
-- fideliobooking.at: 1
+- at_kh_0027.officialbookings.com: 1
 - kaernten.at: 1
 - booking.haus-hirt.com: 1
 - booking.sonnhof-alpendorf.at: 1
 - buchen.diebarbara.at: 1
 - urlaub.hoeflehner.com: 1
+- booking.bliems-familienhotel.at: 1
 - booking.neubergerhof.at: 1
 - booking.felben.at: 1
 - hochkoenig.at: 1
@@ -64,7 +68,10 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - reservierung-thermal.reduce.at: 1
 - shop.holzleiten.at: 1
 - schlosshotel.samera.one: 1
+- s003740.officialbookings.com: 1
+- app.resmio.com: 1
 - kristberg.simply-olivia.restaurant: 1
+- booking.haldenhof.at: 1
 - oberjoch-familux.samera.one: 1
 - reserve.molzait.com: 1
 - bookings.sanssouci-wien.com: 1
@@ -75,9 +82,5 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - booking.luganodante.com: 1
 - booking.schluessel-beckenried.ch: 1
 - spa.parkhotel-vitznau.ch: 1
-- thespa.schweizerhof-bern.ch: 1
-- delivery.lareserve-geneve.com: 1
-- grandhotelbohemia.book-onlinenow.net: 1
-- brasseriemaximilian.com: 1
 
-Sites not answering 200: 403 x65, 406 x28, error: timed out x18, 503 x9, error: [Errno 101] Network is unreachable x9, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x7, 404 x7
+Sites not answering 200: 403 x49, 503 x9, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x6, 202 x3, 500 x3
