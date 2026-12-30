@@ -1,4 +1,7 @@
-11:11:25 Hotel Sonngastein 2027-02-20: not in the answer ([])
-11:11:47 Hotel Sonngastein 2027-08-21: not in the answer ([])
-11:12:09 Alpine Spa Hotel Haus Hirt 2027-05-26: not in the answer ([])
-11:41:49 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 17, 'available': 8, 'errors': 0, 'missing': 81, 'stored_nights': 1346, 'ids_coverage': '1268/1500'}
+15:01:34 id Hotel Villa Monica: ok 10719523 Hotel Villa Monica 0.01 km
+15:01:35 id Hotel Chalet S - Dolomites Design -: ok 9044099 Hotel Chalet S - Dolomites Des 0.0 km
+15:01:39 id Hotel Alpenhof: not found 21837197 Apart Hotel Alpenhof Werfenwen 24.12 km
+15:02:07 Hotel Sonngastein 2027-02-21: not in the answer ([])
+15:02:29 Hotel Sonngastein 2027-08-22: not in the answer ([])
+15:02:51 Alpine Spa Hotel Haus Hirt 2027-05-27: not in the answer ([])
+15:32:01 trip.com: {'ids_due': 3, 'ids_found': 2, 'ids_missed': 1, 'calls': 98, 'priced': 18, 'available': 8, 'errors': 0, 'missing': 80, 'stored_nights': 1347, 'ids_coverage': '1268/1500'}
