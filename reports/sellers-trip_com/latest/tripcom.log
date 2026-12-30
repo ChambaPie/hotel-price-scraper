@@ -1,10 +1,11 @@
-23:38:43 Hotel Fischer 2027-03-08: not in the answer ([])
-23:39:05 Hotel Fischer 2027-09-06: not in the answer ([])
-23:39:27 Soley Suites - Adults Only 2027-05-05: not in the answer ([])
-23:44:28 A Corte 2027-08-10: Page.goto: Timeout 60000ms exceeded.
+03:29:30 id Chalet Aux Joux: not found 58036654 Chalet Sur les Monts Morzine 1.89 km
+03:29:57 Hotel Resmairhof 2027-01-13: not in the answer ([])
+03:30:19 Hotel Resmairhof 2027-07-14: not in the answer ([])
+03:30:45 Hotel Hohenwart 2027-12-23: not in the answer ([])
+03:47:50 Hotel Sonnbichl 2027-02-26: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=945
-23:45:54 Hotel Gambrinus Mare 2027-04-11: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
+03:49:59 Hotel Gartner 2027-06-12: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=363
-00:08:29 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 98, 'priced': 25, 'available': 9, 'errors': 2, 'missing': 73, 'stored_nights': 1357, 'ids_coverage': '1268/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=321
+04:00:02 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 96, 'priced': 23, 'available': 9, 'errors': 2, 'missing': 73, 'stored_nights': 1352, 'ids_coverage': '1268/1500'}
