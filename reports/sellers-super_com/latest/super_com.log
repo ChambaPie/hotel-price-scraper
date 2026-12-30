@@ -1,7 +1,11 @@
-11:12:08 20 searches, 14 hotel-nights priced
-11:12:51 40 searches, 34 hotel-nights priced
-11:13:36 60 searches, 79 hotel-nights priced
-11:13:53 area 48426 2027-02-16: Error: recommender.getUnauthMapView HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"d
-11:14:17 83 searches, 99 hotel-nights priced
-11:15:08 103 searches, 136 hotel-nights priced
-11:15:32 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 119, 'priced': 148, 'available': 148, 'errors': 1, 'stored_nights': 2679, 'ids_coverage': '641/1500'}
+15:02:11 id Hotel Villa Monica: not found 7lk2ZrLW Hotel Stauder 0.19 km (26 hotels in the area)
+15:02:11 id Hotel Chalet S - Dolomites Design -: not found XWzVr0gW Garni Waltoy 0.39 km (20 hotels in the area)
+15:02:11 id Hotel Alpenhof: not found WQDPE8VG Hotel Sportalmmm 0.06 km (23 hotels in the area)
+15:02:11 id Bellevue Syrene: not found WQDKkXgG La Dimora Di Cornelia 0.17 km (122 hotels in the area)
+15:02:38 20 searches, 10 hotel-nights priced
+15:03:04 40 searches, 19 hotel-nights priced
+15:03:45 60 searches, 23 hotel-nights priced
+15:04:11 80 searches, 29 hotel-nights priced
+15:05:04 100 searches, 48 hotel-nights priced
+15:05:45 120 searches, 70 hotel-nights priced
+15:05:56 super.com: {'ids_due': 4, 'ids_found': 0, 'ids_missed': 4, 'calls': 124, 'priced': 74, 'available': 74, 'errors': 0, 'stored_nights': 2608, 'ids_coverage': '645/1500'}
