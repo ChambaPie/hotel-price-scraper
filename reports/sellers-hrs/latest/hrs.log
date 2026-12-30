@@ -1,3 +1,2 @@
-03:29:39 id Chalet Aux Joux: not found 1541168 Chalet Tara 0.99 km
-03:29:41 took HRS's own hotel search from its results page
-03:40:40 hrs: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 246, 'priced': 6132, 'available': 1337, 'errors': 0, 'stored_nights': 89814, 'ids_coverage': '943/1500'}
+07:20:00 took HRS's own hotel search from its results page
+07:29:29 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6132, 'available': 1341, 'errors': 0, 'stored_nights': 89808, 'ids_coverage': '943/1500'}
