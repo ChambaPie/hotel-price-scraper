@@ -1,1 +1,4 @@
-11:41:04 vio: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 280, 'priced': 23328, 'available': 6907, 'errors': 0, 'stored_nights': 139180, 'ids_coverage': '1222/1500'}
+15:01:31 id Hotel Villa Monica: ok 1784881 Hotel Villa Monica 0.01 km
+15:01:31 id Hotel Chalet S - Dolomites Design -: ok 1694287 Hotel Chalet S - Dolomites Des 0.0 km
+15:01:35 id Hotel Alpenhof: not found 1574085 Hotel Alpenhof 135.44 km
+15:31:45 vio: {'ids_due': 3, 'ids_found': 2, 'ids_missed': 1, 'calls': 276, 'priced': 15920, 'available': 3054, 'errors': 0, 'stored_nights': 125722, 'ids_coverage': '1222/1500'}
