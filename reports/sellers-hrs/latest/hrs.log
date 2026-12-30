@@ -1,2 +1,4 @@
-11:11:29 took HRS's own hotel search from its results page
-11:21:38 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6132, 'available': 1350, 'errors': 0, 'stored_nights': 89814, 'ids_coverage': '943/1500'}
+15:01:54 id Hotel Villa Monica: ok 1439314 Hotel Villa Monica 0.01 km
+15:01:55 id Hotel Chalet S - Dolomites Design -: ok 1191993 Hotel Chalet Dolomites Design  0.0 km
+15:01:57 took HRS's own hotel search from its results page
+15:11:42 hrs: {'ids_due': 2, 'ids_found': 2, 'ids_missed': 0, 'calls': 246, 'priced': 6138, 'available': 1337, 'errors': 0, 'stored_nights': 92763, 'ids_coverage': '946/1500'}
