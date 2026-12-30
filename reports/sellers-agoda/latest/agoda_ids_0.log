@@ -1,1 +1,5 @@
-20:13:11 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '1128/1500'}
+00:04:09 Chalet Aux Joux Morzine: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-selenium='autosugg
+00:04:29 id Chalet Aux Joux: not found 108180 Sarita Chalet and Spa Hotel 9294.94 km
+00:04:31 agoda: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '1128/1500'}
