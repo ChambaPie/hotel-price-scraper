@@ -1,26 +1,23 @@
-15:01:52 id Hotel Villa Monica: ok 9069354 Hotel Villa Monica 0.14 km
-15:01:53 id Hotel Chalet S - Dolomites Design -: not found    km
-15:01:55 id Hotel Alpenhof: not found 72522 Hotel Alpenhof 118.77 km
-15:01:56 id Hotel Alpenblick: not found 9106992 Hotel Alpenblick 68.23 km
-15:02:58 20 searches, 537 hotel-nights priced
-15:04:02 40 searches, 1058 hotel-nights priced
-15:05:14 60 searches, 1441 hotel-nights priced
-15:05:56 80 searches, 1510 hotel-nights priced
-15:06:48 100 searches, 1611 hotel-nights priced
-15:07:52 120 searches, 1709 hotel-nights priced
-15:08:52 140 searches, 1903 hotel-nights priced
-15:09:52 160 searches, 2142 hotel-nights priced
-15:10:29 180 searches, 2261 hotel-nights priced
-15:11:00 200 searches, 2384 hotel-nights priced
-15:11:38 220 searches, 2603 hotel-nights priced
-15:12:42 240 searches, 2923 hotel-nights priced
-15:13:51 260 searches, 3237 hotel-nights priced
-15:14:42 280 searches, 3513 hotel-nights priced
-15:15:28 300 searches, 3777 hotel-nights priced
-15:16:27 320 searches, 3937 hotel-nights priced
-15:17:20 340 searches, 4354 hotel-nights priced
-15:18:02 360 searches, 4773 hotel-nights priced
-15:18:48 380 searches, 5161 hotel-nights priced
-15:19:53 400 searches, 5267 hotel-nights priced
-15:21:02 420 searches, 5331 hotel-nights priced
-15:22:15 edreams: {'ids_due': 4, 'ids_found': 1, 'ids_missed': 3, 'calls': 437, 'priced': 5457, 'available': 5457, 'errors': 0, 'stored_nights': 40718, 'ids_coverage': '836/1500'}
+18:53:11 20 searches, 67 hotel-nights priced
+18:53:42 40 searches, 120 hotel-nights priced
+18:54:14 60 searches, 198 hotel-nights priced
+18:54:45 80 searches, 294 hotel-nights priced
+18:55:16 100 searches, 347 hotel-nights priced
+18:55:51 120 searches, 403 hotel-nights priced
+18:56:25 140 searches, 617 hotel-nights priced
+18:57:01 160 searches, 880 hotel-nights priced
+18:57:36 180 searches, 1061 hotel-nights priced
+18:58:13 200 searches, 1232 hotel-nights priced
+18:58:51 220 searches, 1306 hotel-nights priced
+18:59:24 240 searches, 1451 hotel-nights priced
+19:00:03 260 searches, 1677 hotel-nights priced
+19:00:40 280 searches, 1798 hotel-nights priced
+19:01:12 300 searches, 1848 hotel-nights priced
+19:01:52 320 searches, 1994 hotel-nights priced
+19:02:28 340 searches, 2059 hotel-nights priced
+19:03:00 360 searches, 2117 hotel-nights priced
+19:03:32 380 searches, 2201 hotel-nights priced
+19:04:14 400 searches, 2359 hotel-nights priced
+19:04:52 420 searches, 2593 hotel-nights priced
+19:05:26 440 searches, 2709 hotel-nights priced
+19:05:46 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 445, 'priced': 2782, 'available': 2782, 'errors': 0, 'stored_nights': 39393, 'ids_coverage': '836/1500'}
