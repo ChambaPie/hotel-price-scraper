@@ -1,26 +1,24 @@
-03:29:33 position 26198271: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-03:29:33 position 28989: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-03:29:33 id Chalet Aux Joux: not found    km
-03:30:00 20 searches, 54 hotel-nights priced
-03:30:37 40 searches, 250 hotel-nights priced
-03:31:09 60 searches, 387 hotel-nights priced
-03:31:42 80 searches, 427 hotel-nights priced
-03:32:15 100 searches, 543 hotel-nights priced
-03:32:48 120 searches, 676 hotel-nights priced
-03:33:18 140 searches, 738 hotel-nights priced
-03:33:47 160 searches, 778 hotel-nights priced
-03:34:17 180 searches, 910 hotel-nights priced
-03:34:47 200 searches, 991 hotel-nights priced
-03:35:28 220 searches, 1100 hotel-nights priced
-03:35:57 240 searches, 1194 hotel-nights priced
-03:36:28 260 searches, 1320 hotel-nights priced
-03:36:58 280 searches, 1426 hotel-nights priced
-03:37:28 300 searches, 1559 hotel-nights priced
-03:37:56 320 searches, 1676 hotel-nights priced
-03:38:27 340 searches, 1771 hotel-nights priced
-03:39:00 360 searches, 1886 hotel-nights priced
-03:39:30 380 searches, 1972 hotel-nights priced
-03:40:01 400 searches, 2078 hotel-nights priced
-03:40:37 420 searches, 2205 hotel-nights priced
-03:41:15 440 searches, 2340 hotel-nights priced
-03:41:32 edreams: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 447, 'priced': 2390, 'available': 2390, 'errors': 0, 'stored_nights': 39131, 'ids_coverage': '835/1500'}
+07:20:59 20 searches, 76 hotel-nights priced
+07:21:32 40 searches, 139 hotel-nights priced
+07:22:07 60 searches, 203 hotel-nights priced
+07:22:40 80 searches, 240 hotel-nights priced
+07:23:30 100 searches, 480 hotel-nights priced
+07:24:20 120 searches, 740 hotel-nights priced
+07:25:10 140 searches, 929 hotel-nights priced
+07:25:59 160 searches, 1184 hotel-nights priced
+07:26:46 180 searches, 1460 hotel-nights priced
+07:27:46 200 searches, 1963 hotel-nights priced
+07:28:45 220 searches, 2432 hotel-nights priced
+07:29:44 240 searches, 2894 hotel-nights priced
+07:30:45 260 searches, 3361 hotel-nights priced
+07:31:44 280 searches, 3877 hotel-nights priced
+07:32:43 300 searches, 4321 hotel-nights priced
+07:33:30 320 searches, 4640 hotel-nights priced
+07:34:04 340 searches, 4709 hotel-nights priced
+07:34:37 360 searches, 4772 hotel-nights priced
+07:42:22 Il Borgo di Genova 2027-03-21: HTTP 520: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/err
+07:42:22 363 searches, 4779 hotel-nights priced
+07:43:01 383 searches, 4934 hotel-nights priced
+07:43:49 403 searches, 5129 hotel-nights priced
+07:44:36 423 searches, 5371 hotel-nights priced
+07:44:50 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 429, 'priced': 5389, 'available': 5389, 'errors': 1, 'stored_nights': 40812, 'ids_coverage': '835/1500'}
