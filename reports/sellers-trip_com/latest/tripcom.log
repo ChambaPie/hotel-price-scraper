@@ -1,5 +1,10 @@
-17:57:28 id Hotel Garni Alpenland: not found 8659892 Alpenland Gerlos - Hotel & Bre 0.01 km
-17:57:50 FonteAntica Agriturismo 2027-06-11: not in the answer ([])
-17:58:12 FonteAntica Agriturismo 2027-12-10: not in the answer ([])
-17:58:34 Viverenumana 2027-06-11: not in the answer ([])
-18:27:39 trip.com: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 124, 'priced': 50, 'available': 25, 'errors': 0, 'missing': 74, 'stored_nights': 1377, 'ids_coverage': '1271/1500'}
+21:48:59 Hotel Waldhaus Sils 2027-09-16: not in the answer ([])
+21:49:21 Parkhotel Margna Superior 2027-01-07: not in the answer ([])
+21:49:45 Hotel Etoile 2027-05-25: not in the answer ([])
+21:56:17 Hotel Aurora 2027-03-07: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=328
+22:17:48 Hotel der Berghof 2027-08-27: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=371
+22:19:19 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 114, 'priced': 41, 'available': 17, 'errors': 2, 'missing': 73, 'stored_nights': 1368, 'ids_coverage': '1271/1500'}
