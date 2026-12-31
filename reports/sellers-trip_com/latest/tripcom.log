@@ -1,4 +1,10 @@
-10:16:06 Hotel Villa Marsili 2027-12-12: not in the answer ([])
-10:16:28 Casa Bellavista B&B 2027-01-20: not in the answer ([])
-10:16:59 Hotel Milu Florence 2027-12-20: not in the answer ([])
-10:45:51 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 191, 'available': 130, 'errors': 0, 'missing': 55, 'stored_nights': 1518, 'ids_coverage': '1268/1500'}
+14:06:34 id Color Bay Family Village: not found 4381400 Color Dolmen Family Village 685.05 km
+14:06:35 id Hotel Lagrein: ok 23726909 Hotel Lagrein 0.01 km
+14:06:35 id Hotel Caminetto: ok 4355678 Hotel Caminetto 0.0 km
+14:06:58 Waldhotel & Spa Davos - for Bo 2027-03-30: not in the answer ([])
+14:07:20 Waldhotel & Spa Davos - for Bo 2027-09-28: not in the answer ([])
+14:07:42 Suvretta House 2027-06-13: not in the answer ([])
+14:13:14 Grand Hotel Zermatterhof 2027-08-11: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=315
+14:36:43 trip.com: {'ids_due': 3, 'ids_found': 2, 'ids_missed': 1, 'calls': 159, 'priced': 93, 'available': 62, 'errors': 1, 'missing': 66, 'stored_nights': 1420, 'ids_coverage': '1272/1500'}
