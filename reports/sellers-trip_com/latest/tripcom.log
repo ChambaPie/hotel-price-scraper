@@ -1,10 +1,4 @@
-22:43:44 B&B Boutiquehotel Clara 2027-01-18: not in the answer ([])
-22:44:07 B&B Boutiquehotel Clara 2027-07-19: not in the answer ([])
-22:44:31 Hotel Rudolf 2027-08-28: not in the answer ([])
-22:54:02 Hotel Alpenhof 2027-03-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=579
-22:55:06 Das Achental Resort 2027-03-14: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=966
-23:13:28 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 110, 'priced': 39, 'available': 15, 'errors': 2, 'missing': 71, 'stored_nights': 1368, 'ids_coverage': '1268/1500'}
+02:34:23 Farfalle E Gabbiani 2027-01-16: not in the answer ([])
+02:34:45 Farfalle E Gabbiani 2027-07-17: not in the answer ([])
+02:35:12 Maison d'hôtes la Bageatière - 2027-01-14: not in the answer ([])
+03:04:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 176, 'priced': 110, 'available': 67, 'errors': 0, 'missing': 66, 'stored_nights': 1437, 'ids_coverage': '1268/1500'}
