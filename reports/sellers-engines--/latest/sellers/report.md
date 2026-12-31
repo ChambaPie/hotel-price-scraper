@@ -2,36 +2,36 @@
 
 ## Official websites: booking engines
 
-974 of 1500 watched hotels have an official website in OpenStreetMap; 874 answered.
+1005 of 1500 watched hotels have an official website in OpenStreetMap; 884 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 401 |
-| simplebooking | 99 |
-| seekda | 64 |
-| synxis | 63 |
-| bookingexpert | 30 |
+| (not recognised) | 416 |
+| simplebooking | 98 |
+| synxis | 66 |
+| seekda | 61 |
 | d_edge | 30 |
-| vertical_booking | 21 |
+| bookingexpert | 29 |
+| vertical_booking | 20 |
 | blastness | 19 |
 | hotelnetsolutions | 14 |
-| ericsoft | 13 |
-| krossbooking | 11 |
+| ericsoft | 12 |
+| mews | 10 |
+| krossbooking | 10 |
 | casablanca | 9 |
-| mews | 9 |
+| wubook | 9 |
 | feratel | 8 |
-| easybooking | 8 |
+| bookassist | 8 |
 | octorate | 8 |
-| bookassist | 7 |
-| wubook | 7 |
+| easybooking | 7 |
 | dirs21 | 6 |
 | reservit | 6 |
-| scidoo | 6 |
 | passepartout | 5 |
 | capcorn | 4 |
-| zimres | 4 |
 | siteminder | 4 |
 | iperbooking | 4 |
+| scidoo | 4 |
+| zimres | 3 |
 | cloudbeds | 3 |
 | mirai | 3 |
 | slope | 3 |
@@ -42,7 +42,7 @@
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 8
+- secure-reservation.cloud: 10
 - book2.nozio.com: 3
 - hospitality-guest.teamsystem.cloud: 3
 - booking.ireservation.it: 2
@@ -80,7 +80,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
 - booking.luganodante.com: 1
+- tbooking.toubiz.de: 1
 - booking.schluessel-beckenried.ch: 1
-- spa.parkhotel-vitznau.ch: 1
 
-Sites not answering 200: 403 x49, 503 x9, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x6, 202 x3, 500 x3
+Sites not answering 200: 403 x66, 503 x11, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x6, 202 x3, error: [Errno 101] Network is unreachable x3
