@@ -1,30 +1,30 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 104 of 290 due (35 with a list of sellers); coverage 554/1500; official site listed for 294, website address known for 761.
+Checked 152 of 186 due (1 with a list of sellers); coverage 555/1500; official site listed for 295, website address known for 771.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 468 |
-| Priceline | 346 |
-| Hotels.com | 336 |
-| Official site | 294 |
-| Expedia | 290 |
-| Bluepillow.com | 268 |
-| Etrip.net | 256 |
-| Vio.com | 255 |
-| goseek.com | 255 |
+| Booking.com | 469 |
+| Priceline | 347 |
+| Hotels.com | 337 |
+| Official site | 295 |
+| Expedia | 291 |
+| Bluepillow.com | 269 |
+| Etrip.net | 257 |
+| Vio.com | 256 |
+| goseek.com | 256 |
 | Agoda | 241 |
-| Trip.com | 224 |
+| Trip.com | 225 |
 | Travelocity.com | 221 |
 | Super.com | 219 |
-| Tripening Hotels | 190 |
+| Tripening Hotels | 191 |
 | dealbase.com | 189 |
 | Reserving | 176 |
-| eDreams | 174 |
+| eDreams | 175 |
 | CheapTickets.com | 174 |
 | Orbitz.com | 171 |
-| Wego.com | 159 |
-| Tripadvisor.com | 136 |
+| Wego.com | 160 |
+| Tripadvisor.com | 137 |
 | Qantas Hotels | 125 |
 | trivago DEALS | 121 |
 | Evendo | 96 |
@@ -45,8 +45,8 @@ Checked 104 of 290 due (35 with a list of sellers); coverage 554/1500; official 
 | ZenHotels.com | 47 |
 | HolidayCheck.at | 45 |
 | Bluepillow.ca | 41 |
+| momondo.com | 33 |
 | Prestigia.com | 33 |
-| momondo.com | 32 |
 | BusinessHotels.com | 31 |
 | Michelin Guide Hotels | 26 |
 | Tripadvisor.ca | 26 |
@@ -95,7 +95,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=deals.tripening.com | 110 |
+| Visit site=deals.tripening.com | 111 |
 | Visit site=bluepillow.com | 69 |
 | Visit site=deals.etrip.net | 46 |
 | Visit site=cheaptickets.com | 38 |
