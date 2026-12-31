@@ -1,4 +1,7 @@
-02:34:23 Farfalle E Gabbiani 2027-01-16: not in the answer ([])
-02:34:45 Farfalle E Gabbiani 2027-07-17: not in the answer ([])
-02:35:12 Maison d'hôtes la Bageatière - 2027-01-14: not in the answer ([])
-03:04:12 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 176, 'priced': 110, 'available': 67, 'errors': 0, 'missing': 66, 'stored_nights': 1437, 'ids_coverage': '1268/1500'}
+06:26:05 Deko Rome 2027-07-27: not in the answer ([])
+06:27:05 Feliz in Roma B&B 2027-02-08: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
+06:27:28 Feliz in Roma B&B 2027-08-09: not in the answer ([])
+06:27:53 B&B Domus Quiritum 2027-07-11: not in the answer ([])
+06:55:00 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 181, 'priced': 121, 'available': 84, 'errors': 1, 'missing': 60, 'stored_nights': 1448, 'ids_coverage': '1268/1500'}
