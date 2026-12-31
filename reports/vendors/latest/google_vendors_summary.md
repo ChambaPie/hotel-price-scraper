@@ -1,77 +1,77 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 524/1500; official site listed for 275, website address known for 725.
+Checked 104 of 290 due (35 with a list of sellers); coverage 554/1500; official site listed for 294, website address known for 761.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 442 |
-| Priceline | 321 |
-| Hotels.com | 315 |
-| Official site | 275 |
-| Expedia | 268 |
-| Bluepillow.com | 250 |
-| Etrip.net | 237 |
-| Vio.com | 236 |
-| goseek.com | 233 |
-| Agoda | 229 |
-| Super.com | 207 |
-| Trip.com | 205 |
-| Travelocity.com | 203 |
-| dealbase.com | 174 |
-| Tripening Hotels | 172 |
-| Reserving | 169 |
-| eDreams | 159 |
-| CheapTickets.com | 157 |
-| Orbitz.com | 154 |
-| Wego.com | 150 |
-| Tripadvisor.com | 133 |
-| Qantas Hotels | 117 |
-| trivago DEALS | 111 |
-| Evendo | 91 |
-| Traveluro | 84 |
-| TravelUp | 81 |
-| Catchit.com | 74 |
-| Clicktrip.com | 66 |
-| Kiwi.com | 65 |
-| Hotelscombined.com | 62 |
-| Best Hotel Deals | 59 |
-| KAYAK.com | 57 |
+| Booking.com | 468 |
+| Priceline | 346 |
+| Hotels.com | 336 |
+| Official site | 294 |
+| Expedia | 290 |
+| Bluepillow.com | 268 |
+| Etrip.net | 256 |
+| Vio.com | 255 |
+| goseek.com | 255 |
+| Agoda | 241 |
+| Trip.com | 224 |
+| Travelocity.com | 221 |
+| Super.com | 219 |
+| Tripening Hotels | 190 |
+| dealbase.com | 189 |
+| Reserving | 176 |
+| eDreams | 174 |
+| CheapTickets.com | 174 |
+| Orbitz.com | 171 |
+| Wego.com | 159 |
+| Tripadvisor.com | 136 |
+| Qantas Hotels | 125 |
+| trivago DEALS | 121 |
+| Evendo | 96 |
+| TravelUp | 90 |
+| Traveluro | 86 |
+| Catchit.com | 80 |
+| Clicktrip.com | 70 |
+| Kiwi.com | 69 |
+| Hotelscombined.com | 64 |
+| Best Hotel Deals | 62 |
+| Stayforlong | 59 |
+| KAYAK.com | 58 |
 | Hotel Booking Zone | 56 |
-| Stayforlong | 55 |
-| klook | 52 |
+| klook | 55 |
+| Closest Hotel | 53 |
+| müv AI | 51 |
 | Expedia.ca | 49 |
-| Closest Hotel | 47 |
-| müv AI | 46 |
+| ZenHotels.com | 47 |
 | HolidayCheck.at | 45 |
 | Bluepillow.ca | 41 |
-| ZenHotels.com | 39 |
 | Prestigia.com | 33 |
-| BusinessHotels.com | 30 |
-| momondo.com | 28 |
+| momondo.com | 32 |
+| BusinessHotels.com | 31 |
+| Michelin Guide Hotels | 26 |
 | Tripadvisor.ca | 26 |
 | HomeToGo | 25 |
-| Michelin Guide Hotels | 24 |
 | CHECK24 | 24 |
 | Skyscanner | 24 |
 | Hotel prive | 24 |
-| Tablet Hotels | 23 |
-| trivago.com | 19 |
-| Volemos.com hotels | 19 |
-| HolidayCheck.de | 17 |
+| Volemos.com hotels | 24 |
+| Tablet Hotels | 24 |
+| HolidayCheck.de | 19 |
+| trivago.com | 18 |
 | upps | 16 |
+| Bookhotel.direct | 16 |
+| SKYLARK | 16 |
+| Reservation Day | 16 |
 | mrandmrssmith.com | 16 |
-| Reservation Day | 15 |
-| Bookhotel.direct | 14 |
-| SKYLARK | 14 |
 | Esquiades.com | 14 |
-| CHECK24.de | 12 |
+| CHECK24.de | 13 |
 | Bed-and-Breakfast.it | 12 |
 | Hotelsnest.com | 11 |
 | hutchgo (Hutchison Travel Limited) | 10 |
 | Hotelscombined.ca | 9 |
-| Preferred Hotels & Resorts | 6 |
-| Gother | 6 |
-| Relais & Châteaux | 4 |
+| Preferred Hotels & Resorts | 7 |
+| Gother | 7 |
+| Relais & Châteaux | 5 |
 | ca.KAYAK.com | 4 |
 | momondo.ca | 4 |
 | Agriturismo.farm | 3 |
@@ -80,6 +80,7 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 524/1500; official site 
 | lastminute.com | 2 |
 | Free cancellation until 20 Jan | 2 |
 | EcoHotels.com | 2 |
+| Travelcircus | 2 |
 | Spadreams | 1 |
 | Weekendesk.it | 1 |
 | Free cancellation until 21 Jan | 1 |
@@ -89,34 +90,33 @@ Checked 0 of 0 due (0 with a list of sellers); coverage 524/1500; official site 
 | Travelminit.ro | 1 |
 | Kurzwego.de Mehr als eine Übernachtung | 1 |
 | Terra The Magic Place | 1 |
-| Travelcircus | 1 |
 
 Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=deals.tripening.com | 95 |
-| Visit site=bluepillow.com | 68 |
-| Visit site=deals.etrip.net | 43 |
-| Visit site=cheaptickets.com | 36 |
+| Visit site=deals.tripening.com | 110 |
+| Visit site=bluepillow.com | 69 |
+| Visit site=deals.etrip.net | 46 |
+| Visit site=cheaptickets.com | 38 |
 | Visit site=accommodation.edreams.net | 26 |
-| Visit site=deals.dealbase.com | 17 |
+| Visit site=deals.dealbase.com | 18 |
 | Visit site=h-en.reserving.com | 16 |
 | Visit site=evendo.com | 13 |
 | Visit site=clicktrip.com | 12 |
 | Visit site=hotelscombined.com | 10 |
-| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 10 |
+| Visit site=wego.com | 9 |
 | Visit site=hotelbookingzone.com | 9 |
 | Visit site=hotelprive.net | 9 |
+| HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 9 |
 | Visit site=bluepillow.ca | 8 |
+| Visit site=volemos.com | 8 |
 | Visit site=upps.at | 7 |
 | Visit site=deals.goseek.com | 7 |
 | Visit site=priceline.com | 7 |
 | Visit site=muvtravel.com | 6 |
-| Visit site=volemos.com | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=qantas.com | 5 |
-| Visit site=wego.com | 5 |
 | Visit site=super.com | 5 |
 | uppsFree cancellation until 18 Jan, · Total per nightNightly price with taxes + feesNightly price with taxes + feesStay=upps.at | 3 |
 | Super.com€170 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€155€155€170=super.com | 3 |
@@ -125,6 +125,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=visit.guide | 3 |
 | Visit site=bed-and-breakfast.it | 3 |
 | Visit site=hotelscombined.ca | 3 |
+| Visit site=as-db.rategain.com | 2 |
 | Featured in Top 20 Luxury Hotels in Dolomites - Sara Lind's Guide 2022Visit site=luxuryhotel.guru | 2 |
 | Super.com€125 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€114€114€125=super.com | 2 |
 | Visit site=businesshotels.com | 2 |
@@ -135,10 +136,9 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=traveluro.com | 2 |
 | Visit site=reservationday.com | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay tota=as-db.rategain.com | 2 |
-| Visit site=booking.com | 2 |
 | Visit site=catchit.com | 2 |
 | HolidayCheck.deTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.de | 2 |
-| Visit site=holidaycheck.at | 2 |
+| trivago DEALS€137 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€119€119=trivago.deals | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total=api.mews.com | 2 |
 | Visit site=ibe.seekda.com | 2 |
 | Visit site=cst-cm-channel-533.viomassl.com | 2 |
