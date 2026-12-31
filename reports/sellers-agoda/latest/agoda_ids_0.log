@@ -1,15 +1,5 @@
-14:32:49 Color Bay Family Village Cervia: Locator.click: Timeout 30000ms exceeded.
+18:23:01 Hotel Garni Alpenland Gerlos: Locator.click: Timeout 30000ms exceeded.
 Call log:
   - waiting for locator("[data-selenium='autosugg
-14:33:09 id Color Bay Family Village: not found    km
-14:33:12 id Hotel Lagrein: ok 5265312 Hotel Lagrein 0.01 km
-14:33:17 id Grand Hôtel du Lac: not found 189350 Du Lac Et Du Parc Grand Resort 314.6 km
-14:33:20 id Hôtel Angleterre: ok 9360756 Hotel Angleterre & Residence 0.04 km
-14:33:22 id Hotel General: not found    km
-14:33:24 id Ventana Hotel Prague: ok 112835 Ventana Hotel 0.08 km
-14:33:27 id Bichl 761: ok 632059 bichl 761 0.0 km
-14:33:29 id Hotel de Provence: ok 113325 Hotel de Provence 0.04 km
-14:33:34 id EM Europa Monetti: not found 8566 Hotel Europa, BW Signature Col 6466.75 km
-14:33:38 id Ara Maris Hotel & Spa: not found 37472027 Can Marisa 1203.48 km
-14:33:42 id Grand Hotel Kempinski High Tatras: ok 159918 Grand Hotel Kempinski High Tat 0.03 km
-14:33:43 agoda: {'ids_due': 11, 'ids_found': 6, 'ids_missed': 5, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '1133/1500'}
+18:23:20 id Hotel Garni Alpenland: not found 611541 Hotel Garni Alpenland 105.89 km
+18:23:22 agoda: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '1132/1500'}
