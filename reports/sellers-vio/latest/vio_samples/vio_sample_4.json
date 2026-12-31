@@ -1,1 +1,1 @@
-{"url": "https://sapi.fih.io/hotel?id=4219676&language=en&currency=EUR&attributes=objectID%2ChotelName%2C_geoloc%2CplaceDisplayName", "answer": {"_geoloc": {"lat": 46.67949, "lon": 11.18875}, "hotelName": "Hotel Lagrein", "objectID": "4219676", "placeDisplayName": "Schenna"}}
+{"url": "https://sapi.fih.io/hotel?id=1838386&language=en&currency=EUR&attributes=objectID%2ChotelName%2C_geoloc%2CplaceDisplayName", "answer": {"_geoloc": {"lat": 47.02807, "lon": 10.3161}, "hotelName": "Hotel Garni Alpenland", "objectID": "1838386", "placeDisplayName": "Ischgl, Tyrol"}}
