@@ -2,8 +2,8 @@
 
 - ids_due: 0
 - ids_found: 0
-- hotels_priced: 120
-- nights: 17138
-- errors: 99
+- hotels_priced: 60
+- nights: 9517
+- errors: 81
 - shared_codes: 0
 - ids_coverage: 233/302 hotels on seekda, d_edge, simplebooking, hotelnetsolutions, ericsoft, synxis, blastness
