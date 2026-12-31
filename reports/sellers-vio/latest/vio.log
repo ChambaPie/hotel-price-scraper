@@ -1,1 +1,6 @@
-10:45:59 vio: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 277, 'priced': 34127, 'available': 12120, 'errors': 0, 'stored_nights': 140812, 'ids_coverage': '1222/1500'}
+14:06:24 id Color Bay Family Village: not found    km
+14:06:25 id Hotel Lagrein: ok 4219676 Hotel Lagrein 0.01 km
+14:06:25 id Hotel Caminetto: ok 1630884 Hotel Caminetto 0.01 km
+14:06:30 id Grand Hôtel du Lac: not found 1141489 Du Lac Et Du Parc Grand Resort 314.66 km
+14:06:34 id Hotel General: not found 1312806 B&B HOTEL Vitoria General Álav 1530.22 km
+14:36:47 vio: {'ids_due': 5, 'ids_found': 2, 'ids_missed': 3, 'calls': 285, 'priced': 25369, 'available': 7699, 'errors': 0, 'stored_nights': 140206, 'ids_coverage': '1223/1500'}
