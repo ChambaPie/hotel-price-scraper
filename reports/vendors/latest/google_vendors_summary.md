@@ -1,72 +1,72 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 152 of 186 due (1 with a list of sellers); coverage 555/1500; official site listed for 295, website address known for 771.
+Checked 50 of 50 due (8 with a list of sellers); coverage 555/1500; official site listed for 296, website address known for 777.
 
 | vendor | hotels |
 |---|---|
 | Booking.com | 469 |
-| Priceline | 347 |
-| Hotels.com | 337 |
-| Official site | 295 |
-| Expedia | 291 |
-| Bluepillow.com | 269 |
-| Etrip.net | 257 |
-| Vio.com | 256 |
-| goseek.com | 256 |
-| Agoda | 241 |
-| Trip.com | 225 |
-| Travelocity.com | 221 |
-| Super.com | 219 |
-| Tripening Hotels | 191 |
-| dealbase.com | 189 |
-| Reserving | 176 |
-| eDreams | 175 |
-| CheapTickets.com | 174 |
-| Orbitz.com | 171 |
-| Wego.com | 160 |
-| Tripadvisor.com | 137 |
-| Qantas Hotels | 125 |
-| trivago DEALS | 121 |
-| Evendo | 96 |
-| TravelUp | 90 |
+| Priceline | 348 |
+| Hotels.com | 340 |
+| Official site | 296 |
+| Expedia | 293 |
+| Bluepillow.com | 273 |
+| Etrip.net | 262 |
+| goseek.com | 260 |
+| Vio.com | 259 |
+| Agoda | 243 |
+| Trip.com | 228 |
+| Travelocity.com | 223 |
+| Super.com | 220 |
+| Tripening Hotels | 198 |
+| dealbase.com | 192 |
+| Reserving | 179 |
+| CheapTickets.com | 177 |
+| eDreams | 174 |
+| Orbitz.com | 173 |
+| Wego.com | 163 |
+| Tripadvisor.com | 140 |
+| Qantas Hotels | 128 |
+| trivago DEALS | 123 |
+| Evendo | 97 |
+| TravelUp | 92 |
 | Traveluro | 86 |
-| Catchit.com | 80 |
+| Catchit.com | 81 |
+| Kiwi.com | 71 |
 | Clicktrip.com | 70 |
-| Kiwi.com | 69 |
 | Hotelscombined.com | 64 |
-| Best Hotel Deals | 62 |
-| Stayforlong | 59 |
+| Best Hotel Deals | 63 |
+| Stayforlong | 61 |
 | KAYAK.com | 58 |
-| Hotel Booking Zone | 56 |
+| Hotel Booking Zone | 55 |
 | klook | 55 |
 | Closest Hotel | 53 |
 | müv AI | 51 |
 | Expedia.ca | 49 |
-| ZenHotels.com | 47 |
+| ZenHotels.com | 48 |
 | HolidayCheck.at | 45 |
 | Bluepillow.ca | 41 |
-| momondo.com | 33 |
+| momondo.com | 36 |
 | Prestigia.com | 33 |
 | BusinessHotels.com | 31 |
 | Michelin Guide Hotels | 26 |
 | Tripadvisor.ca | 26 |
 | HomeToGo | 25 |
+| Volemos.com hotels | 25 |
 | CHECK24 | 24 |
 | Skyscanner | 24 |
 | Hotel prive | 24 |
-| Volemos.com hotels | 24 |
 | Tablet Hotels | 24 |
 | HolidayCheck.de | 19 |
 | trivago.com | 18 |
-| upps | 16 |
-| Bookhotel.direct | 16 |
+| upps | 17 |
+| Bookhotel.direct | 17 |
 | SKYLARK | 16 |
 | Reservation Day | 16 |
 | mrandmrssmith.com | 16 |
 | Esquiades.com | 14 |
 | CHECK24.de | 13 |
 | Bed-and-Breakfast.it | 12 |
-| Hotelsnest.com | 11 |
+| Hotelsnest.com | 12 |
 | hutchgo (Hutchison Travel Limited) | 10 |
 | Hotelscombined.ca | 9 |
 | Preferred Hotels & Resorts | 7 |
@@ -81,11 +81,11 @@ Checked 152 of 186 due (1 with a list of sellers); coverage 555/1500; official s
 | Free cancellation until 20 Jan | 2 |
 | EcoHotels.com | 2 |
 | Travelcircus | 2 |
+| Slevomat.cz | 2 |
+| Zlavomat.sk | 2 |
 | Spadreams | 1 |
 | Weekendesk.it | 1 |
 | Free cancellation until 21 Jan | 1 |
-| Slevomat.cz | 1 |
-| Zlavomat.sk | 1 |
 | Szallas.hu | 1 |
 | Travelminit.ro | 1 |
 | Kurzwego.de Mehr als eine Übernachtung | 1 |
@@ -95,15 +95,15 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 
 | vendor = site | hotels |
 |---|---|
-| Visit site=deals.tripening.com | 111 |
-| Visit site=bluepillow.com | 69 |
-| Visit site=deals.etrip.net | 46 |
-| Visit site=cheaptickets.com | 38 |
-| Visit site=accommodation.edreams.net | 26 |
+| Visit site=deals.tripening.com | 114 |
+| Visit site=bluepillow.com | 67 |
+| Visit site=deals.etrip.net | 47 |
+| Visit site=cheaptickets.com | 41 |
+| Visit site=accommodation.edreams.net | 25 |
 | Visit site=deals.dealbase.com | 18 |
-| Visit site=h-en.reserving.com | 16 |
+| Visit site=h-en.reserving.com | 15 |
 | Visit site=evendo.com | 13 |
-| Visit site=clicktrip.com | 12 |
+| Visit site=clicktrip.com | 11 |
 | Visit site=hotelscombined.com | 10 |
 | Visit site=wego.com | 9 |
 | Visit site=hotelbookingzone.com | 9 |
@@ -113,8 +113,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=volemos.com | 8 |
 | Visit site=upps.at | 7 |
 | Visit site=deals.goseek.com | 7 |
-| Visit site=priceline.com | 7 |
 | Visit site=muvtravel.com | 6 |
+| Visit site=priceline.com | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 5 |
 | Visit site=qantas.com | 5 |
 | Visit site=super.com | 5 |
@@ -127,7 +127,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=hotelscombined.ca | 3 |
 | Visit site=as-db.rategain.com | 2 |
 | Featured in Top 20 Luxury Hotels in Dolomites - Sara Lind's Guide 2022Visit site=luxuryhotel.guru | 2 |
-| Super.com€125 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€114€114€125=super.com | 2 |
 | Visit site=businesshotels.com | 2 |
 | Visit site=tablethotels.com | 2 |
 | Visit site=api.cloudbeds.com | 2 |
@@ -175,3 +174,4 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Hotels.comFree cancellation until 23 Jan, · €117 with taxes + feesNightly base priceNightly price with taxes + feesStay=hotels.com | 1 |
 | Visit=booking.webbookingpro.com | 1 |
 | for Hotel Restaurant Hanswirt=hanswirt.com | 1 |
+| Bluepillow.caFree cancellation until 26 Apr, · €368 with taxes + feesNightly base priceNightly price with taxes + feesSt=bluepillow.ca | 1 |
