@@ -1,7 +1,4 @@
-06:26:05 Deko Rome 2027-07-27: not in the answer ([])
-06:27:05 Feliz in Roma B&B 2027-02-08: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=343
-06:27:28 Feliz in Roma B&B 2027-08-09: not in the answer ([])
-06:27:53 B&B Domus Quiritum 2027-07-11: not in the answer ([])
-06:55:00 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 181, 'priced': 121, 'available': 84, 'errors': 1, 'missing': 60, 'stored_nights': 1448, 'ids_coverage': '1268/1500'}
+10:16:06 Hotel Villa Marsili 2027-12-12: not in the answer ([])
+10:16:28 Casa Bellavista B&B 2027-01-20: not in the answer ([])
+10:16:59 Hotel Milu Florence 2027-12-20: not in the answer ([])
+10:45:51 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 191, 'available': 130, 'errors': 0, 'missing': 55, 'stored_nights': 1518, 'ids_coverage': '1268/1500'}
