@@ -1,3 +1,2 @@
-17:57:16 id Hotel Garni Alpenland: not found 556651 Alpenland Gerlos Hotel Breakfa 0.02 km
-17:57:17 took HRS's own hotel search from its results page
-18:07:25 hrs: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 246, 'priced': 6144, 'available': 1276, 'errors': 0, 'stored_nights': 93660, 'ids_coverage': '945/1500'}
+21:48:27 took HRS's own hotel search from its results page
+21:58:49 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6144, 'available': 1273, 'errors': 0, 'stored_nights': 95622, 'ids_coverage': '945/1500'}
