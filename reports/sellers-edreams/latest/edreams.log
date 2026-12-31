@@ -1,22 +1,31 @@
-10:16:32 20 searches, 122 hotel-nights priced
-10:17:08 40 searches, 248 hotel-nights priced
-10:17:44 60 searches, 380 hotel-nights priced
-10:18:20 80 searches, 472 hotel-nights priced
-10:18:52 100 searches, 534 hotel-nights priced
-10:19:27 120 searches, 607 hotel-nights priced
-10:20:00 140 searches, 643 hotel-nights priced
-10:20:49 160 searches, 839 hotel-nights priced
-10:21:42 180 searches, 1112 hotel-nights priced
-10:22:34 200 searches, 1322 hotel-nights priced
-10:23:27 220 searches, 1573 hotel-nights priced
-10:24:20 240 searches, 1844 hotel-nights priced
-10:25:21 260 searches, 2292 hotel-nights priced
-10:26:25 280 searches, 2750 hotel-nights priced
-10:27:27 300 searches, 3217 hotel-nights priced
-10:28:30 320 searches, 3703 hotel-nights priced
-10:29:30 340 searches, 4188 hotel-nights priced
-10:30:33 360 searches, 4671 hotel-nights priced
-10:31:28 380 searches, 5048 hotel-nights priced
-10:32:01 400 searches, 5110 hotel-nights priced
-10:32:35 420 searches, 5192 hotel-nights priced
-10:33:00 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 430, 'priced': 5217, 'available': 5217, 'errors': 0, 'stored_nights': 40632, 'ids_coverage': '836/1500'}
+14:06:37 id Color Bay Family Village: not found 32457511 Family-Friendly Condos - Winte 8795.84 km
+14:06:39 id Hotel Lagrein: not found 29760965 Lagrein in the Prantenbergergu 22.78 km
+14:06:39 id Hotel Caminetto: ok 145767 Hotel Caminetto 0.81 km
+14:06:41 id Grand Hôtel du Lac: not found 36308 Hôtel du Grand Lac Excelsior 5.37 km
+14:06:42 id Hotel General: not found 30338178 Hotel Sogo General Trias 9923.11 km
+14:06:43 id Bichl 761: ok 10353564 Bichl 761 0.11 km
+14:06:44 id Hotel Excelsior Dubrovnik: not found 6446 Hotel Excelsior 2.24 km
+14:06:45 id EM Europa Monetti: not found    km
+14:07:17 20 searches, 205 hotel-nights priced
+14:07:50 40 searches, 338 hotel-nights priced
+14:08:20 60 searches, 382 hotel-nights priced
+14:08:50 80 searches, 487 hotel-nights priced
+14:09:23 100 searches, 606 hotel-nights priced
+14:09:55 120 searches, 704 hotel-nights priced
+14:10:23 140 searches, 731 hotel-nights priced
+14:10:53 160 searches, 849 hotel-nights priced
+14:11:24 180 searches, 934 hotel-nights priced
+14:12:00 200 searches, 1053 hotel-nights priced
+14:12:30 220 searches, 1155 hotel-nights priced
+14:13:00 240 searches, 1264 hotel-nights priced
+14:13:31 260 searches, 1367 hotel-nights priced
+14:14:00 280 searches, 1484 hotel-nights priced
+14:14:31 300 searches, 1638 hotel-nights priced
+14:14:58 320 searches, 1714 hotel-nights priced
+14:15:30 340 searches, 1844 hotel-nights priced
+14:15:59 360 searches, 1912 hotel-nights priced
+14:16:30 380 searches, 1994 hotel-nights priced
+14:17:05 400 searches, 2160 hotel-nights priced
+14:17:39 420 searches, 2290 hotel-nights priced
+14:18:11 440 searches, 2419 hotel-nights priced
+14:18:34 edreams: {'ids_due': 8, 'ids_found': 2, 'ids_missed': 6, 'calls': 450, 'priced': 2447, 'available': 2447, 'errors': 0, 'stored_nights': 39347, 'ids_coverage': '841/1500'}
