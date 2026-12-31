@@ -1,9 +1,3 @@
-14:06:35 id Color Bay Family Village: not found 154391 Family Hotel Savini 0.24 km
-14:06:36 id Hotel Lagrein: ok 62372 Lagrein 0.13 km
-14:06:37 id Hotel Caminetto: ok 402378 Caminetto 0.04 km
-14:06:41 id Hotel General: not found 1686105 General Hotel 8522.97 km
-14:06:45 id Ventana Hotel Prague: not found 153076 Falkensteiner Hotel Prague 0.78 km
-14:06:49 id Bichl 761: not found 2073035 Ferienwohnung Braun 3.66 km
-14:06:54 id Grand Hotel Kempinski High Tatras: not found 365877 Grand Hotel Des Bains Kempinsk 817.29 km
-14:06:56 took HRS's own hotel search from its results page
-14:16:32 hrs: {'ids_due': 7, 'ids_found': 2, 'ids_missed': 5, 'calls': 246, 'priced': 6150, 'available': 1299, 'errors': 0, 'stored_nights': 93760, 'ids_coverage': '946/1500'}
+17:57:16 id Hotel Garni Alpenland: not found 556651 Alpenland Gerlos Hotel Breakfa 0.02 km
+17:57:17 took HRS's own hotel search from its results page
+18:07:25 hrs: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 246, 'priced': 6144, 'available': 1276, 'errors': 0, 'stored_nights': 93660, 'ids_coverage': '945/1500'}
