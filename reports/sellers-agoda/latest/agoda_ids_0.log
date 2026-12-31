@@ -1,5 +1,1 @@
-18:23:01 Hotel Garni Alpenland Gerlos: Locator.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("[data-selenium='autosugg
-18:23:20 id Hotel Garni Alpenland: not found 611541 Hotel Garni Alpenland 105.89 km
-18:23:22 agoda: {'ids_due': 1, 'ids_found': 0, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 1, 'ids_coverage': '1132/1500'}
+22:13:33 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '1132/1500'}
