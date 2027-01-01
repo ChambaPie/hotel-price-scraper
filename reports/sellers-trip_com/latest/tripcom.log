@@ -1,13 +1,4 @@
-01:39:58 Mala Garden Design Hotel 2027-05-06: not in the answer ([])
-01:40:20 Mala Garden Design Hotel 2027-11-04: not in the answer ([])
-01:41:45 Marrol's Boutique Hotel 2027-07-11: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=278
-01:42:16 Wellness & Spa Hotel Kaskady 2027-11-22: not in the answer ([])
-01:49:02 St. Joseph's 2027-09-26: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=390
-01:54:18 Alpin Resort Sacher 2027-11-22: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=381
-02:09:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 139, 'priced': 75, 'available': 47, 'errors': 3, 'missing': 64, 'stored_nights': 1395, 'ids_coverage': '1271/1500'}
+05:30:50 Hotel Rundeck 2027-02-25: not in the answer ([])
+05:31:12 Hotel Rundeck 2027-08-26: not in the answer ([])
+05:31:37 Sportalm 2027-12-15: not in the answer ([])
+06:00:55 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 118, 'priced': 40, 'available': 20, 'errors': 0, 'missing': 78, 'stored_nights': 1360, 'ids_coverage': '1271/1500'}
