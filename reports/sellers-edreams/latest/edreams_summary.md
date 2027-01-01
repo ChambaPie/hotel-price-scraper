@@ -1,3 +1,3 @@
 ## eDreams
 
-Hotels found on eDreams: 843/1500 (this pass: 4 found, 3 not found of 7 looked up). Prices: 450 searches, 2446 hotel-nights priced; 39324 nights stored; 0 errors.
+Hotels found on eDreams: 843/1500 (this pass: 0 found, 0 not found of 0 looked up). Prices: 426 searches, 5395 hotel-nights priced; 40769 nights stored; 0 errors.

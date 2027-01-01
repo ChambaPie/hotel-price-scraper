@@ -1,31 +1,22 @@
-13:12:08 id Feelfree Nature Resort: ok 61955 Feelfree Nature Resort 0.39 km
-13:12:08 id Hotel Sun: ok 10816725 Hotel Sun 0.23 km
-13:12:09 id Hotel Calissano: ok 11215792 Hotel Calissano 0.81 km
-13:12:11 position 10217751: eDreams HTTP 500: {"errors":[{"message":"Internal server error","path":["geoAccommodationLocation"],; from its search instead
-13:12:11 id Hotel Les Rochers: not found 10885375 Les Rochers 53.89 km
-13:12:12 id Hotel Buca di Bacco: ok 7973 Hotel Buca di Bacco 0.03 km
-13:12:15 id Hotel LANDHOF: not found 60687 Landhof Ellmau 1.61 km
-13:12:17 id Hotel Chopok: not found 9127012 Hotel Chopok 3.54 km
-13:12:55 20 searches, 209 hotel-nights priced
-13:13:28 40 searches, 340 hotel-nights priced
-13:13:59 60 searches, 385 hotel-nights priced
-13:14:34 80 searches, 489 hotel-nights priced
-13:15:06 100 searches, 604 hotel-nights priced
-13:15:39 120 searches, 705 hotel-nights priced
-13:16:09 140 searches, 732 hotel-nights priced
-13:16:40 160 searches, 857 hotel-nights priced
-13:17:12 180 searches, 944 hotel-nights priced
-13:17:50 200 searches, 1069 hotel-nights priced
-13:18:19 220 searches, 1163 hotel-nights priced
-13:18:50 240 searches, 1279 hotel-nights priced
-13:19:22 260 searches, 1378 hotel-nights priced
-13:19:53 280 searches, 1486 hotel-nights priced
-13:20:27 300 searches, 1631 hotel-nights priced
-13:20:56 320 searches, 1731 hotel-nights priced
-13:21:33 340 searches, 1859 hotel-nights priced
-13:22:04 360 searches, 1916 hotel-nights priced
-13:22:35 380 searches, 1994 hotel-nights priced
-13:23:14 400 searches, 2169 hotel-nights priced
-13:23:49 420 searches, 2289 hotel-nights priced
-13:24:27 440 searches, 2415 hotel-nights priced
-13:24:50 edreams: {'ids_due': 7, 'ids_found': 4, 'ids_missed': 3, 'calls': 450, 'priced': 2446, 'available': 2446, 'errors': 0, 'stored_nights': 39324, 'ids_coverage': '843/1500'}
+17:03:47 20 searches, 72 hotel-nights priced
+17:04:22 40 searches, 150 hotel-nights priced
+17:04:55 60 searches, 190 hotel-nights priced
+17:05:39 80 searches, 348 hotel-nights priced
+17:06:31 100 searches, 604 hotel-nights priced
+17:07:22 120 searches, 825 hotel-nights priced
+17:08:12 140 searches, 1076 hotel-nights priced
+17:09:02 160 searches, 1331 hotel-nights priced
+17:10:01 180 searches, 1732 hotel-nights priced
+17:11:05 200 searches, 2253 hotel-nights priced
+17:12:08 220 searches, 2684 hotel-nights priced
+17:13:12 240 searches, 3201 hotel-nights priced
+17:14:16 260 searches, 3669 hotel-nights priced
+17:15:20 280 searches, 4190 hotel-nights priced
+17:16:14 300 searches, 4578 hotel-nights priced
+17:16:48 320 searches, 4646 hotel-nights priced
+17:17:21 340 searches, 4740 hotel-nights priced
+17:17:57 360 searches, 4832 hotel-nights priced
+17:18:40 380 searches, 5010 hotel-nights priced
+17:19:26 400 searches, 5248 hotel-nights priced
+17:20:05 420 searches, 5368 hotel-nights priced
+17:20:21 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 426, 'priced': 5395, 'available': 5395, 'errors': 0, 'stored_nights': 40769, 'ids_coverage': '843/1500'}
