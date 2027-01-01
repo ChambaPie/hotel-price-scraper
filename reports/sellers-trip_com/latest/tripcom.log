@@ -1,10 +1,13 @@
-21:48:59 Hotel Waldhaus Sils 2027-09-16: not in the answer ([])
-21:49:21 Parkhotel Margna Superior 2027-01-07: not in the answer ([])
-21:49:45 Hotel Etoile 2027-05-25: not in the answer ([])
-21:56:17 Hotel Aurora 2027-03-07: Page.goto: Timeout 60000ms exceeded.
+01:39:58 Mala Garden Design Hotel 2027-05-06: not in the answer ([])
+01:40:20 Mala Garden Design Hotel 2027-11-04: not in the answer ([])
+01:41:45 Marrol's Boutique Hotel 2027-07-11: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=328
-22:17:48 Hotel der Berghof 2027-08-27: Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=278
+01:42:16 Wellness & Spa Hotel Kaskady 2027-11-22: not in the answer ([])
+01:49:02 St. Joseph's 2027-09-26: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=371
-22:19:19 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 114, 'priced': 41, 'available': 17, 'errors': 2, 'missing': 73, 'stored_nights': 1368, 'ids_coverage': '1271/1500'}
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=390
+01:54:18 Alpin Resort Sacher 2027-11-22: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=381
+02:09:41 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 139, 'priced': 75, 'available': 47, 'errors': 3, 'missing': 64, 'stored_nights': 1395, 'ids_coverage': '1271/1500'}
