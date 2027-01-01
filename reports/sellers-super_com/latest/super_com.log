@@ -1,17 +1,7 @@
-13:11:52 id Feelfree Nature Resort: not found jB15326l Haus Gertraud 0.34 km (6 hotels in the area)
-13:11:52 id Hotel Sun: not found lXaPDQ5j Residence Klementhof - A 208 3 0.31 km (15 hotels in the area)
-13:11:52 id Hotel Calissano: ok jmokazBW Residence Calissano 0.01 km (47 hotels in the area)
-13:11:52 id Hotel Les Rochers: not found RG6rxoGe Hotel Chalet Valdotain 3.27 km (3 hotels in the area)
-13:12:06 id Hotel Buca di Bacco: not found WEV4AB4l Positamy 0.34 km (7 hotels in the area)
-13:12:06 id Hotel LANDHOF: not found vlnp8v7G Tirol Lodge 0.83 km (9 hotels in the area)
-13:12:06 id Hotel Klarov: ok DlZ804GJ Hotel Klarov 0.01 km (780 hotels in the area)
-13:12:06 id Hotel Continental: not found Bj13QOdW Hotel Mon Repos 0.23 km (68 hotels in the area)
-13:12:11 id Hotel Chopok: not found GDgryPpj Chata Marga 0.77 km (15 hotels in the area)
-13:12:45 21 searches, 4 hotel-nights priced
-13:13:35 41 searches, 8 hotel-nights priced
-13:14:36 61 searches, 24 hotel-nights priced
-13:14:48 area 56145 2027-06-07: Error: recommender.getUnauthMapView HTTP 503: {"error":{"message":"Request failed with status code 503","code":-32603,"d
-13:15:36 80 searches, 52 hotel-nights priced
-13:16:44 100 searches, 66 hotel-nights priced
-13:17:38 120 searches, 87 hotel-nights priced
-13:18:06 super.com: {'ids_due': 9, 'ids_found': 2, 'ids_missed': 7, 'calls': 128, 'priced': 92, 'available': 92, 'errors': 1, 'stored_nights': 2615, 'ids_coverage': '651/1500'}
+17:03:53 20 searches, 15 hotel-nights priced
+17:04:36 40 searches, 38 hotel-nights priced
+17:05:23 60 searches, 50 hotel-nights priced
+17:06:16 80 searches, 57 hotel-nights priced
+17:06:58 100 searches, 75 hotel-nights priced
+17:07:53 120 searches, 100 hotel-nights priced
+17:07:56 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 100, 'available': 100, 'errors': 0, 'stored_nights': 2623, 'ids_coverage': '651/1500'}
