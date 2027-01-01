@@ -1,7 +1,1 @@
-13:11:33 id Feelfree Nature Resort: ok 9685062 Feelfree Nature Resort 0.04 km
-13:11:34 id Hotel Sun: ok 2178791 Hotel Sun 0.0 km
-13:11:34 id Hotel Calissano: ok 1662127 Hotel Calissano 0.02 km
-13:11:38 id Hotel Les Rochers: not found 1583915 Hôtel-Restaurant "Les Rochers" 122.73 km
-13:11:38 id Hotel Buca di Bacco: ok 1401118 Hotel Buca Di Bacco 0.01 km
-13:11:41 id Hotel Chopok: ok 1604415 Hotel CHOPOK 0.0 km
-13:41:54 vio: {'ids_due': 6, 'ids_found': 5, 'ids_missed': 1, 'calls': 283, 'priced': 27171, 'available': 10028, 'errors': 0, 'stored_nights': 133955, 'ids_coverage': '1222/1500'}
+17:33:07 vio: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 276, 'priced': 23204, 'available': 7130, 'errors': 0, 'stored_nights': 138107, 'ids_coverage': '1222/1500'}
