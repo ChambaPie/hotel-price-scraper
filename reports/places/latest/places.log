@@ -1,8 +1,9 @@
-18:00:41 praha: 2 properties, 2615 feature points, 2 cities, 10 s
-18:02:11 nord-est: 2 properties, 48393 feature points, 12 cities, 90 s
+18:28:31 nord-ovest: 2 properties, 19176 feature points, 3 cities, 228 s
+18:34:49 nord-est: 1 properties, 514 feature points, 0 cities, 378 s
+18:39:22 sud: 1 properties, 3708 feature points, 0 cities, 273 s
 ## Type of place
 
-Processed 4 of 4 due from 2 OpenStreetMap extracts (674 MB, 0 failed); coverage 1500/1500.
+Processed 4 of 4 due from 3 OpenStreetMap extracts (1656 MB, 0 failed); coverage 1500/1500.
 
-Tags: mountain 538, city 505, vineyards 433, ski 374, beach 365, old_town 361, major_city 318, sea 281, countryside 212, lake 136, thermal 136
+Tags: mountain 541, city 505, vineyards 430, ski 376, beach 365, old_town 361, major_city 319, sea 282, countryside 208, lake 136, thermal 132
 
