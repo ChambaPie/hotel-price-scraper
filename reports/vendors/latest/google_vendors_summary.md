@@ -1,6 +1,6 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 9 of 9 due (4 with a list of sellers); coverage 605/1500; official site listed for 329, website address known for 817.
+Checked 0 of 0 due (0 with a list of sellers); coverage 605/1500; official site listed for 329, website address known for 817.
 
 | vendor | hotels |
 |---|---|
@@ -115,8 +115,8 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=volemos.com | 8 |
 | Visit site=upps.at | 7 |
 | Visit site=muvtravel.com | 6 |
-| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
 | Visit site=super.com | 6 |
+| Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
 | Visit site=priceline.com | 6 |
 | Visit site=qantas.com | 5 |
 | Visit site=visit.guide | 5 |
