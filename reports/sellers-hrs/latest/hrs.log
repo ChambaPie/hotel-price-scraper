@@ -1,2 +1,8 @@
-09:20:51 took HRS's own hotel search from its results page
-09:31:30 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6144, 'available': 1307, 'errors': 0, 'stored_nights': 95622, 'ids_coverage': '945/1500'}
+13:11:42 id Hotel Sun: ok 86165 Hotel Sun 0.01 km
+13:11:43 id Hotel Calissano: ok 541498 Calissano 0.01 km
+13:11:47 id Hotel Les Rochers: ok 445477 Les Rochers 0.4 km
+13:11:47 id Hotel Buca di Bacco: ok 9053 Hotel Buca Di Bacco 0.0 km
+13:11:51 id Hotel Klarov: not found 879315 Hotel Mala Stana 1.29 km
+13:11:55 id Hotel Chopok: not found 1181506 Kyriad Marvelous Hotel 5576.91 km
+13:11:57 took HRS's own hotel search from its results page
+13:21:56 hrs: {'ids_due': 6, 'ids_found': 4, 'ids_missed': 2, 'calls': 252, 'priced': 6168, 'available': 1319, 'errors': 0, 'stored_nights': 95646, 'ids_coverage': '948/1500'}
