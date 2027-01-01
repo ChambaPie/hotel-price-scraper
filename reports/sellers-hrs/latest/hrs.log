@@ -1,27 +1,2 @@
-05:30:13 took HRS's own hotel search from its results page
-05:30:13 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:14 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:15 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:16 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:17 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:18 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:19 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:20 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:21 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:22 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:23 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:24 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:25 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:26 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:27 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:28 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:29 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:30 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:31 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:32 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:33 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:34 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:35 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:36 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:37 2027-01-29 (25 hotels): HRS HTTP 429: Client Rate Limit Exceeded
-05:30:41 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 25, 'stored_nights': 89478, 'ids_coverage': '945/1500'}
+09:20:51 took HRS's own hotel search from its results page
+09:31:30 hrs: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 246, 'priced': 6144, 'available': 1307, 'errors': 0, 'stored_nights': 95622, 'ids_coverage': '945/1500'}
