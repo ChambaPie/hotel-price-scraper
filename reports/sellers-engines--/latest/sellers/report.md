@@ -2,22 +2,22 @@
 
 ## Official websites: booking engines
 
-1005 of 1500 watched hotels have an official website in OpenStreetMap; 884 answered.
+1031 of 1500 watched hotels have an official website in OpenStreetMap; 914 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 416 |
-| simplebooking | 98 |
-| synxis | 66 |
-| seekda | 61 |
+| (not recognised) | 431 |
+| simplebooking | 102 |
+| synxis | 70 |
+| seekda | 60 |
+| bookingexpert | 30 |
 | d_edge | 30 |
-| bookingexpert | 29 |
-| vertical_booking | 20 |
-| blastness | 19 |
+| vertical_booking | 22 |
+| blastness | 20 |
 | hotelnetsolutions | 14 |
-| ericsoft | 12 |
+| ericsoft | 13 |
+| krossbooking | 12 |
 | mews | 10 |
-| krossbooking | 10 |
 | casablanca | 9 |
 | wubook | 9 |
 | feratel | 8 |
@@ -38,14 +38,15 @@
 | bedzzle | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
+| smoobu | 1 |
 | profitroom | 1 |
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 10
-- book2.nozio.com: 3
+- secure-reservation.cloud: 9
+- book2.nozio.com: 4
+- booking.ireservation.it: 3
 - hospitality-guest.teamsystem.cloud: 3
-- booking.ireservation.it: 2
 - bookingsuedtirol.com: 2
 - reservations.fontanellestate.com: 2
 - at_kh_0027.officialbookings.com: 1
@@ -60,6 +61,7 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - hochkoenig.at: 1
 - dachsteinkoenig-familux.samera.one: 1
 - krallerhof.hotelcockpit.at: 1
+- buchen.landhof.com: 1
 - cognitoforms.com: 1
 - derpostwirt.at: 1
 - booking.laschensky.at: 1
@@ -81,6 +83,5 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - book.praetschli.ch: 1
 - booking.luganodante.com: 1
 - tbooking.toubiz.de: 1
-- booking.schluessel-beckenried.ch: 1
 
-Sites not answering 200: 403 x66, 503 x11, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x6, error: timed out x6, 202 x3, error: [Errno 101] Network is unreachable x3
+Sites not answering 200: 403 x66, 503 x12, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: timed out x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, 500 x2
