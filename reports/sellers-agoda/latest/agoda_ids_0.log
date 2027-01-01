@@ -1,5 +1,1 @@
-13:37:05 id Hotel Les Rochers: not found 390962 Hotel-Restaurant "Les Rochers" 122.73 km
-13:37:08 id Hotel Klarov: ok 112794 Boutique Hotel Klarov Prague 0.01 km
-13:37:10 id Hotel Continental: ok 176568 Hotel Continental Wellness & S 0.01 km
-13:37:13 id Hotel Chopok: ok 245185 Wellness Hotel Chopok 0.02 km
-13:37:15 agoda: {'ids_due': 4, 'ids_found': 3, 'ids_missed': 1, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '1135/1500'}
+17:28:00 agoda: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 0, 'priced': 0, 'available': 0, 'errors': 0, 'ids_coverage': '1135/1500'}
