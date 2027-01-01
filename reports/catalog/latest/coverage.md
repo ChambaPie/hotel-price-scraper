@@ -1,4 +1,4 @@
-## Coverage: 3977 of 5931 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3966 of 5931 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -20,6 +20,7 @@
 | Banja Luka | BA | 7 |
 | Strasbourg | FR | 7 |
 | Lido di Iesolo | IT | 7 |
+| Neustift im Stubaital | AT | 6 |
 | Wien | AT | 6 |
 | Karlovy Vary | CZ | 6 |
 | Sesto San Giovanni | IT | 6 |
@@ -39,6 +40,5 @@
 | Krakow | PL | 5 |
 | Stari Grad | RS | 5 |
 | Salzburg | AT | 4 |
-| Neustift im Stubaital | AT | 4 |
 | Sölden | AT | 4 |
 | Ischgl | AT | 4 |
