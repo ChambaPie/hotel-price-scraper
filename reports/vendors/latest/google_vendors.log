@@ -1,58 +1,67 @@
+13:52:01 Hotel Sun: 5 vendors: Tripadvisor.com, Stayforlong, Reserving, momondo.com, Super.com
+13:52:21 Hotel Calissano: 26 vendors + official site: Expedia, Official site, goseek.com, Super.com, trivago DEALS, Traveluro, Booking.com, Priceline, Tripadvisor.com, KAYAK.com, Hotels.com, Trip.com, Bes
+13:52:31 Hotel Les Rochers: 0 vendors: 
+13:53:18 Hotel Buca di Bacco: 0 vendors: 
+13:53:26 Feelfree Nature Resort: 0 vendors: 
+13:53:46 Hotel Klarov: 20 vendors + official site: Expedia, Official site, Trip.com, Booking.com, Priceline, Super.com, Vio.com, Hotels.com, goseek.com, Etrip.net, Travelocity.com, Orbitz.com, Closest 
+13:54:36 Hotel Continental: 16 vendors + official site: Official site, Hotels.com, Super.com, Expedia, Booking.com, Priceline, Vio.com, ZenHotels.com, Travelocity.com, Orbitz.com, TravelUp, eDreams, Bluepil
+13:54:44 Hotel Chopok: 0 vendors: 
+13:54:53 Hotel LANDHOF: 0 vendors: 
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 602/1500; official site listed for 327, website address known for 815.
+Checked 9 of 9 due (4 with a list of sellers); coverage 605/1500; official site listed for 329, website address known for 817.
 
 | vendor | hotels |
 |---|---|
-| Booking.com | 510 |
-| Hotels.com | 370 |
-| Priceline | 369 |
-| Official site | 327 |
-| Expedia | 326 |
+| Booking.com | 512 |
+| Hotels.com | 372 |
+| Priceline | 371 |
+| Official site | 329 |
+| Expedia | 328 |
 | Bluepillow.com | 301 |
-| Vio.com | 280 |
-| goseek.com | 279 |
-| Etrip.net | 279 |
-| Agoda | 264 |
-| Travelocity.com | 254 |
-| Trip.com | 251 |
-| Super.com | 240 |
-| Tripening Hotels | 221 |
-| dealbase.com | 208 |
-| CheapTickets.com | 204 |
-| Orbitz.com | 202 |
-| eDreams | 197 |
-| Reserving | 193 |
-| Wego.com | 176 |
-| Tripadvisor.com | 149 |
-| Qantas Hotels | 144 |
+| Vio.com | 282 |
+| Etrip.net | 281 |
+| goseek.com | 280 |
+| Agoda | 263 |
+| Travelocity.com | 256 |
+| Trip.com | 252 |
+| Super.com | 243 |
+| Tripening Hotels | 224 |
+| dealbase.com | 209 |
+| CheapTickets.com | 207 |
+| Orbitz.com | 205 |
+| eDreams | 199 |
+| Reserving | 195 |
+| Wego.com | 177 |
+| Tripadvisor.com | 151 |
+| Qantas Hotels | 145 |
 | trivago DEALS | 136 |
-| Evendo | 106 |
-| TravelUp | 101 |
-| Traveluro | 91 |
+| Evendo | 107 |
+| TravelUp | 102 |
+| Traveluro | 92 |
 | Catchit.com | 89 |
 | Clicktrip.com | 80 |
 | Kiwi.com | 76 |
-| Best Hotel Deals | 72 |
-| Hotelscombined.com | 71 |
-| Stayforlong | 67 |
-| KAYAK.com | 64 |
-| Closest Hotel | 60 |
-| klook | 60 |
+| Best Hotel Deals | 73 |
+| Hotelscombined.com | 72 |
+| Stayforlong | 68 |
+| KAYAK.com | 65 |
+| Closest Hotel | 61 |
+| klook | 61 |
+| ZenHotels.com | 56 |
 | müv AI | 55 |
-| ZenHotels.com | 55 |
-| Hotel Booking Zone | 54 |
+| Hotel Booking Zone | 53 |
 | Expedia.ca | 49 |
+| momondo.com | 47 |
 | HolidayCheck.at | 45 |
-| momondo.com | 45 |
 | Bluepillow.ca | 41 |
 | BusinessHotels.com | 35 |
 | Prestigia.com | 35 |
 | Michelin Guide Hotels | 27 |
-| HomeToGo | 26 |
+| HomeToGo | 27 |
 | Tripadvisor.ca | 26 |
 | Skyscanner | 26 |
-| Volemos.com hotels | 25 |
+| Volemos.com hotels | 26 |
 | CHECK24 | 24 |
 | trivago.com | 24 |
 | Tablet Hotels | 24 |
@@ -98,7 +107,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 |---|---|
 | Visit site=deals.tripening.com | 120 |
 | Visit site=bluepillow.com | 73 |
-| Visit site=deals.etrip.net | 51 |
+| Visit site=deals.etrip.net | 53 |
 | Visit site=cheaptickets.com | 50 |
 | Visit site=accommodation.edreams.net | 24 |
 | Visit site=deals.dealbase.com | 21 |
@@ -107,17 +116,17 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=evendo.com | 13 |
 | Visit site=hotelscombined.com | 12 |
 | Visit site=wego.com | 10 |
-| Visit site=hotelbookingzone.com | 9 |
 | HolidayCheck.atTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.at | 9 |
 | Visit site=bluepillow.ca | 8 |
+| Visit site=hotelbookingzone.com | 8 |
 | Visit site=hotelprive.net | 8 |
 | Visit site=deals.goseek.com | 8 |
 | Visit site=volemos.com | 8 |
 | Visit site=upps.at | 7 |
 | Visit site=muvtravel.com | 6 |
 | Bluepillow.comTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees€=bluepillow.com | 6 |
+| Visit site=super.com | 6 |
 | Visit site=priceline.com | 6 |
-| Visit site=super.com | 5 |
 | Visit site=qantas.com | 5 |
 | Visit site=visit.guide | 5 |
 | Visit site=bed-and-breakfast.it | 5 |
@@ -132,6 +141,7 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Visit site=businesshotels.com | 2 |
 | Visit site=tablethotels.com | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total wi=book.krossbooking.com | 2 |
+| Visit site=hometogo.com | 2 |
 | Visit site=reservations.bookvisit.com | 2 |
 | Visit site=booking.com | 2 |
 | Visit site=api.cloudbeds.com | 2 |
@@ -142,7 +152,6 @@ Where Google's "Visit site" links lead (vendor = its own web address, hotels):
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay tota=as-db.rategain.com | 2 |
 | Visit site=catchit.com | 2 |
 | HolidayCheck.deTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total with taxes + fees=holidaycheck.de | 2 |
-| trivago DEALS€137 with taxes + feesNightly base priceNightly price with taxes + feesStay total with taxes + fees€119€119=trivago.deals | 2 |
 | Official siteTotal per nightNightly price with taxes + feesNightly price with taxes + feesStay total=api.mews.com | 2 |
 | Visit site=ibe.seekda.com | 2 |
 | Visit site=cst-cm-channel-533.viomassl.com | 2 |
