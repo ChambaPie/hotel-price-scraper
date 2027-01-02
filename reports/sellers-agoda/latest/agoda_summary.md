@@ -1,7 +1,7 @@
 ## Agoda (ids)
 
-- ids_due: 2
-- ids_found: 2
+- ids_due: 0
+- ids_found: 0
 - ids_missed: 0
 - calls: 0
 - priced: 0
