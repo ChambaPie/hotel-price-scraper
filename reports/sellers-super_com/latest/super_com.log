@@ -1,7 +1,13 @@
-08:26:57 20 searches, 145 hotel-nights priced
-08:27:57 40 searches, 218 hotel-nights priced
-08:28:45 60 searches, 248 hotel-nights priced
-08:29:36 80 searches, 262 hotel-nights priced
-08:30:20 100 searches, 276 hotel-nights priced
-08:30:46 120 searches, 283 hotel-nights priced
-08:30:50 super.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 283, 'available': 283, 'errors': 0, 'stored_nights': 2799, 'ids_coverage': '651/1500'}
+12:16:53 id Der Brandstetterhof: not found yWL8dKAW All In Resort Schwarzbrunn 0.1 km (3 hotels in the area)
+12:16:53 id Hotel Klosterbräu & SPA: not found z0Gq9mG8 Post Seefeld - Wellnesshotel T 0.15 km (27 hotels in the area)
+12:16:53 id Berghotel Rehlegg: ok AGv16PjX Berghotel Rehlegg 0.02 km (10 hotels in the area)
+12:16:53 id Aleph Rome Hotel Curio Collection b: ok AGv2XPGX Aleph Rome Hotel Curio Collect 0.0 km (2617 hotels in the area)
+12:17:05 id Il San Pietro Di Positano: not found WeVL8o7l La Maliosa d'Arienzo 0.65 km (7 hotels in the area)
+12:17:05 id Hotel Cubo: ok 7lobm5W6 Hotel Cubo 0.01 km (128 hotels in the area)
+12:17:48 22 searches, 18 hotel-nights priced
+12:18:38 42 searches, 31 hotel-nights priced
+12:19:53 62 searches, 205 hotel-nights priced
+12:20:59 82 searches, 254 hotel-nights priced
+12:21:55 102 searches, 283 hotel-nights priced
+12:22:34 122 searches, 293 hotel-nights priced
+12:22:43 super.com: {'ids_due': 6, 'ids_found': 3, 'ids_missed': 3, 'calls': 126, 'priced': 293, 'available': 293, 'errors': 0, 'stored_nights': 2809, 'ids_coverage': '655/1500'}
