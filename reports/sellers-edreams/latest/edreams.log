@@ -1,30 +1,26 @@
-12:16:32 id Der Brandstetterhof: not found    km
-12:16:33 id Hotel Klosterbräu & SPA: not found    km
-12:16:34 id Berghotel Rehlegg: ok 34367 Berghotel Rehlegg 0.24 km
-12:16:36 id Aleph Rome Hotel Curio Collection b: not found 78695 Aleph Rome Hotel 0.25 km
-12:16:36 id Il San Pietro Di Positano: ok 10018210 Il San Pietro di Positano 0.28 km
-12:16:37 id Hotel Cubo: ok 143515 Cubo 1.03 km
-12:17:09 20 searches, 150 hotel-nights priced
-12:17:43 40 searches, 284 hotel-nights priced
-12:18:13 60 searches, 329 hotel-nights priced
-12:18:48 80 searches, 581 hotel-nights priced
-12:19:24 100 searches, 725 hotel-nights priced
-12:19:56 120 searches, 842 hotel-nights priced
-12:20:28 140 searches, 906 hotel-nights priced
-12:21:04 160 searches, 1037 hotel-nights priced
-12:21:35 180 searches, 1078 hotel-nights priced
-12:22:04 200 searches, 1173 hotel-nights priced
-12:22:38 220 searches, 1307 hotel-nights priced
-12:23:17 240 searches, 1515 hotel-nights priced
-12:23:50 260 searches, 1718 hotel-nights priced
-12:24:26 280 searches, 1862 hotel-nights priced
-12:25:17 300 searches, 2092 hotel-nights priced
-12:26:06 320 searches, 2342 hotel-nights priced
-12:26:40 340 searches, 2459 hotel-nights priced
-12:27:10 360 searches, 2535 hotel-nights priced
-12:27:47 380 searches, 2678 hotel-nights priced
-12:28:18 400 searches, 2819 hotel-nights priced
-12:28:54 420 searches, 2937 hotel-nights priced
-12:29:31 440 searches, 3044 hotel-nights priced
-12:29:37 441 searches, 3050 hotel-nights priced
-12:29:41 edreams: {'ids_due': 6, 'ids_found': 3, 'ids_missed': 3, 'calls': 441, 'priced': 3050, 'available': 3050, 'errors': 0, 'stored_nights': 39415, 'ids_coverage': '843/1500'}
+16:07:59 20 searches, 50 hotel-nights priced
+16:08:43 40 searches, 87 hotel-nights priced
+16:09:23 60 searches, 185 hotel-nights priced
+16:09:55 80 searches, 249 hotel-nights priced
+16:10:28 100 searches, 367 hotel-nights priced
+16:10:58 120 searches, 408 hotel-nights priced
+16:11:29 Relais Casali della Cisterna 2027-05-14: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+16:11:29 Relais Casali della Cisterna 2027-09-13: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"INT-01","se
+16:11:29 122 searches, 411 hotel-nights priced
+16:12:26 142 searches, 446 hotel-nights priced
+16:13:04 162 searches, 480 hotel-nights priced
+16:13:40 182 searches, 1015 hotel-nights priced
+16:14:14 202 searches, 1568 hotel-nights priced
+16:14:47 222 searches, 2137 hotel-nights priced
+16:15:20 242 searches, 2680 hotel-nights priced
+16:15:44 NH Collection Olomouc Congress 2027-06-10: HTTP 500: {"errors":[{"message":"Internal server error","path":["searchAccommodation"],"extensions":{"code":"ERR-01","se
+16:15:51 261 searches, 2891 hotel-nights priced
+16:16:21 281 searches, 3279 hotel-nights priced
+16:16:51 301 searches, 3709 hotel-nights priced
+16:17:21 321 searches, 4104 hotel-nights priced
+16:17:51 341 searches, 4508 hotel-nights priced
+16:18:21 361 searches, 4538 hotel-nights priced
+16:18:56 381 searches, 4629 hotel-nights priced
+16:19:28 401 searches, 4660 hotel-nights priced
+16:20:00 421 searches, 4800 hotel-nights priced
+16:20:19 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 426, 'priced': 4870, 'available': 4870, 'errors': 3, 'stored_nights': 39387, 'ids_coverage': '843/1500'}
