@@ -1,4 +1,4 @@
-## Coverage: 3966 of 5931 official 4-5* hotels matched to TripAdvisor
+## Coverage: 3974 of 5931 official 4-5* hotels matched to TripAdvisor
 
 | Town | Country | Unmatched 4-5* hotels |
 |---|---|---|
@@ -10,7 +10,6 @@
 | Kraków | PL | 17 |
 | Rome | IT | 15 |
 | Katowice | PL | 9 |
-| München | DE | 8 |
 | Budapest | HU | 8 |
 | Ancona | IT | 8 |
 | Tivat | ME | 8 |
@@ -25,6 +24,7 @@
 | Karlovy Vary | CZ | 6 |
 | Sesto San Giovanni | IT | 6 |
 | Zell am See | AT | 5 |
+| Ischgl | AT | 5 |
 | Mostar | BA | 5 |
 | Praha | CZ | 5 |
 | Nürnberg | DE | 5 |
@@ -41,4 +41,4 @@
 | Stari Grad | RS | 5 |
 | Salzburg | AT | 4 |
 | Sölden | AT | 4 |
-| Ischgl | AT | 4 |
+| St. Anton am Arlberg | AT | 4 |
