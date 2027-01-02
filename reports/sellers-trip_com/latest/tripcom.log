@@ -1,10 +1,4 @@
-12:16:30 id Aleph Rome Hotel Curio Collection b: ok 761346 Aleph Rome Hotel, Curio Collec 0.0 km
-12:16:31 id Il San Pietro Di Positano: ok 4230199 Il San Pietro di Positano 0.01 km
-12:16:32 id Hotel Cubo: ok 3043080 Hotel Cubo 0.01 km
-12:16:54 Hotel Saalbacher Hof 2027-05-18: not in the answer ([])
-12:17:19 Hotel Das Zwölferhaus 2027-05-03: not in the answer ([])
-12:17:41 Hotel Das Zwölferhaus 2027-11-01: not in the answer ([])
-12:18:44 Aktivhotel Alpendorf 2027-10-25: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.trip.com/hotels/list?flexType=1&cityId=372
-12:46:39 trip.com: {'ids_due': 3, 'ids_found': 3, 'ids_missed': 0, 'calls': 95, 'priced': 19, 'available': 6, 'errors': 1, 'missing': 76, 'stored_nights': 1334, 'ids_coverage': '1272/1500'}
+16:07:40 Neumühle Resort & Spa 2027-12-31: not in the answer ([])
+16:08:05 Hotel Ravelli Luxury Spa 2027-07-14: not in the answer ([])
+16:08:30 Relais Sant'Elena 2027-12-20: not in the answer ([])
+16:37:26 trip.com: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 120, 'priced': 44, 'available': 21, 'errors': 0, 'missing': 76, 'stored_nights': 1359, 'ids_coverage': '1272/1500'}
