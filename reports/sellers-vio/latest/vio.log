@@ -1,8 +1,1 @@
-12:16:15 id Der Brandstetterhof: ok 1674154 Der Brandstetterhof - Adults o 0.01 km
-12:16:15 id Hotel Klosterbräu & SPA: ok 1124590 Hotel Klosterbräu 0.02 km
-12:16:15 id Berghotel Rehlegg: ok 1316328 Berghotel Rehlegg 0.02 km
-12:16:16 id Aleph Rome Hotel Curio Collection b: ok 1072865 Aleph Rome Hotel Curio Collect 0.0 km
-12:16:16 id Il San Pietro Di Positano: ok 1392873 Il San Pietro di Positano 0.01 km
-12:16:16 id Hotel Cubo: ok 1670740 Hotel Cubo 0.01 km
-12:24:38 2027-07-05..2027-09-03 (5 hotels): Vio HTTP 0: 
-12:46:38 vio: {'ids_due': 6, 'ids_found': 6, 'ids_missed': 0, 'calls': 276, 'priced': 26430, 'available': 12949, 'errors': 1, 'stored_nights': 133930, 'ids_coverage': '1224/1500'}
+16:37:26 vio: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 280, 'priced': 23257, 'available': 10895, 'errors': 0, 'stored_nights': 138215, 'ids_coverage': '1224/1500'}
