@@ -1,23 +1,30 @@
-08:26:32 20 searches, 173 hotel-nights priced
-08:27:09 40 searches, 421 hotel-nights priced
-08:27:40 60 searches, 517 hotel-nights priced
-08:28:11 80 searches, 555 hotel-nights priced
-08:28:42 100 searches, 619 hotel-nights priced
-08:29:11 120 searches, 689 hotel-nights priced
-08:29:37 140 searches, 758 hotel-nights priced
-08:30:05 160 searches, 808 hotel-nights priced
-08:30:35 180 searches, 920 hotel-nights priced
-08:31:04 200 searches, 1033 hotel-nights priced
-08:31:37 220 searches, 1106 hotel-nights priced
-08:32:17 240 searches, 1260 hotel-nights priced
-08:32:53 260 searches, 1353 hotel-nights priced
-08:33:25 280 searches, 1418 hotel-nights priced
-08:33:54 300 searches, 1517 hotel-nights priced
-08:34:32 320 searches, 1668 hotel-nights priced
-08:35:06 340 searches, 1761 hotel-nights priced
-08:35:42 360 searches, 1921 hotel-nights priced
-08:36:14 380 searches, 2070 hotel-nights priced
-08:36:48 400 searches, 2157 hotel-nights priced
-08:37:19 420 searches, 2241 hotel-nights priced
-08:38:00 440 searches, 2366 hotel-nights priced
-08:38:15 edreams: {'ids_due': 0, 'ids_found': 0, 'ids_missed': 0, 'calls': 447, 'priced': 2376, 'available': 2376, 'errors': 0, 'stored_nights': 38973, 'ids_coverage': '843/1500'}
+12:16:32 id Der Brandstetterhof: not found    km
+12:16:33 id Hotel Klosterbräu & SPA: not found    km
+12:16:34 id Berghotel Rehlegg: ok 34367 Berghotel Rehlegg 0.24 km
+12:16:36 id Aleph Rome Hotel Curio Collection b: not found 78695 Aleph Rome Hotel 0.25 km
+12:16:36 id Il San Pietro Di Positano: ok 10018210 Il San Pietro di Positano 0.28 km
+12:16:37 id Hotel Cubo: ok 143515 Cubo 1.03 km
+12:17:09 20 searches, 150 hotel-nights priced
+12:17:43 40 searches, 284 hotel-nights priced
+12:18:13 60 searches, 329 hotel-nights priced
+12:18:48 80 searches, 581 hotel-nights priced
+12:19:24 100 searches, 725 hotel-nights priced
+12:19:56 120 searches, 842 hotel-nights priced
+12:20:28 140 searches, 906 hotel-nights priced
+12:21:04 160 searches, 1037 hotel-nights priced
+12:21:35 180 searches, 1078 hotel-nights priced
+12:22:04 200 searches, 1173 hotel-nights priced
+12:22:38 220 searches, 1307 hotel-nights priced
+12:23:17 240 searches, 1515 hotel-nights priced
+12:23:50 260 searches, 1718 hotel-nights priced
+12:24:26 280 searches, 1862 hotel-nights priced
+12:25:17 300 searches, 2092 hotel-nights priced
+12:26:06 320 searches, 2342 hotel-nights priced
+12:26:40 340 searches, 2459 hotel-nights priced
+12:27:10 360 searches, 2535 hotel-nights priced
+12:27:47 380 searches, 2678 hotel-nights priced
+12:28:18 400 searches, 2819 hotel-nights priced
+12:28:54 420 searches, 2937 hotel-nights priced
+12:29:31 440 searches, 3044 hotel-nights priced
+12:29:37 441 searches, 3050 hotel-nights priced
+12:29:41 edreams: {'ids_due': 6, 'ids_found': 3, 'ids_missed': 3, 'calls': 441, 'priced': 3050, 'available': 3050, 'errors': 0, 'stored_nights': 39415, 'ids_coverage': '843/1500'}
