@@ -2,48 +2,49 @@
 
 ## Official websites: booking engines
 
-1031 of 1500 watched hotels have an official website in OpenStreetMap; 914 answered.
+1025 of 1500 watched hotels have an official website in OpenStreetMap; 909 answered.
 
 | engine | hotels |
 |---|---|
-| (not recognised) | 431 |
-| simplebooking | 102 |
+| (not recognised) | 433 |
+| simplebooking | 101 |
 | synxis | 70 |
 | seekda | 60 |
-| bookingexpert | 30 |
 | d_edge | 30 |
+| bookingexpert | 28 |
 | vertical_booking | 22 |
-| blastness | 20 |
+| blastness | 19 |
 | hotelnetsolutions | 14 |
 | ericsoft | 13 |
 | krossbooking | 12 |
 | mews | 10 |
-| casablanca | 9 |
 | wubook | 9 |
-| feratel | 8 |
+| casablanca | 8 |
 | bookassist | 8 |
 | octorate | 8 |
+| feratel | 7 |
 | easybooking | 7 |
 | dirs21 | 6 |
 | reservit | 6 |
 | passepartout | 5 |
 | capcorn | 4 |
-| siteminder | 4 |
 | iperbooking | 4 |
 | scidoo | 4 |
 | zimres | 3 |
+| siteminder | 3 |
 | cloudbeds | 3 |
 | mirai | 3 |
 | slope | 3 |
-| bedzzle | 2 |
 | gastrodat | 1 |
 | reconline | 1 |
 | smoobu | 1 |
+| bedzzle | 1 |
+| hotelrunner | 1 |
 | profitroom | 1 |
 
 Booking links on other sites, engine not recognised (candidates to add to the settings):
 
-- secure-reservation.cloud: 9
+- secure-reservation.cloud: 10
 - book2.nozio.com: 4
 - booking.ireservation.it: 3
 - hospitality-guest.teamsystem.cloud: 3
@@ -82,6 +83,6 @@ Booking links on other sites, engine not recognised (candidates to add to the se
 - tschuggencollection.ch: 1
 - book.praetschli.ch: 1
 - booking.luganodante.com: 1
-- tbooking.toubiz.de: 1
+- booking.schluessel-beckenried.ch: 1
 
-Sites not answering 200: 403 x66, 503 x12, 404 x8, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x8, error: timed out x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, 500 x2
+Sites not answering 200: 403 x66, 503 x12, error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:  x9, 404 x8, error: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) x5, 202 x3, error: timed out x3, error: [Errno 101] Network is unreachable x2
