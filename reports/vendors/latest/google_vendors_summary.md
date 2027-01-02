@@ -1,14 +1,14 @@
 ## Vendors per hotel (Google Hotels' list of sellers)
 
-Checked 0 of 0 due (0 with a list of sellers); coverage 603/1500; official site listed for 328, website address known for 808.
+Checked 7 of 7 due (4 with a list of sellers); coverage 607/1500; official site listed for 328, website address known for 807.
 
 | vendor | hotels |
 |---|---|
 | Booking.com | 511 |
-| Hotels.com | 367 |
+| Hotels.com | 370 |
 | Priceline | 366 |
+| Expedia | 328 |
 | Official site | 328 |
-| Expedia | 327 |
 | Bluepillow.com | 300 |
 | Vio.com | 284 |
 | Etrip.net | 282 |
